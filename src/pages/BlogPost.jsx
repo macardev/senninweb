@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react"
 import { Link, useNavigate, useParams } from "react-router-dom"
 import { getBlogPost } from "@/data/blogPosts"
 import useCanonicalUrl from "@/hooks/useCanonicalUrl"
-import { GUIDE_PATH } from "@/utils/leads"
+import { blogContact } from "@/content/blogContact"
 import useReleaseStaticBody from "@/hooks/useReleaseStaticBody"
 
 function slugify(text) {
@@ -593,32 +593,7 @@ export default function BlogPost() {
               </div>
             </div>
 
-            <section className="relative overflow-hidden rounded-3xl border border-white/10 bg-white/[0.03] p-7 md:p-10">
-              <div className="absolute -top-24 -right-24 w-72 h-72 bg-gold-500/10 blur-[70px] pointer-events-none" />
-
-              <h2 className="relative text-lg md:text-2xl font-display font-semibold text-white">
-                Kliniğinize yurt dışından hasta çekmek ister misiniz?
-              </h2>
-              <p className="relative mt-3 text-sm md:text-base text-white/65 leading-relaxed max-w-xl">
-                15 sayfalık ücretsiz rehberimizde hedef ülke seçiminden çok dilli siteye, uluslararası SEO'dan
-                WhatsApp'ta hastaya dönüşüme kadar tüm sistemi adım adım anlattık.
-              </p>
-
-              <div className="relative mt-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
-                <Link
-                  to={GUIDE_PATH}
-                  data-cursor
-                  data-lead-placement="blog-end"
-                  className="inline-flex items-center justify-center rounded-full px-8 py-4 text-base font-medium tracking-wide
-                             bg-gold-500 text-black hover:bg-gold-400 transition-colors w-full sm:w-auto"
-                >
-                  Ücretsiz Rehberi İndir
-                </Link>
-                <span className="text-xs text-white/60">
-                  15 sayfa · PDF · Ücretsiz
-                </span>
-              </div>
-            </section>
+            <p className="rounded-3xl border border-white/10 bg-white/[0.03] p-7 text-white md:p-10" dangerouslySetInnerHTML={{ __html: blogContact.tr }} />
           </div>
         </div>
       </div>

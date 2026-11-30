@@ -1,3 +1,4 @@
+import { blogContact } from './blogContact.js'
 import { englishPosts } from '../data/englishPosts.js'
 
 export const blogPath = '/en/blog'
@@ -14,7 +15,7 @@ export function englishBlogPage(post) {
   const article = post && '<article><p class="byline">' + escape(post.author) + ' · <time datetime="' + post.date + '">' + dateLabel(post.date) + '</time></p><h1>' + escape(title) + '</h1>' +
     post.sections.map(section => '<section><h2>' + escape(section.heading) + '</h2>' + section.paragraphs.map(p => '<p>' + escape(p).replaceAll('\n', '<br>') + '</p>').join('') +
       (section.source ? '<p><a href="' + escape(section.source.url) + '">' + escape(section.source.label) + '</a></p>' : '') + '</section>').join('') +
-    '<footer><p>Already have a website and wondering, ‘Where am I losing visitors?’ <a href="/en#contact">Get in touch with me</a>, and let’s find out together.</p><a href="/en/blog">Back to the blog</a></footer></article>'
+    '<footer><p>' + blogContact.en + '</p><a href="/en/blog">Back to the blog</a></footer></article>'
   const listing = () => '<h1>' + title + '</h1><p>' + description + '</p>' + englishPosts.map(item => '<article><time datetime="' + item.date + '">' + dateLabel(item.date) + '</time><h2><a href="' + articlePath(item) + '">' + escape(item.title) + '</a></h2><p>' + escape(item.description) + '</p></article>').join('')
   return {
     title: title + ' | SenninWeb', description, url,

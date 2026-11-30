@@ -2,6 +2,7 @@ import { writeFileSync, readFileSync, mkdirSync, existsSync, cpSync } from 'fs'
 import { resolve, dirname } from 'path'
 import { fileURLToPath } from 'url'
 import { SERVICES, serviceJsonLd, serviceFaqJsonLd } from './src/data/services.js'
+import { blogContact } from './src/content/blogContact.js'
 import { englishPosts } from './src/data/englishPosts.js'
 import { englishHero } from './src/content/englishHero.js'
 import { services as englishServices, servicePath } from './src/data/englishServices.js'
@@ -144,7 +145,7 @@ function sectionHtml(s) {
 
 function articleBody(post) {
   return `<main style="${BODY_STYLE}"><article><p style="font-size:12px;letter-spacing:0.2em;text-transform:uppercase;color:#D97706">${escapeHtml(post.tag || 'Blog')} · ${escapeHtml(post.readingTime || '')}</p><h1 style="${H1_STYLE}">${escapeHtml(post.title)}</h1><p><time datetime="${escapeAttr(post.dateModified || post.datePublished)}">${escapeHtml(post.dateModified || post.datePublished)}</time> · ${escapeHtml(post.author || 'SenninWeb')}</p>${
-    post.sections.map(sectionHtml).join('\n')
+    post.sections.map(sectionHtml).join('\n') + '<p>' + blogContact.tr + '</p>'
   }</article>${navHtml()}</main>`
 }
 

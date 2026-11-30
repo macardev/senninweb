@@ -1,5 +1,31 @@
 export const englishPosts = [
   {
+    slug: "english-clinic-website-international-patients",
+    title: "Your Clinic Website Is in English. How Will International Patients Find You?",
+    date: "2026-11-30",
+    author: "Çağatay Samet Macar",
+    description: "Once your English website goes live, follow a patient from their first search to a booked appointment. Where does the journey stop?",
+    sections: [
+      {
+        heading: "What happens after translation?",
+        paragraphs: ["“I need an English version of my website.” A doctor told me this recently. It got me thinking about what happens the morning after that English site goes live. A patient abroad can now read about your clinic. How will they come across it in the first place?"]
+      },
+      {
+        heading: "Can patients find your clinic?",
+        paragraphs: ["Imagine someone looking for a dentist in Dublin. They have a treatment in mind, but they’ve never heard your practice name. What would they type into Google? Open Search Console and look at the queries that bring people to your English treatment pages. Can you see the treatment and location patients would actually search for?"]
+      },
+      {
+        heading: "What would make a visitor get in touch?",
+        paragraphs: ["Now open one of those pages on your phone. If you were planning a trip for treatment, you might want to know who you’d see, what the first visit would involve and whether you could ask a question before booking a flight. Can you find those answers? When you’re ready to ask, can you reach the right person from that same page?"]
+      },
+      {
+        heading: "What happens to an enquiry?",
+        paragraphs: ["Try sending your reception team a test enquiry in English. Read the reply as a patient would. Do you know who will contact you, how to arrange a consultation and what you need to do next?", "Before increasing your marketing budget, look at one month of English-page visits, enquiries and booked consultations together. If people are already getting in touch, following a few enquiries through reception may tell you more than another month of traffic figures.", "Which is the bigger challenge for your clinic right now? Getting found, getting the first enquiry or turning that conversation into an appointment?"],
+        source: { label: "Get the free guide, Attracting Patients from Abroad", url: "/en#free-book" }
+      }
+    ]
+  },
+  {
     "slug": "5-clinic-website-mistakes",
     "title": "5 Things Health Practices Should Stop Doing to Get More Booked Appointments From Their Website",
     "date": "2026-11-19",
