@@ -677,17 +677,17 @@ body.en-page .mesh-glow {
 .clinic-blog p { margin: 1rem 0; font-size: 1.125rem; line-height: 1.7; color: #ddd; }
 .clinic-blog section, .clinic-blog footer, .clinic-blog-copy > p + article { margin-top: 3rem; border-top: 1px solid #434343; padding-top: 1.4rem; }
 .clinic-blog time, .clinic-blog .byline { color: #fcd34d; font-size: .9rem; }
-.studio-about { display:grid; grid-template-columns:minmax(0, .95fr) minmax(0, 1fr); align-items:center; gap:clamp(2rem,8vw,9rem); padding:clamp(3rem,8vw,8rem) clamp(1.25rem,7vw,8rem); background:#f3ebdb; color:#241c18; }
-.studio-about h2 { font-family:Georgia,serif; font-size:clamp(3.2rem,6vw,7rem); line-height:.95; letter-spacing:-.055em; margin-bottom:1.75rem; }
+.studio-about { display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); align-items:center; gap:clamp(2rem,8vw,8rem); background:#0a0a0a; color:#fff; }
+.studio-about h2 { font-family:Syne,system-ui,sans-serif; font-weight:700; font-size:clamp(2.5rem,5vw,4rem); line-height:1.05; letter-spacing:-.025em; margin-bottom:1.75rem; }
 .studio-about p { max-width:46ch; margin-bottom:1rem; line-height:1.65; }
 .studio-about .studio-byline { font:600 .82rem/1.4 system-ui; letter-spacing:.07em; margin-bottom:1.5rem; }
-.studio-print { background:#713a24; border:1px solid #472a1f; padding:clamp(.6rem,1.3vw,1.35rem); box-shadow:0 9px 0 -4px #bb957b; transform:rotate(-2deg); }
+.studio-print { background:#181510; border:1px solid #564228; border-radius:1.5rem; overflow:hidden; padding:.6rem; max-width:25rem; margin-inline:auto; }
+.studio-print img { border-radius:1rem; }
 .studio-print img { display:block; width:100%; height:auto; }
 .studio-profile { display:inline-flex; gap:.65rem; align-items:center; min-height:44px; font-weight:650; text-decoration:underline; text-underline-offset:.25em; }
 .studio-profile:hover span,.studio-profile:focus-visible span { transform:translate(2px,-2px); }
 .studio-profile span { transition:transform .18s ease-out; }
-.coast-print { display:block; width:100%; height:auto; max-height:22rem; color:#342019; overflow:hidden; pointer-events:none; }
-.en-landing #contact { background:linear-gradient(155deg,#ffc47e,#e79545 64%,#efab67); }
+.coast-print { display:block; width:100%; height:auto; max-height:16rem; color:#b07936; overflow:hidden; pointer-events:none; }
 .en-landing #contact > a { margin-bottom:1rem; }
 @keyframes studio-light { from {transform:rotate(-4deg)} to {transform:rotate(6deg)} }
 @keyframes studio-tide { from {transform:translateX(-9px)} to {transform:translateX(9px)} }
@@ -719,9 +719,25 @@ body.en-page .mesh-glow {
 .services-menu > div { position:absolute; top:100%; inset-inline-end:0; width:max-content; min-width:14rem; background:#181320; border:1px solid #655370; padding:.4rem; box-shadow:0 12px 32px #0006; }
 .services-menu > div a { display:block; padding:.8rem 1rem; color:white; text-decoration:none; }
 .services-menu > div a:is(:hover,:focus-visible) { background:#482370; }
-.service-index { border-top:1px solid #81796e; margin-bottom:clamp(3rem,7vw,7rem); }
-.service-index a { display:flex; justify-content:space-between; gap:1rem; border-bottom:1px solid #81796e; padding:.85rem 0; font-size:clamp(1.3rem,3vw,2.5rem); }
-.service-index a:is(:hover,:focus-visible) { color:#502381; }
+.service-index { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr)); gap:1rem; margin-bottom:clamp(3rem,7vw,7rem); }
+.service-index a { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:1.5rem; border:1px solid #ffffff20; border-radius:1.5rem; background:#151515; font:600 1.3rem/1.25 Syne,sans-serif; }
+.service-index a span,.service-index a:is(:hover,:focus-visible) { color:#fcd34d; }
+.en-brand-hero, #hero-host .en-brand-hero { padding-top:5.5rem; background:radial-gradient(ellipse at 75% 55%,#241c1010,transparent 50%),#0a0a0a; }
+.en-hero-links { display:flex; flex-wrap:wrap; gap:.7rem 1.5rem; border-top:1px solid #ffffff20; padding-top:1.25rem; color:#ccc; font-size:.875rem; }
+.en-demo-window { display:block; justify-self:center; width:min(100%,31rem); padding:.8rem; border:1px solid #ffffff24; border-radius:1.5rem; background:#151515; box-shadow:0 18px 75px #d9770615; color:white; }
+.en-demo-window img { display:block; width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:.8rem; }
+.en-demo-bar,.en-demo-caption { display:flex; align-items:center; gap:.65rem; padding:.65rem .4rem; font-size:.85rem; }
+.en-demo-bar i { width:.55rem; height:.55rem; background:#d97706; border-radius:50%; }
+.en-demo-caption { justify-content:space-between; font-weight:600; padding-top:1rem; }
+.en-demo-caption b,.en-hero-links a:hover,.studio-byline { color:#fcd34d; }
+.en-landing .en-cta,.en-brand-hero .en-cta { border-radius:999px; }
+.en-landing > section,.en-landing > footer { padding:clamp(4rem,8vw,8rem) max(1.25rem,calc((100vw - 84rem)/2)); scroll-margin-top:5rem; }
+.en-landing > section h2 { font-size:clamp(2.25rem,4vw,3.75rem); line-height:1.06; }
+.en-landing .services-menu > div { border-radius:1rem; background:#141414; border-color:#ffffff30; }
+.en-landing #faq details { border-bottom:1px solid #ffffff20; padding-bottom:1rem; }
+.en-landing #free-book-title { color:#fcd34d; }
+.en-landing header { padding-inline:max(1.25rem,calc((100vw - 84rem)/2)); }
+@media(max-width:639px) { .en-brand-hero .sh-inner { padding-top:2.5rem; } .en-brand-hero .sh-btn { white-space:normal; text-align:center; } }
 .en-service header { align-items:center; }
 .en-service .service-lead { font-size:clamp(1.45rem,3vw,2.35rem); line-height:1.2; color:#dec7ff; margin:1.5rem 0 2rem; }
 .en-service footer nav { display:flex; gap:1rem 2rem; flex-wrap:wrap; }
@@ -733,3 +749,4 @@ body.en-page .mesh-glow {
   .en-landing header .services-menu,.en-service header .services-menu { position:static; }
   .en-landing header .services-menu > div,.en-service header .services-menu > div { left:1rem; right:1rem; top:100%; width:auto; min-width:0; }
 }
+@media(max-width:639px) { .en-landing > section[id], .en-landing > footer[id] { scroll-margin-top:8rem; } }

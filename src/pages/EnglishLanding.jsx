@@ -2,8 +2,10 @@ import { useEffect, useState } from "react"
 import { Link } from "react-router-dom"
 import useReleaseStaticBody from "@/hooks/useReleaseStaticBody"
 import { EMAIL, whatsappHref, trackLead } from "@/utils/leads"
+import { englishHero } from "@/content/englishHero"
 import CoastPrint from "@/components/CoastPrint"
 import ServicesMenu from "@/components/ServicesMenu"
+import BrandWordmark from "@/components/layout/BrandWordmark"
 import { services, servicePath } from "@/data/englishServices"
 import LinkedinProfile from "@/components/LinkedinProfile"
 
@@ -123,9 +125,9 @@ export default function EnglishLanding() {
     <div className="en-landing bg-[#080808] text-white overflow-hidden">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-      <header className="absolute inset-x-0 top-0 z-40 px-5 md:px-12 py-7 flex items-center justify-between">
-        <Link to="/en" className="font-display font-bold text-xl text-white" aria-label="SenninWeb English home">
-          Sennin<span className="text-[#D97706]">Web</span>
+      <header className="fixed inset-x-0 top-0 z-40 px-5 md:px-12 py-4 bg-black/90 backdrop-blur-xl border-b border-white/10 flex items-center justify-between">
+        <Link to="/en" className="flex items-center gap-3 group" aria-label="SenninWeb English home">
+          <BrandWordmark />
         </Link>
         <nav className="hidden lg:flex items-center gap-8 text-sm text-white/85" aria-label="English navigation">
           <a href="/en/blog" className="hover:text-white">Blog</a>
@@ -145,27 +147,9 @@ export default function EnglishLanding() {
         </div>
       </header>
 
-      <section className="relative min-h-[100svh] flex items-end en-shutter">
-        <img src="/images/en/irish-coast.webp" alt="A quiet Atlantic coastline representing the Irish market" className="absolute inset-0 w-full h-full object-cover object-center" width="1600" height="1000" fetchPriority="high" />
-        <div className="absolute inset-0 bg-black/55" />
-        <div className="relative z-10 w-full px-5 md:px-12 pb-16 md:pb-20 pt-32">
-          <h1 className="font-display font-bold text-[clamp(2.5rem,6vw,6rem)] leading-[1.02] tracking-[-0.045em] max-w-[23ch] text-balance">
-            Having Trouble with getting more patient enquiries?
-          </h1>
-          <div className="mt-10 md:mt-14 grid md:grid-cols-12 gap-6 items-end">
-            <p className="md:col-span-5 text-lg md:text-xl leading-relaxed text-white max-w-xl">
-              Get the free Attracting Patients from Abroad guide: 12 chapters on international visibility, multilingual websites and turning enquiries into appointments.
-            </p>
-            <div className="md:col-start-9 md:col-span-4 flex md:justify-end">
-              <a href="#free-book" className="en-cta">
-                Here’s the book you’re looking for
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
+      <div dangerouslySetInnerHTML={{ __html: englishHero }} />
 
-      <section id="free-book" aria-labelledby="free-book-title" className="px-5 md:px-12 py-20 md:py-28 bg-[#e7e1d5] text-[#111] scroll-mt-8">
+      <section id="free-book" aria-labelledby="free-book-title" className="px-5 md:px-12 py-20 md:py-28 bg-surface-100 text-white">
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
           <img src="/images/en/patient-enquiry-playbook.webp" alt="Attracting Patients from Abroad - Guide 2026 by SenninWeb" width="595" height="842" loading="lazy" className="w-full max-w-[280px] mx-auto shadow-xl" />
           <div>
@@ -178,7 +162,7 @@ export default function EnglishLanding() {
               <li>Organise WhatsApp follow-up and measure your patient funnel.</li>
             </ul>
             <a href="/rehber/patient-enquiry-playbook.pdf" download onClick={() => { setBookDownloaded(true); trackLead('guide_download', 'en-free-book') }} className="en-cta mt-8">Download my free e-book (PDF)</a>
-            {bookDownloaded && <div role="status" className="mt-8 border-t border-black/20 pt-6">
+            {bookDownloaded && <div role="status" className="mt-8 border-t border-white/15 pt-6">
               <h3 className="font-display text-2xl">Your book is ready.</h3>
               <p className="mt-3 leading-relaxed">You can download it again above. After reading, send us your clinic website and target market for a free review of your next steps.</p>
               <a href={whatsappHref('Hello, I downloaded your Attracting Patients from Abroad guide and would like a free review of my clinic website.')} target="_blank" rel="noopener noreferrer" data-lead-placement="en-book-success" className="en-cta mt-5">Discuss my clinic on WhatsApp</a>
@@ -195,7 +179,7 @@ export default function EnglishLanding() {
         </p>
       </section>
 
-      <section id="services" className="bg-[#d9d4c8] text-[#111] px-5 md:px-12 py-28 md:py-44 en-reveal">
+      <section id="services" className="bg-surface-100 text-white px-5 md:px-12 py-28 md:py-44 en-reveal">
         <nav aria-label="Our services" className="service-index">{services.map(item => <a key={item.slug} href={servicePath(item)}>{item.name}<span aria-hidden="true">↗</span></a>)}</nav>
         <div className="grid lg:grid-cols-12 gap-12">
           <div className="lg:col-span-5">
@@ -204,14 +188,14 @@ export default function EnglishLanding() {
           <div className="lg:col-start-7 lg:col-span-6">
             <div className="flex flex-wrap gap-2" role="tablist" aria-label="Choose a clinic type">
               {Object.entries(clinicTypes).map(([key, item]) => (
-                <button key={key} type="button" role="tab" aria-selected={clinicType === key} onClick={() => setClinicType(key)} className={`px-4 py-3 text-sm font-semibold transition-colors ${clinicType === key ? "bg-[#111] text-white" : "bg-[#c8c2b5] text-[#111] hover:bg-[#bcb5a7]"}`}>
+                <button key={key} type="button" role="tab" aria-selected={clinicType === key} onClick={() => setClinicType(key)} className={`rounded-full px-4 py-3 text-sm font-semibold transition-colors ${clinicType === key ? "bg-gold-500 text-black" : "bg-white/5 text-white/75 hover:bg-white/10"}`}>
                   {item.label}
                 </button>
               ))}
             </div>
             <div className="mt-12 min-h-[210px]" role="tabpanel">
               <h3 className="font-display text-3xl md:text-5xl leading-tight tracking-[-0.035em] max-w-[16ch]">{selected.title}</h3>
-              <p className="mt-6 max-w-xl text-lg leading-relaxed text-black/75">{selected.text}</p>
+              <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/75">{selected.text}</p>
             </div>
           </div>
         </div>
@@ -222,9 +206,9 @@ export default function EnglishLanding() {
           <h2 className="md:col-span-7 font-display text-[clamp(2.8rem,6vw,6rem)] leading-[0.94] tracking-[-0.05em] text-balance">Measure the journey</h2>
           <p className="md:col-start-9 md:col-span-4 text-lg leading-relaxed text-white/70">Four connected parts, planned as one system from the first search to the first conversation.</p>
         </div>
-        <div className="grid md:grid-cols-2">
+        <div className="grid md:grid-cols-2 gap-5 px-5 md:px-12 max-w-screen-2xl mx-auto">
           {journey.map(([word, text, image]) => (
-            <article key={word} className="relative min-h-[70svh] flex items-end overflow-hidden group">
+            <article key={word} className="relative rounded-3xl border border-white/10 min-h-[340px] flex items-end overflow-hidden group">
               <img src={image} alt="" className="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-[1.025] transition duration-700" width="1200" height="900" loading="lazy" />
               <div className="absolute inset-0 bg-black/50" />
               <div className="relative z-10 p-6 md:p-10 w-full">
@@ -236,16 +220,16 @@ export default function EnglishLanding() {
         </div>
       </section>
 
-      <section className="px-5 md:px-12 py-24 md:py-36 bg-[#eaf3fc] text-[#132b39]" aria-labelledby="clinic-demo-heading">
+      <section className="px-5 md:px-12 py-24 md:py-36 bg-surface-100 text-white" aria-labelledby="clinic-demo-heading">
         <div className="grid md:grid-cols-2 gap-10 md:gap-20 items-center">
           <div>
             <p className="text-xs uppercase tracking-widest mb-6">Explore a clinic website concept</p>
             <h2 id="clinic-demo-heading" className="font-display text-[clamp(2.8rem,5vw,5.5rem)] leading-[0.96] tracking-[-0.045em]">A calmer path to the first enquiry.</h2>
             <p className="mt-7 text-lg leading-relaxed max-w-lg">Meet Luma Dental Studio: an original dental website concept with immersive treatment galleries, illustrative smile stories, transparent sample fees and a simple consultation journey.</p>
             <a href="/demo/dental/" className="en-cta mt-8">Explore the dental demo <span aria-hidden="true">↗</span></a>
-            <p className="mt-4 text-xs text-[#526a7b]">Fictional clinic · Sample content · No real bookings</p>
+            <p className="mt-4 text-xs text-white/65">Fictional clinic · Sample content · No real bookings</p>
           </div>
-          <a href="/demo/dental/" aria-label="Explore the Luma Dental Studio website" className="block relative overflow-hidden">
+          <a href="/demo/dental/" aria-label="Explore the Luma Dental Studio website" className="block relative rounded-3xl overflow-hidden">
             <img src="/demo/dental/assets/clinic.webp" alt="Bright dental studio illustrating the Luma website concept" loading="lazy" width="1200" height="900" className="w-full aspect-[4/3] object-cover" />
             <span className="absolute bottom-5 left-5 bg-white text-[#132b39] px-5 py-3 text-xl font-semibold">✳ luma / Dental Studio</span>
           </a>
@@ -275,7 +259,7 @@ export default function EnglishLanding() {
         </div>
       </section>
 
-      <footer id="contact" className="min-h-[90svh] bg-[#D97706] text-black px-5 md:px-12 py-12 md:py-20 flex flex-col justify-between en-reveal">
+      <footer id="contact" className="bg-black border-t border-white/10 text-white px-5 md:px-12 py-12 md:py-20 flex flex-col justify-between en-reveal">
         <div className="flex justify-between gap-6 text-base md:text-xl">
           <p className="max-w-md">Tell us about your clinic, your strongest treatment and the market you want to reach.</p>
           <Link to="/" lang="tr" className="underline underline-offset-4">Türkçe</Link>

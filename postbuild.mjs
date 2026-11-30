@@ -3,6 +3,7 @@ import { resolve, dirname } from 'path'
 import { fileURLToPath } from 'url'
 import { SERVICES, serviceJsonLd, serviceFaqJsonLd } from './src/data/services.js'
 import { englishPosts } from './src/data/englishPosts.js'
+import { englishHero } from './src/content/englishHero.js'
 import { services as englishServices, servicePath } from './src/data/englishServices.js'
 import { englishBlogPage, blogPath, articlePath } from './src/content/englishBlog.js'
 
@@ -298,12 +299,9 @@ const faqItemsForEnglish = [
 ]
 
 function englishBody() {
-  return `<main lang="en-IE" style="${BODY_STYLE}">
+  return `<main lang="en-IE">${englishHero}<div style="${BODY_STYLE}">
     <nav><a href="/en/blog">Clinic blog</a> · <a href="#about">About the founder</a></nav>
     <nav aria-label="Services">${englishServices.map(s => `<a href="${servicePath(s)}">${escapeHtml(s.name)}</a>`).join(' · ')}</nav>
-    <h1 style="${H1_STYLE}">Having Trouble with getting more patient enquiries?</h1>
-    <p>Get the free Attracting Patients from Abroad guide: 12 chapters on international visibility, multilingual websites and turning enquiries into appointments.</p>
-    <p><a href="#free-book">Here’s the book you’re looking for</a></p>
     <section id="free-book"><h2>Attracting Patients from Abroad</h2><p>Free e-book. 15 pages. No email required. The English translation of our original guide, with a 90-day roadmap and a 25-point checklist. Examples and legal references retain the original guide's Turkish context.</p><a href="/rehber/patient-enquiry-playbook.pdf" download>Download my free e-book (PDF)</a><p>After reading, <a href="https://wa.me/905314051584?text=Hello%2C%20I%20read%20your%20Attracting%20Patients%20from%20Abroad%20guide%20and%20would%20like%20a%20free%20clinic%20website%20review.">discuss your clinic on WhatsApp</a>.</p></section>
     <section><h2>Built for private clinics</h2><p>SenninWeb combines clear treatment content, custom design, technical SEO and a practical enquiry journey.</p></section>
     <section><h2>Start with your clinic</h2><p>Dental, aesthetic, hair restoration and private clinics receive a website and search plan shaped around their treatments and patient questions.</p></section>
@@ -311,7 +309,7 @@ function englishBody() {
     <section id="about"><h2>Çağatay Samet Macar</h2><p>Founder of SenninWeb, working with clinics on the journey from first search to booked appointment.</p><img src="/images/en/cagatay-ink.webp" width="360" height="407" loading="lazy" alt="Ink illustration of Çağatay Samet Macar"><p><a href="https://www.linkedin.com/in/çağatay-samet-macar-5bb930411/">Çağatay on LinkedIn</a></p></section>
     <section><h2>Questions before we begin</h2>${faqItemsForEnglish.map(([q, a]) => `<h3>${escapeHtml(q)}</h3><p>${escapeHtml(a)}</p>`).join('')}</section>
     <p><a href="mailto:business@senninweb.com?subject=Irish%20clinic%20review">Request a clinic review</a></p>
-  </main>`
+  </div></main>`
 }
 
 prerender(
