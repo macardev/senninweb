@@ -7,8 +7,8 @@ import { GUIDE_PATH, whatsappHref } from "@/utils/leads"
 // Single source for the page, its FAQPage JSON-LD and the postbuild prerender/md mirror
 import faqs from "@/data/faqs.json"
 
-const TITLE = "Sağlık Turizmi Web Sitesi & SEO: Sık Sorulan Sorular | SenninWeb"
-const DESCRIPTION = "Hasta Kazanım Paketi, yetki belgesi, yurt dışına yönelik site, sağlık turizmi SEO'su ve WhatsApp hasta akışı hakkında kliniklerin en çok sorduğu sorular."
+const TITLE = "Klinikler İçin AI Görünürlük ve Dönüşüm: Sık Sorulan Sorular | SenninWeb"
+const DESCRIPTION = "AI görünürlük, dönüşüm optimizasyonu, ücretsiz ilk ay, 6 aylık plan, web sitesi projesi ve yetki belgesi hakkında kliniklerin en çok sorduğu sorular."
 
 function upsertMeta(attr, key, content) {
   let el = document.head.querySelector(`meta[${attr}="${key}"]`)
@@ -134,15 +134,15 @@ export default function SSS() {
           <div className="mt-6 flex items-center gap-2 text-[10px] tracking-[0.2em] uppercase">
             <span className="text-gold-400/90 font-semibold">SSS</span>
             <span className="text-white/55">•</span>
-            <span className="text-white/60">Hasta Kazanım Paketi</span>
+            <span className="text-white/60">AI Görünürlük ve Dönüşüm</span>
           </div>
 
           <h1 className="mt-4 text-3xl md:text-5xl font-display font-bold tracking-tight leading-tight">
             <span className="text-white">Sıkça</span> <span className="text-gold-gradient">Sorulan Sorular</span>
           </h1>
           <p className="mt-5 text-sm md:text-base text-white/60 leading-relaxed max-w-xl">
-            Yurt dışından hasta çekmek isteyen saç ekim, diş, estetik ve veteriner kliniklerinin; paketimiz,
-            sağlık turizmi web sitesi, SEO ve 2025 yönetmelikleri hakkında en çok sorduğu sorular.
+            Diş, estetik ve saç ekimi kliniklerinin AI görünürlük, dönüşüm optimizasyonu, ücretsiz ilk ay
+            ve yurt dışına yönelik tanıtım kuralları hakkında en çok sorduğu sorular.
           </p>
           <div className="mt-8 gold-line opacity-20" />
         </div>
@@ -163,7 +163,7 @@ export default function SSS() {
           <div className="absolute -top-24 -right-24 w-72 h-72 bg-gold-500/10 blur-[70px] pointer-events-none" />
           <h2 className="relative text-lg md:text-2xl font-display font-semibold text-white">Sorunuzun cevabı burada yok mu?</h2>
           <p className="relative mt-3 text-sm md:text-base text-white/60 leading-relaxed max-w-xl">
-            Ücretsiz rehberle başlayın ya da WhatsApp'tan yazın; kliniğinizi inceleyip kısa bir analizle dönelim.
+            Sorunuzu WhatsApp'tan yazın ya da ücretsiz ilk aya başvurun; kliniğinize özel cevapla dönelim.
           </p>
           <div className="relative mt-6 flex flex-col sm:flex-row gap-3">
             <Link
@@ -171,17 +171,17 @@ export default function SSS() {
               data-lead-placement="sss-cta"
               className="inline-flex items-center justify-center rounded-full px-8 py-4 text-base font-semibold bg-gold-500 text-black hover:bg-gold-400 transition-colors"
             >
-              Ücretsiz rehberi indir
+              Ücretsiz rehberi sayfasında incele
             </Link>
             <a
-              href={whatsappHref("Merhaba, SSS sayfanızı inceledim. Kliniğim için kısa analiz istiyorum.")}
+              href={whatsappHref("Merhaba, SSS sayfanızı inceledim. Kliniğim için bir sorum var.")}
               target="_blank"
               rel="noopener noreferrer"
               data-lead-placement="sss-cta"
               className="inline-flex items-center justify-center gap-2.5 rounded-full px-7 py-4 text-base font-medium border border-[#25D366]/50 hover:bg-[#25D366]/10 text-white/85 transition-colors"
             >
               <WhatsAppIcon size={18} className="text-[#25D366]" />
-              WhatsApp'tan sor
+              Sorumu WhatsApp'tan sor
             </a>
           </div>
         </section>

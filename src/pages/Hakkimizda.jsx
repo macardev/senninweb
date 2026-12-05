@@ -51,12 +51,12 @@ export default function Hakkimizda() {
     const prevOgUrl = document.head.querySelector('meta[property="og:url"]')?.getAttribute("content") ?? null
     const prevCanonical = document.head.querySelector('link[rel="canonical"]')?.getAttribute("href") ?? null
 
-    document.title = "Hakkımızda: SenninWeb Web Tasarım & SEO Ajansı"
-    upsertMetaByName("description", "SenninWeb'i tanıyın: KOBİ'ler için premium web tasarım ve SEO çözümleri üreten butik ajans. Çalışma sürecimizi keşfedin, ücretsiz teklif alın.")
+    document.title = "Hakkımızda: SenninWeb, Klinikler İçin AI Görünürlük ve Dönüşüm"
+    upsertMetaByName("description", "SenninWeb'i ve kurucusu Çağatay Samet Macar'ı tanıyın: diş, estetik ve saç ekimi kliniklerine AI görünürlük ve dönüşüm optimizasyonu. İlk ay ücretsiz.")
     upsertMetaByName("robots", "index, follow")
 
-    upsertMetaByProperty("og:title", "Hakkımızda: SenninWeb Web Tasarım & SEO Ajansı")
-    upsertMetaByProperty("og:description", "SenninWeb'i tanıyın: KOBİ'ler için premium web tasarım ve SEO çözümleri üreten butik ajans. Çalışma sürecimizi keşfedin, ücretsiz teklif alın.")
+    upsertMetaByProperty("og:title", "Hakkımızda: SenninWeb, Klinikler İçin AI Görünürlük ve Dönüşüm")
+    upsertMetaByProperty("og:description", "SenninWeb'i ve kurucusu Çağatay Samet Macar'ı tanıyın: diş, estetik ve saç ekimi kliniklerine AI görünürlük ve dönüşüm optimizasyonu. İlk ay ücretsiz.")
     upsertMetaByProperty("og:type", "website")
     upsertMetaByProperty("og:url", canonicalUrl)
     upsertMetaByProperty("og:image", "https://www.senninweb.com/og-image.jpg")
@@ -64,8 +64,8 @@ export default function Hakkimizda() {
     upsertMetaByProperty("og:image:height", "630")
 
     upsertMetaByName("twitter:card", "summary_large_image")
-    upsertMetaByName("twitter:title", "Hakkımızda: SenninWeb Web Tasarım & SEO Ajansı")
-    upsertMetaByName("twitter:description", "SenninWeb'i tanıyın: KOBİ'ler için premium web tasarım ve SEO çözümleri üreten butik ajans. Çalışma sürecimizi keşfedin, ücretsiz teklif alın.")
+    upsertMetaByName("twitter:title", "Hakkımızda: SenninWeb, Klinikler İçin AI Görünürlük ve Dönüşüm")
+    upsertMetaByName("twitter:description", "SenninWeb'i ve kurucusu Çağatay Samet Macar'ı tanıyın: diş, estetik ve saç ekimi kliniklerine AI görünürlük ve dönüşüm optimizasyonu. İlk ay ücretsiz.")
 
     upsertLinkByRel("canonical", canonicalUrl)
 
@@ -86,7 +86,7 @@ export default function Hakkimizda() {
       {
         "@type": "AboutPage",
         "name": "Hakkımızda | SenninWeb",
-        "description": "2025'te kurulan SenninWeb, işletmelerin marka görünürlüğünü artırmak, müşteri kazanımını hızlandırmak ve aylık gelirlerini yükseltmek için premium web tasarım ve SEO hizmetleri sunar.",
+        "description": "2025'te kurulan SenninWeb, özel kliniklerin (diş, estetik, saç ekimi) yapay zekâ asistanlarında önerilmesine ve web sitesi ziyaretçilerinin randevu talebine dönüşmesine yardımcı olur.",
         "url": canonicalUrl,
         "mainEntity": {
           "@type": "Organization",
@@ -96,7 +96,7 @@ export default function Hakkimizda() {
       },
       {
         "@type": "Person",
-        "name": "Çağatay Macar",
+        "name": "Çağatay Samet Macar",
         "givenName": "Çağatay",
         "familyName": "Macar",
         "jobTitle": ["Kurucu", "Senior Web Developer"],
@@ -105,8 +105,8 @@ export default function Hakkimizda() {
           "name": "SenninWeb"
         },
         "image": "https://www.senninweb.com/images/cagatay-macar-biometrik.webp",
-        "description": "SenninWeb kurucusu ve senior web geliştiricisi. Premium web tasarım ve SEO hizmetleri sunuyor.",
-        "knowsAbout": ["Web Tasarım", "SEO", "Dijital Pazarlama", "UI/UX Tasarım", "Frontend Development"],
+        "description": "SenninWeb kurucusu. Kliniklerle AI görünürlük, dönüşüm optimizasyonu ve web geliştirme üzerine çalışıyor.",
+        "knowsAbout": ["AI görünürlük", "Dönüşüm optimizasyonu (CRO)", "SEO", "Web Tasarım", "Frontend Development"],
         "alumniOf": {
           "@type": "CollegeOrUniversity",
           "name": "Manisa Celal Bayar Üniversitesi"

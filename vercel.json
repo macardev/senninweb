@@ -32,6 +32,26 @@
       "permanent": true
     },
     {
+      "source": "/hizmet/seo-ve-buyume",
+      "destination": "/hizmet/uluslararasi-seo-backlink",
+      "permanent": true
+    },
+    {
+      "source": "/hizmet/seo-ve-buyume/",
+      "destination": "/hizmet/uluslararasi-seo-backlink",
+      "permanent": true
+    },
+    {
+      "source": "/hizmet/dijital-pazarlama",
+      "destination": "/hizmet/donusum-optimizasyonu",
+      "permanent": true
+    },
+    {
+      "source": "/hizmet/dijital-pazarlama/",
+      "destination": "/hizmet/donusum-optimizasyonu",
+      "permanent": true
+    },
+    {
       "source": "/(.*)",
       "has": [
         {

@@ -116,22 +116,23 @@ function renderSection(section, index, path) {
           <h2 className="relative text-lg md:text-2xl font-display font-semibold text-white">{section.question}</h2>
           <p className="relative mt-3 text-sm md:text-base text-white/60 leading-relaxed max-w-xl">{section.ctaText}</p>
           <div className="relative mt-6 flex flex-col sm:flex-row gap-3">
+            <a
+              href={whatsappHref(section.waText || whatsappMessageFor(path))}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-lead-placement="service-cta"
+              className="inline-flex items-center justify-center gap-2.5 rounded-full px-7 py-4 text-base font-semibold bg-gold-500 text-black hover:bg-gold-400 transition-colors"
+            >
+              <WhatsAppIcon size={18} />
+              {section.waLabel || "Ücretsiz ilk ayımı WhatsApp'tan iste"}
+            </a>
             <Link
               to={GUIDE_PATH}
               data-lead-placement="service-cta"
-              className="inline-flex items-center justify-center rounded-full px-8 py-4 text-base font-semibold bg-gold-500 text-black hover:bg-gold-400 transition-colors"
+              className="inline-flex items-center justify-center rounded-full px-8 py-4 text-base font-medium border border-white/20 hover:bg-white/5 text-white/85 transition-colors"
             >
-              Ücretsiz rehberi indir
+              Ücretsiz rehberi sayfasında incele
             </Link>
-            <a
-              href={whatsappHref(whatsappMessageFor(path))}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 rounded-full px-7 py-4 text-base font-medium border border-[#25D366]/50 hover:bg-[#25D366]/10 text-white/85 transition-colors"
-            >
-              <WhatsAppIcon size={18} className="text-[#25D366]" />
-              Kısa analiz iste
-            </a>
           </div>
         </section>
       )
@@ -156,7 +157,16 @@ export default function ServicePage({ slug }) {
     upsertMeta("name", "twitter:title", service.title)
     upsertMeta("name", "twitter:description", service.metaDescription)
     upsertCanonical(canonicalUrl)
-    return () => { document.title = prevTitle }
+    document.head.querySelectorAll('link[rel="alternate"][hreflang]').forEach((l) => l.remove())
+    const alternates = [["tr", canonicalUrl], ["en", `https://www.senninweb.com${service.enPath}`], ["x-default", canonicalUrl]].map(([lang, href]) => {
+      const link = document.createElement("link")
+      link.rel = "alternate"
+      link.hreflang = lang
+      link.href = href
+      document.head.appendChild(link)
+      return link
+    })
+    return () => { document.title = prevTitle; alternates.forEach((l) => l.remove()) }
   }, [service, canonicalUrl])
 
   const faqLd = serviceFaqJsonLd(service)
@@ -179,7 +189,7 @@ export default function ServicePage({ slug }) {
           </button>
 
           <div className="mt-6 flex items-center gap-2 text-[10px] tracking-[0.2em] uppercase">
-            <span className="text-gold-400/90 font-semibold">Hasta Kazanım Paketi</span>
+            <Link to="/#services" className="text-gold-400/90 font-semibold">Hizmetler</Link>
             <span className="text-white/55">•</span>
             <span className="text-white/60">{service.breadcrumb}</span>
           </div>

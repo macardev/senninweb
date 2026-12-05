@@ -16,11 +16,13 @@ const breadcrumbLabels = {
   "/bilecik": "Bilecik",
   "/kocaeli": "Kocaeli",
   "/sss": "Sıkça Sorulan Sorular",
-  "/hizmet/web-tasarim": "Sağlık Turizmi Web Sitesi",
-  "/hizmet/seo-ve-buyume": "Sağlık Turizmi SEO",
-  "/hizmet/dijital-pazarlama": "Sağlık Turizmi Dijital Pazarlama",
+  "/hizmet/ai-gorunurluk": "AI Görünürlük",
+  "/hizmet/donusum-optimizasyonu": "Dönüşüm Optimizasyonu",
+  "/hizmet/satis-odakli-icerik": "Satış Odaklı İçerik",
+  "/hizmet/uluslararasi-seo-backlink": "Uluslararası SEO ve Backlink",
+  "/hizmet/web-tasarim": "Size Özel Web Sitesi",
   "/rehber/yurt-disindan-hasta-cekme": "Yurt Dışından Hasta Çekme Rehberi",
-  "/en": "For Irish Clinics",
+  "/en": "For Private Clinics",
 }
 
 function getCursorEnabled() {

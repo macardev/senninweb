@@ -131,15 +131,18 @@ function generateBlogPostMd(post) {
 }
 
 function generateLlmsFull(blogPosts) {
-  let content = `# Sennin Web — Full Documentation\n\n`
-  content += `> Sennin Web, yurt dışından hasta çekmek isteyen sağlık kliniklerine (saç ekim merkezleri, diş, estetik ve veteriner klinikleri) size özel web sitesi, uluslararası SEO ve hasta kazanım hizmeti sunan bir ajans. 2025'te Çağatay Macar tarafından kuruldu.\n\n`
+  let content = `# SenninWeb — Full Documentation\n\n`
+  content += `> SenninWeb, özel kliniklerin (diş, estetik, saç ekimi) yapay zekâ asistanlarında önerilmesine ve web sitesi ziyaretçilerinin randevu talebine dönüşmesine yardımcı olur. 2025'te Çağatay Samet Macar tarafından kuruldu. İlk ay ücretsiz; sonrasında kliniğe özel aylık ücretle 6 aylık plan.\n\n`
 
   content += `## Pages\n\n`
-  content += `- [Hakkımızda](hakkimizda.md): Sennin Web kurucusu Çağatay Macar ve şirket hikayesi\n`
-  content += `- [SSS](sss.md): Hasta Kazanım Paketi, yetki belgesi, yurt dışına yönelik site, sağlık turizmi SEO'su hakkında soru-cevap\n`
-  content += `- [Sağlık Turizmi Web Sitesi](hizmet/web-tasarim.md): Klinikler için çok dilli, size özel web sitesi\n`
-  content += `- [Sağlık Turizmi SEO](hizmet/seo-ve-buyume.md): Hedef ülkede uluslararası SEO, backlink, yapay zekâ görünürlüğü\n`
-  content += `- [Sağlık Turizmi Dijital Pazarlama](hizmet/dijital-pazarlama.md): Yurt dışından hasta kazanımı, WhatsApp hasta akışı\n`
+  content += `- [Hakkımızda](hakkimizda.md): SenninWeb kurucusu Çağatay Samet Macar ve şirket hikayesi\n`
+  content += `- [SSS](sss.md): Ücretsiz ilk ay, 6 aylık plan, AI görünürlük, web sitesi projesi ve yetki belgesi hakkında soru-cevap\n`
+  content += `- [AI Görünürlük](hizmet/ai-gorunurluk.md): ChatGPT, Perplexity, Gemini ve Google AI Overviews'ta kliniğin ölçülmesi ve düzeltilmesi\n`
+  content += `- [Dönüşüm Optimizasyonu (CRO)](hizmet/donusum-optimizasyonu.md): Arama, WhatsApp ve form taleplerinin ölçümü, randevu yolculuğunun iyileştirilmesi\n`
+  content += `- [Satış Odaklı İçerik](hizmet/satis-odakli-icerik.md): Gerçek hasta sorularına cevap veren tedavi sayfaları ve makaleler\n`
+  content += `- [Uluslararası SEO ve Backlink](hizmet/uluslararasi-seo-backlink.md): Hedef ülke sayfa planı, hreflang ve bağlantılar\n`
+  content += `- [Size Özel Web Sitesi](hizmet/web-tasarim.md): Aylık planlardan ayrı, tek seferlik proje\n`
+  content += `- [English home](https://www.senninweb.com/en): AI visibility and website conversion for private clinics (English)\n`
   content += `- [Yurt Dışından Hasta Çekme Rehberi](https://www.senninweb.com/rehber/yurt-disindan-hasta-cekme): Ücretsiz 15 sayfalık PDF\n`
   content += `- [Gebze](gebze.md): Gebze'de web tasarım, yerel SEO, e-ticaret ve dijital pazarlama\n`
   content += `- [Bilecik](bilecik.md): Bilecik'te web tasarım, SEO, Google Maps optimizasyonu\n`

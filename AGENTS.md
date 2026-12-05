@@ -24,7 +24,7 @@
 No lint, typecheck, or test commands exist.
 
 ## Architecture
-- **Routes**: `/` (Home), `/blog`, `/blog/:slug`, `/sss`, `/hakkimizda`, `/kocaeli`, `/bilecik`, `/hizmet/{web-tasarim,seo-ve-buyume,dijital-pazarlama}`, `/rehber/yurt-disindan-hasta-cekme`
+- **Routes**: `/` (Home), `/blog`, `/blog/:slug`, `/sss`, `/hakkimizda`, `/kocaeli`, `/bilecik`, `/hizmet/:slug` (`ai-gorunurluk`, `donusum-optimizasyonu`, `satis-odakli-icerik`, `uluslararasi-seo-backlink`, `web-tasarim`), `/rehber/yurt-disindan-hasta-cekme`, `/en`, `/en/services/:slug`, `/en/blog/:slug?`
 - **Entry**: `src/main.jsx` → `src/App.jsx`
 - **Layout**: `src/components/layout/Layout.jsx` renders Navbar + `<Outlet/>` + Footer; custom cursor (lazy, desktop-only hover-capable devices)
 - **Home page** (`src/pages/Home.jsx`): Hero (eager), BlogCTA (eager), rest lazy-loaded inside `<Suspense>`
@@ -78,7 +78,7 @@ No lint, typecheck, or test commands exist.
 ## Lead capture & motion
 - `src/utils/leads.js`: WhatsApp number, path-aware WhatsApp openers, `trackLead()` → GA4 `generate_lead`. A delegated click listener (init in `main.jsx`) tracks every `wa.me` / `mailto:` / `tel:` link sitewide; tag placements with `data-lead-placement` or a parent `data-lead-zone`.
 - `LeadDock.jsx` (lazy, in Layout): desktop WhatsApp FAB + one-time nudge, mobile sticky bar (WhatsApp / Ara / Teklif). Hidden over hero and while `#contact` is visible.
-- **ICP / positioning:** health clinics wanting international patients (hair transplant, dental, aesthetic/beauty, veterinary). Single offer: "Hasta Kazanım Paketi", monthly, custom website design included (never templates). **Do not publish a price range anywhere on the site** (owner decision: it scares visitors off); copy says "kliniğinize özel aylık teklif" after a free analysis, international SEO + target-country backlinks, WhatsApp lead flow.
+- **ICP / positioning (2026-12-05):** private dental, aesthetic and hair restoration clinics (no veterinary), in TR and abroad (UK, IE, EU, Gulf, US). Offer: AI visibility + website conversion (CRO); first month free, then a tailored monthly six-month plan; up to six clinics at a time; custom website is a separate one-off project. **Do not publish prices or tiers anywhere on the site** (owner decision); tiers live only in proposals (`reports/offer-v1.md`). Every CTA label states what happens on click.
 - **Funnel:** primary CTAs → free guide `/rehber/yurt-disindan-hasta-cekme` (`src/pages/Rehber.jsx`, soft-gated via EmailJS) → PDF download → WhatsApp "kısa analiz". `GUIDE_PATH` / `GUIDE_PDF_URL` live in `src/utils/leads.js`.
 - **Guide PDF:** source `scripts/guide/yurt-disindan-hasta-cekme.html` → `npm run build-guide` (headless Chrome `--print-to-pdf`) → `public/rehber/yurt-disindan-hasta-cekme-rehberi.pdf`. Each `.page` must fit A4 (297mm); re-run after editing.
 - `LeadMagnet.jsx`: guide promo section on home (before Testimonials).
@@ -90,7 +90,7 @@ No lint, typecheck, or test commands exist.
   - Home sections below the fold mount via `LazySection` (IntersectionObserver); `scrollToIdWithRetry` fires `sw:mount-all` for anchors and re-aligns while lazy sections settle.
   - Initial render runs inside `React.startTransition` (main.jsx) to keep TBT low.
 - **Adaptive motion:** `<html data-motion="full|lite|off">` set by an inline script in `index.html` (reduced motion, Save-Data/slow network, low RAM) and downgraded at runtime by an FPS probe (`src/utils/motionTier.js`). `index.css` gates heavy effects (blur glows, mesh overlay, backdrop-filter, floating/tilt) by tier; JS effects check `getMotionTier()`.
-- **Service pages:** content + JSON-LD (Service without price, FAQPage) in `src/data/services.js`, rendered by `src/components/service/ServicePage.jsx`. `postbuild.mjs` also writes `public/docs/hizmet/*.md` from it. `/hizmet/eticaret-cozumleri` 301 → `/hizmet/web-tasarim` (outside ICP).
+- **Service pages:** TR content + JSON-LD (Service without price, FAQPage) in `src/data/services.js` (route `/hizmet/:slug` → `src/pages/HizmetPage.jsx` → `ServicePage.jsx`); EN in `src/data/englishServices.js` (`EnglishService.jsx`). Each pair is linked with hreflang via `enPath` / `trPath`. `/hizmet/seo-ve-buyume` 301 → `uluslararasi-seo-backlink`, `/hizmet/dijital-pazarlama` 301 → `donusum-optimizasyonu`. `postbuild.mjs` also writes `public/docs/hizmet/*.md` from it. `/hizmet/eticaret-cozumleri` 301 → `/hizmet/web-tasarim` (outside ICP).
 - Blog posts: `question` sections are emitted as FAQPage JSON-LD (BlogPost.jsx + postbuild).
 - **SSS:** single source `src/data/faqs.json` → `src/pages/SSS.jsx` (CSS accordion, answers stay in DOM), FAQPage JSON-LD, postbuild static body and `public/docs/sss.md`. Answers are plain text (`\n` for line breaks), no HTML.
 - Lighthouse (local): `npm run build && npx vite preview`, then test URLs **with trailing slash** (e.g. `/blog/slug/`); without it vite preview serves the SPA fallback, unlike Vercel.

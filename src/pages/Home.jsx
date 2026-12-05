@@ -86,11 +86,11 @@ export default function Home() {
     const prevOgDesc = document.head.querySelector('meta[property="og:description"]')?.getAttribute("content") ?? null
     const prevCanonical = document.head.querySelector('link[rel="canonical"]')?.getAttribute("href") ?? null
 
-    document.title = "Klinikler İçin Web Sitesi & SEO | Yurt Dışından Hasta | SenninWeb"
-    upsertMetaByName("description", "Saç ekim, diş, estetik ve veteriner klinikleri için sağlık turizmi web sitesi ve SEO. Yurt dışından sıcak hasta talepleri alın. Ücretsiz rehberi indirin.")
+    document.title = "Klinikler İçin AI Görünürlük ve Dönüşüm Optimizasyonu | SenninWeb"
+    upsertMetaByName("description", "Diş, estetik ve saç ekimi klinikleri için: ChatGPT ve Google'da önerilin, sitenize gelen hastayı randevu talebine dönüştürün. İlk ay ücretsiz.")
     upsertMetaByName("robots", "index, follow")
-    upsertMetaByProperty("og:title", "Klinikler İçin Web Sitesi & SEO | Yurt Dışından Hasta | SenninWeb")
-    upsertMetaByProperty("og:description", "Saç ekim, diş, estetik ve veteriner klinikleri için sağlık turizmi web sitesi ve SEO. Yurt dışından sıcak hasta talepleri alın. Ücretsiz rehberi indirin.")
+    upsertMetaByProperty("og:title", "Klinikler İçin AI Görünürlük ve Dönüşüm Optimizasyonu | SenninWeb")
+    upsertMetaByProperty("og:description", "Diş, estetik ve saç ekimi klinikleri için: ChatGPT ve Google'da önerilin, sitenize gelen hastayı randevu talebine dönüştürün. İlk ay ücretsiz.")
     upsertMetaByProperty("og:type", "website")
     upsertMetaByProperty("og:url", canonicalUrl)
     upsertMetaByProperty("og:image", "https://www.senninweb.com/og-image.jpg")
@@ -98,8 +98,8 @@ export default function Home() {
     upsertMetaByProperty("og:image:height", "630")
 
     upsertMetaByName("twitter:card", "summary_large_image")
-    upsertMetaByName("twitter:title", "Klinikler İçin Web Sitesi & SEO | Yurt Dışından Hasta | SenninWeb")
-    upsertMetaByName("twitter:description", "Saç ekim, diş, estetik ve veteriner klinikleri için sağlık turizmi web sitesi ve SEO. Yurt dışından sıcak hasta talepleri alın. Ücretsiz rehberi indirin.")
+    upsertMetaByName("twitter:title", "Klinikler İçin AI Görünürlük ve Dönüşüm Optimizasyonu | SenninWeb")
+    upsertMetaByName("twitter:description", "Diş, estetik ve saç ekimi klinikleri için: ChatGPT ve Google'da önerilin, sitenize gelen hastayı randevu talebine dönüştürün. İlk ay ücretsiz.")
 
     upsertLinkByRel("canonical", canonicalUrl)
 
@@ -118,7 +118,7 @@ export default function Home() {
     "name": "SenninWeb",
     "url": "https://www.senninweb.com",
     "inLanguage": "tr-TR",
-    "description": "Yurt dışından hasta çekmek isteyen sağlık klinikleri için web sitesi, uluslararası SEO ve hasta kazanım ajansı.",
+    "description": "SenninWeb, özel kliniklerin (diş, estetik, saç ekimi) yapay zekâ asistanlarında önerilmesine ve web sitesi ziyaretçilerinin randevu talebine dönüşmesine yardımcı olur.",
     "publisher": { "@id": "https://www.senninweb.com" }
   }
 

@@ -1,14 +1,17 @@
-# Sennin Web — Full Documentation
+# SenninWeb — Full Documentation
 
-> Sennin Web, yurt dışından hasta çekmek isteyen sağlık kliniklerine (saç ekim merkezleri, diş, estetik ve veteriner klinikleri) size özel web sitesi, uluslararası SEO ve hasta kazanım hizmeti sunan bir ajans. 2025'te Çağatay Macar tarafından kuruldu.
+> SenninWeb, özel kliniklerin (diş, estetik, saç ekimi) yapay zekâ asistanlarında önerilmesine ve web sitesi ziyaretçilerinin randevu talebine dönüşmesine yardımcı olur. 2025'te Çağatay Samet Macar tarafından kuruldu. İlk ay ücretsiz; sonrasında kliniğe özel aylık ücretle 6 aylık plan.
 
 ## Pages
 
-- [Hakkımızda](hakkimizda.md): Sennin Web kurucusu Çağatay Macar ve şirket hikayesi
-- [SSS](sss.md): Hasta Kazanım Paketi, yetki belgesi, yurt dışına yönelik site, sağlık turizmi SEO'su hakkında soru-cevap
-- [Sağlık Turizmi Web Sitesi](hizmet/web-tasarim.md): Klinikler için çok dilli, size özel web sitesi
-- [Sağlık Turizmi SEO](hizmet/seo-ve-buyume.md): Hedef ülkede uluslararası SEO, backlink, yapay zekâ görünürlüğü
-- [Sağlık Turizmi Dijital Pazarlama](hizmet/dijital-pazarlama.md): Yurt dışından hasta kazanımı, WhatsApp hasta akışı
+- [Hakkımızda](hakkimizda.md): SenninWeb kurucusu Çağatay Samet Macar ve şirket hikayesi
+- [SSS](sss.md): Ücretsiz ilk ay, 6 aylık plan, AI görünürlük, web sitesi projesi ve yetki belgesi hakkında soru-cevap
+- [AI Görünürlük](hizmet/ai-gorunurluk.md): ChatGPT, Perplexity, Gemini ve Google AI Overviews'ta kliniğin ölçülmesi ve düzeltilmesi
+- [Dönüşüm Optimizasyonu (CRO)](hizmet/donusum-optimizasyonu.md): Arama, WhatsApp ve form taleplerinin ölçümü, randevu yolculuğunun iyileştirilmesi
+- [Satış Odaklı İçerik](hizmet/satis-odakli-icerik.md): Gerçek hasta sorularına cevap veren tedavi sayfaları ve makaleler
+- [Uluslararası SEO ve Backlink](hizmet/uluslararasi-seo-backlink.md): Hedef ülke sayfa planı, hreflang ve bağlantılar
+- [Size Özel Web Sitesi](hizmet/web-tasarim.md): Aylık planlardan ayrı, tek seferlik proje
+- [English home](https://www.senninweb.com/en): AI visibility and website conversion for private clinics (English)
 - [Yurt Dışından Hasta Çekme Rehberi](https://www.senninweb.com/rehber/yurt-disindan-hasta-cekme): Ücretsiz 15 sayfalık PDF
 - [Gebze](gebze.md): Gebze'de web tasarım, yerel SEO, e-ticaret ve dijital pazarlama
 - [Bilecik](bilecik.md): Bilecik'te web tasarım, SEO, Google Maps optimizasyonu
@@ -16,6 +19,7 @@
 
 ## Blog Posts
 
+- [Kliniğinizin İngilizce sitesi hazır. Peki yurt dışındaki hastalar sizi nasıl bulacak?](blog/ingilizce-klinik-sitesi-yurt-disindan-hasta.md): İngilizce sitenizi yayına aldıktan sonra hastanın ilk aramasından randevuya kadar izlediği yolu üç soruyla inceleyin.
 - [AI Görünürlük Yol Haritası 2027: İşletmeler İçin Başlangıç Rehberi](blog/ai-gorunurluk-yol-haritasi-2027.md): Yapay zeka aramalarında bulunmak isteyen işletmeler için sade, uygulanabilir bir başlangıç rehberi. Web sitesi, sosyal medya, Google İşletme Profili ve güvenilir kaynaklarla 2027'ye hazırlanın.
 - [Yurt Dışından Hasta Nasıl Çekilir? Klinikler İçin 2026 Rehberi](blog/yurt-disindan-hasta-nasil-cekilir.md): Yurt dışından hasta nasıl çekilir? Saç ekim, diş, estetik ve veteriner klinikleri için 2025 yönetmeliği, sağlık turizmi SEO'su, çok dilli site ve WhatsApp'ta hastaya dönüşüm rehberi.
 - [2026 Renk Trendleri: Grafik ve Web Tasarımında Öne Çıkan Renkler](blog/2026-grafik-tasarim-web-tasarim-renk-trendleri.md): 2026 renk trendleri grafik ve web tasarımınızı nasıl etkileyecek? Doğru renk paletiyle markanızı öne çıkarın, müşteri algısını yönlendirin.
@@ -38,6 +42,36 @@
 - [Darıca'daki Bir Balıkçı Dükkanı İnternetten Nasıl Satış Yapmaya Başladı? Mira Balıkçılık E-Ticaret Örneği](blog/mira-balikcilik-e-ticaret-sitesi-ornegi.md): Fiziksel mağazası olan yerel bir işletme e-ticaret sitesi açmalı mı? Mira Balıkçılık örneğinde ilk ayın Google Search Console rakamları, yapılan işler ve dikkat edilecekler.
 
 ## Blog İçerikleri
+
+---
+
+# Kliniğinizin İngilizce sitesi hazır. Peki yurt dışındaki hastalar sizi nasıl bulacak?
+
+> *Yazar: Çağatay Samet Macar | 2026-11-30 | 2 dk*
+
+İngilizce sitenizi yayına aldıktan sonra hastanın ilk aramasından randevuya kadar izlediği yolu üç soruyla inceleyin.
+
+Geçenlerde bir hekim bana “Web sitemin İngilizcesine ihtiyacım var” dedi. Aklıma şu soru geldi. Diyelim ki siteyi çevirdik ve bugün yayına aldık. Yarın sabah ne değişecek? Yurt dışındaki bir hasta artık sizi okuyabiliyor. Peki sayfanızdan nasıl haberi olacak?
+
+## Hasta kliniğinizi bulabiliyor mu?
+
+Dublin’de diş hekimi arayan birini düşünün. Hangi tedaviye ihtiyacı olduğunu biliyor ama kliniğinizin adını hiç duymamış. Sizce Google’a ne yazar? Search Console’u açıp İngilizce tedavi sayfanızın hangi aramalarda göründüğüne bakın. Hastanın arayacağı tedaviyi ve şehri bu listede görebiliyor musunuz?
+
+## Sayfaya gelen kişi neden size yazsın?
+
+Şimdi aynı sayfayı telefonunuzda açın. Tedavi için başka bir ülkeye gidecek olsanız kiminle görüşeceğinizi, ilk muayenede neler olacağını, uçak bileti almadan önce soru sorup soramayacağınızı merak etmez miydiniz? Yanıtları bulduğunuzu varsayalım. Aklınıza yeni bir soru geldiğinde o sayfadan kliniğe ulaşabiliyor musunuz?
+
+## Size yazan hastanın randevu alması ne kadar kolay?
+
+Bir deney yapın. İngilizce formdan danışma ekibinize bir deneme mesajı gönderin. Gelen yanıtı hastanın gözüyle okuyun. Sizinle kimin iletişime geçeceği, ilk görüşmeyi nasıl ayarlayacağınız ve şimdi ne yapmanız gerektiği anlaşılıyor mu?
+
+Pazarlama bütçenizi artırmadan önce geçen ayın üç sayısını yan yana koyun. İngilizce sayfalarınıza kaç ziyaret geldi? Kaç kişi size ulaştı? Bu görüşmelerin kaçı randevuya dönüştü? İnsanlar zaten yazıyorsa birkaç talebi danışma ekibinizle baştan sona incelemek iyi bir başlangıç olabilir.
+
+Sizin kliniğinizde en zor adım hangisi? Bulunmak mı, ilk mesajı almak mı, görüşmeyi randevuya dönüştürmek mi? Nereden başlayacağınızı düşünüyorsanız ücretsiz Yurt Dışından Hasta Çekme Rehberi’ni okuyabilirsiniz.
+
+---
+
+*Bu yazı [SenninWeb](https://www.senninweb.com/blog/ingilizce-klinik-sitesi-yurt-disindan-hasta) sitesinde yayınlanmıştır.*
 
 ---
 
@@ -87,7 +121,7 @@ LinkedIn'de yayımladığınız açıklayıcı bir içerik veya YouTube'da payla
 
 Hizmetlerinize özel ayrı birer sayfa bulundurmak, müşterinin aradığı cevaba doğrudan ulaşmasını sağlar. Her sayfada hizmetin ne olduğunu, kimlere uygun olduğunu, kapsamını, sürecini ve sık sorulan soruları anlatın. Birbirinin kopyası olan sayfalar açmak yerine her hizmetin gerçekten farklı olan tarafını açıklayın.
 
-Fiyatlandırma için de aynı açıklık önemli. Standart bir fiyatınız yoksa ücretin hangi ihtiyaçlara göre belirlendiğini ve teklifin nasıl alındığını anlatabilirsiniz. SenninWeb'de de kliniğe özel aylık teklif yaklaşımı kullanıyoruz; kapsamı [SEO ve büyüme hizmeti sayfamızda](https://www.senninweb.com/hizmet/seo-ve-buyume) açıklıyoruz. Amaç, ziyaretçiyi belirsizlik içinde bırakmamak.
+Fiyatlandırma için de aynı açıklık önemli. Standart bir fiyatınız yoksa ücretin hangi ihtiyaçlara göre belirlendiğini ve teklifin nasıl alındığını anlatabilirsiniz. SenninWeb'de de kliniğe özel aylık teklif yaklaşımı kullanıyoruz; kapsamı [SEO ve büyüme hizmeti sayfamızda](https://www.senninweb.com/hizmet/uluslararasi-seo-backlink) açıklıyoruz. Amaç, ziyaretçiyi belirsizlik içinde bırakmamak.
 
 ## 7. Özet: 2027 için nereden başlamalısınız?
 
@@ -259,7 +293,7 @@ Yeni bir dilde ve ülkede ilk belirgin sonuçlar genellikle 4–6 ay içinde gö
 
 Maliyeti hedef ülke ve dil sayısı, tedavi ve sayfa sayısı, hedef ülkeden alınacak bağlantı hacmi ve tasarım kapsamı belirler. Örneğin Almanya gibi bir pazarda saygın bir siteden tek bir editoryal bağlantı genellikle 300–400 € bandındadır. SenninWeb'de web sitesi tasarımı, uluslararası SEO ve WhatsApp hasta akışı tek bir aylık pakette yer alır ve teklif, ücretsiz kısa analizin ardından kliniğe özel hazırlanır.
 
-Bu yazı sistemin özeti. Hedef ülke testi, 90 günlük yol haritası ve 25 maddelik kontrol listesiyle birlikte tamamını [Yurt Dışından Hasta Çekme Rehberi 2026 (ücretsiz PDF)](https://www.senninweb.com/rehber/yurt-disindan-hasta-cekme) içinde bulabilirsiniz. Kliniğinize özel değerlendirme isterseniz [sağlık turizmi SEO hizmetimizi](https://www.senninweb.com/hizmet/seo-ve-buyume) ve [klinik web sitesi yaklaşımımızı](https://www.senninweb.com/hizmet/web-tasarim) inceleyebilirsiniz.
+Bu yazı sistemin özeti. Hedef ülke testi, 90 günlük yol haritası ve 25 maddelik kontrol listesiyle birlikte tamamını [Yurt Dışından Hasta Çekme Rehberi 2026 (ücretsiz PDF)](https://www.senninweb.com/rehber/yurt-disindan-hasta-cekme) içinde bulabilirsiniz. Kliniğinize özel değerlendirme isterseniz [sağlık turizmi SEO hizmetimizi](https://www.senninweb.com/hizmet/uluslararasi-seo-backlink) ve [klinik web sitesi yaklaşımımızı](https://www.senninweb.com/hizmet/web-tasarim) inceleyebilirsiniz.
 
 **Kliniğinize yurt dışından hasta çekmeye hazır mısınız?**
 Sitenizi ve hedef ülkenizi inceleyip WhatsApp'tan ücretsiz kısa bir analiz gönderelim.

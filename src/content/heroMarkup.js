@@ -6,24 +6,24 @@
 import { WHATSAPP_PATH } from "./icons.js"
 import { GUIDE_PATH, whatsappHref } from "../utils/leads.js"
 
-const WA_HREF = whatsappHref("Merhaba, kliniğim için yurt dışından hasta kazanımı hakkında kısa bir analiz istiyorum.")
+const WA_HREF = whatsappHref("Merhaba, kliniğim için ücretsiz ilk aya başvurmak istiyorum.")
 
 const STATS = [
-  ["0", "Hazır şablon, her site size özel"],
-  ["SEO", "Hedef ülkede, her pakette"],
-  ["24s", "Ortalama yanıt süresi"],
+  ["1. ay", "Ücretsiz, kart ve sözleşme yok"],
+  ["30 gün", "İlk raporunuz elinizde"],
+  ["6", "Aynı anda en fazla klinik"],
 ]
 
 export const HERO_HTML = `
 <section class="sh" id="static-hero" data-static-hero>
   <div class="sh-inner">
     <div class="sh-copy">
-      <span class="sh-eyebrow animate-heroIn"><span class="sh-line"></span>Sağlık klinikleri için hasta kazanımı</span>
-      <h1 class="sh-h1 animate-heroIn">Kliniğinize yurt dışından <span class="sh-gold">hasta getiren web sitesi ve SEO</span></h1>
-      <p class="sh-sub animate-heroIn">Saç ekim merkezleri, diş, estetik ve veteriner klinikleri için: size özel tasarlanan çok dilli site, hedef ülkede Google'da görünürlük ve WhatsApp'a düşen sıcak hasta talepleri.</p>
+      <span class="sh-eyebrow animate-heroIn"><span class="sh-line"></span>Özel klinikler için AI görünürlük ve dönüşüm</span>
+      <h1 class="sh-h1 animate-heroIn">Hasta yapay zekâya klinik sorduğunda <span class="sh-gold">sizin adınız geçiyor mu?</span></h1>
+      <p class="sh-sub animate-heroIn">Diş, estetik ve saç ekimi kliniklerinin ChatGPT, Perplexity ve Google'da önerilmesine, yurt içinden ve yurt dışından gelen ziyaretçilerin randevu talebine dönüşmesine yardımcı oluyoruz. İlk ay ücretsiz.</p>
       <div class="sh-ctas animate-heroIn">
-        <a class="sh-btn sh-btn--gold" href="${GUIDE_PATH}" data-lead-placement="hero">Ücretsiz Rehberi İndir</a>
-        <a class="sh-btn sh-btn--wa" href="${WA_HREF}" target="_blank" rel="noopener noreferrer" data-lead-placement="hero"><svg width="18" height="18" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true"><path d="${WHATSAPP_PATH}"/></svg>WhatsApp'tan Yaz</a>
+        <a class="sh-btn sh-btn--gold" href="${WA_HREF}" target="_blank" rel="noopener noreferrer" data-lead-placement="hero"><svg width="18" height="18" viewBox="0 0 24 24" fill="#0A0A0A" aria-hidden="true"><path d="${WHATSAPP_PATH}"/></svg>Ücretsiz ilk ayımı WhatsApp'tan iste</a>
+        <a class="sh-btn sh-btn--wa" href="${GUIDE_PATH}" data-lead-placement="hero">Ücretsiz rehberi sayfasında incele</a>
       </div>
       <dl class="sh-stats animate-heroIn">
         ${STATS.map(([v, l]) => `<div><dt>${v}</dt><dd>${l}</dd></div>`).join("")}

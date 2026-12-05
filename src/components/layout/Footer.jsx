@@ -6,10 +6,11 @@ const footerLinks = [
   {
     title: 'Hizmetler',
     links: [
-      { label: 'Hasta Kazanım Paketi', href: '/#services' },
+      { label: 'AI Görünürlük', href: '/hizmet/ai-gorunurluk' },
+      { label: 'Dönüşüm Optimizasyonu', href: '/hizmet/donusum-optimizasyonu' },
+      { label: 'Satış Odaklı İçerik', href: '/hizmet/satis-odakli-icerik' },
+      { label: 'Uluslararası SEO ve Backlink', href: '/hizmet/uluslararasi-seo-backlink' },
       { label: 'Size Özel Web Sitesi', href: '/hizmet/web-tasarim' },
-      { label: 'Uluslararası SEO',     href: '/hizmet/seo-ve-buyume' },
-      { label: 'Dijital Pazarlama',     href: '/hizmet/dijital-pazarlama' },
       { label: 'Ücretsiz Rehber',      href: '/rehber/yurt-disindan-hasta-cekme' },
     ],
   },

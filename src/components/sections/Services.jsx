@@ -3,63 +3,50 @@ import useInView from '@/hooks/useInView'
 import WhatsAppIcon from '@/components/ui/WhatsAppIcon'
 import { GUIDE_PATH, whatsappHref } from '@/utils/leads'
 
-// One package, three pillars. Website design is included in the monthly fee.
+// Mirrors the English services; the custom website is a separate one-off project.
 const pillars = [
   {
-    number: '01',
-    accent: 'Size özel',
-    rest: 'web sitesi',
-    subtitle: 'Sağlık turizmi web sitesi · hazır şablon yok',
-    description:
-      'Kliniğinizin hikâyesine, hedef ülkenize ve hastanızın sorularına göre sıfırdan tasarlanır. İster zengin animasyonlu, ister sade: tasarım tamamen ihtiyacınıza göre şekillenir.',
-    features: [
-      'Çok dilli yapı (EN, DE, AR, RU…)',
-      'Tedavi, doktor ve fiyat sayfaları',
-      'Mobilde hızlı açılış (Core Web Vitals)',
-      'WhatsApp + fotoğraflı değerlendirme formu',
-    ],
-    href: '/hizmet/web-tasarim',
-    linkLabel: 'Sağlık turizmi web sitesi',
+    number: '01', accent: 'AI', rest: 'görünürlük',
+    subtitle: 'ChatGPT, Perplexity, Gemini ve Google AI',
+    description: 'Hasta yapay zekâya klinik sorduğunda adınızın geçip geçmediğini ölçer; asistanların dayandığı sayfaları, kayıtları ve schema işaretlemelerini düzeltiriz.',
+    features: ['Aylık gerçek hasta soruları paneli', 'Rakip karşılaştırması', 'MedicalClinic, Physician, FAQPage schema', 'Google İşletme Profili ve dizin tutarlılığı'],
+    href: '/hizmet/ai-gorunurluk', linkLabel: 'AI görünürlük nasıl çalışır',
   },
   {
-    number: '02',
-    accent: 'Sağlık turizmi',
-    rest: 'SEO & otorite',
-    subtitle: "Yabancı hastanın kendi dilinde, kendi Google'ında",
-    description:
-      "Londra'daki ya da Berlin'deki hasta tedaviyi aradığında karşısına siz çıkarsınız. Hedef ülkeden kaliteli bağlantılarla Google'ın güvenini kazanırız.",
-    features: [
-      'Hedef dilde anahtar kelime ve içerik',
-      'Hedef ülkeden backlink ve dizin kayıtları',
-      'Schema ve Google İşletme Profili',
-      'Yapay zekâ aramalarında görünürlük',
-    ],
-    href: '/hizmet/seo-ve-buyume',
-    linkLabel: 'Sağlık turizmi SEO',
+    number: '02', accent: 'Dönüşüm', rest: 'optimizasyonu',
+    subtitle: 'Ziyaretçiden randevu talebine',
+    description: 'Her aramayı, WhatsApp mesajını ve formu ölçer; hastanın vazgeçtiği yerdeki butonu, formu ve metni iyileştiririz.',
+    features: ['Sayfa bazında talep ölçümü', 'Aylık randevu yolculuğu incelemesi', 'Buton, form ve metin iyileştirmeleri', 'Önce/sonra karşılaştırması'],
+    href: '/hizmet/donusum-optimizasyonu', linkLabel: 'Dönüşüm çalışmasını incele',
   },
   {
-    number: '03',
-    accent: 'Sıcak',
-    rest: 'hasta akışı',
-    subtitle: 'Trafik değil, randevu',
-    description:
-      "Gelen ziyaretçiyi WhatsApp'ta randevuya dönüştüren akışı kurar, her talebi ülke ve sayfa bazında ölçeriz. Neyin hasta getirdiğini her ay net görürsünüz.",
-    features: [
-      'WhatsApp karşılama ve takip akışı',
-      'Talep → görüşme → randevu takibi',
-      'Ülke ve sayfa bazında ölçüm',
-      'Aylık şeffaf performans raporu',
-    ],
-    href: '/hizmet/dijital-pazarlama',
-    linkLabel: 'Hasta kazanım akışı',
+    number: '03', accent: 'Satış odaklı', rest: 'içerik',
+    subtitle: 'Gerçek hasta sorularına net cevaplar',
+    description: 'Hastaların sorduğu sorulardan yola çıkan, doktorunuzun onayladığı ve okuyanı bir sonraki adıma taşıyan tedavi sayfaları ve makaleler.',
+    features: ['Tedavi sayfaları ve makaleler', 'Doktor onaylı tıbbi doğruluk', 'Her sayfada net bir sonraki adım', 'Yapay zekânın alıntılayabileceği cevaplar'],
+    href: '/hizmet/satis-odakli-icerik', linkLabel: 'İçerik hizmetini incele',
+  },
+  {
+    number: '04', accent: 'Uluslararası', rest: 'SEO ve backlink',
+    subtitle: 'Hedef ülkede itibar',
+    description: 'Hedef ülke ve dil için sayfa planı, doğru hreflang ve hastalarınızın ülkesindeki saygın sitelerden bahsedilme ve bağlantı.',
+    features: ['Ülke ve dil bazında sayfa planı', 'Hreflang ve URL yapısı', 'Hedef ülkeden bağlantılar', 'Aylık bağlantı raporu'],
+    href: '/hizmet/uluslararasi-seo-backlink', linkLabel: 'Uluslararası SEO\'yu incele',
+  },
+  {
+    number: '05', accent: 'Size özel', rest: 'web sitesi',
+    subtitle: 'Ayrı, tek seferlik proje',
+    description: 'Mevcut siteniz sizi geride tutuyorsa hazır şablon kullanmadan, çok dilli ve randevu odaklı yeni bir site. Aylık planlara dahil değildir.',
+    features: ['Hazır şablon yok', 'Mobil için kurgulanmış sayfalar', 'İlk günden schema ve ölçüm', 'Gerekirse çok dilli yapı'],
+    href: '/hizmet/web-tasarim', linkLabel: 'Web sitesi projesini incele',
   },
 ]
 
-const PRICE_DRIVERS = [
-  'Hedef ülke ve dil sayısı',
-  'Tedavi ve sayfa sayısı',
-  'Hedef ülkedeki backlink hacmi',
-  'Tasarım ve animasyon kapsamı',
+const FIRST_MONTH = [
+  '1. hafta: AI görünürlük baz raporu',
+  '2. hafta: varlık ve schema düzeltmeleri',
+  '3. hafta: hızlı dönüşüm düzeltmeleri',
+  '4. hafta: ay sonu raporu ve 6 aylık plan',
 ]
 
 function PillarCard({ pillar, index }) {
@@ -130,75 +117,72 @@ export default function Services() {
           <div className="flex items-center gap-3 mb-6">
             <span className="w-8 h-px bg-gold-500" />
             <span className="text-xs tracking-[0.25em] uppercase text-gold-400 font-medium">
-              Hasta Kazanım Paketi
+              Hizmetler
             </span>
           </div>
 
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
             <h2 className="font-display font-bold text-5xl md:text-6xl tracking-tight leading-tight">
-              <span className="text-white">Tek paket,</span>
+              <span className="text-white">Önerilin,</span>
               <br />
-              <span className="text-gold-gradient">tek hedef: hasta.</span>
+              <span className="text-gold-gradient">randevuya dönüştürün.</span>
             </h2>
 
             <p className="text-white/60 text-sm leading-relaxed max-w-sm md:text-right">
-              Saç ekim merkezleri, diş, estetik ve veteriner klinikleri için. Kliniğinize
-              yurt dışından sıcak hasta talebi getiren sistemi kurar ve her ay büyütürüz.
+              Diş, estetik ve saç ekimi klinikleri için: yapay zekâ asistanlarında önerilmeniz ve
+              sitenize gelen hastanın randevu talebine dönüşmesi için çalışırız.
             </p>
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {pillars.map((pillar, i) => (
             <PillarCard key={pillar.number} pillar={pillar} index={i} />
           ))}
         </div>
 
-        {/* Pricing band: no public price range on purpose; every clinic gets a tailored monthly quote */}
+        {/* First-month band: no public prices on purpose; monthly plans are proposed after the free month */}
         <div className="reveal-3d mt-6 relative overflow-hidden rounded-3xl border border-gold-500/25 bg-gradient-to-br from-surface-100 via-black to-surface-50 p-8 md:p-12">
           <div className="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-gold-500/10 blur-[90px] pointer-events-none" />
 
           <div className="relative grid grid-cols-1 lg:grid-cols-[1fr_1.1fr] gap-10 items-center">
             <div>
-              <p className="text-xs tracking-[0.25em] uppercase text-gold-400 font-medium mb-4">Fiyatlandırma</p>
+              <p className="text-xs tracking-[0.25em] uppercase text-gold-400 font-medium mb-4">Nasıl başlıyoruz</p>
               <p className="font-display font-bold text-4xl md:text-5xl tracking-tight leading-tight mb-4">
-                <span className="text-white">Kliniğinize özel</span>{' '}
-                <span className="text-gold-gradient">aylık teklif</span>
+                <span className="text-white">İlk ay</span>{' '}
+                <span className="text-gold-gradient">ücretsiz</span>
               </p>
-              <p className="text-white/55 text-sm mb-6">Web sitesi tasarımı pakete dahildir, ayrıca ücretlendirilmez.</p>
               <p className="text-white/65 text-sm leading-relaxed max-w-md">
-                Her kliniğin hedef ülkesi, tedavileri ve rekabeti farklı. Önce ücretsiz kısa bir analiz
-                yapıyor, ardından kliniğinizin hedeflerine göre net bir teklif sunuyoruz.
+                Hiçbir ödeme yapmadan önce ne bulduğumuzu, neyi değiştirdiğimizi ve neyin değiştiğini görürsünüz.
+                Devam ederseniz kliniğinize özel aylık ücretle 6 aylık bir plan üzerinde anlaşırız; etmezseniz rapor ve
+                düzeltmeler sizde kalır. Aynı anda en fazla 6 klinikle çalışıyoruz.
               </p>
             </div>
 
             <div>
-              <p className="text-sm text-white font-medium mb-4">Fiyatı belirleyenler</p>
-              <div className="flex flex-wrap gap-2 mb-8">
-                {PRICE_DRIVERS.map((d) => (
-                  <span key={d} className="px-4 py-2 rounded-full text-sm border border-white/10 bg-white/[0.03] text-white/70">
-                    {d}
-                  </span>
+              <ul className="space-y-3 mb-8">
+                {FIRST_MONTH.map((d) => (
+                  <li key={d} className="px-4 py-3 rounded-xl text-sm border border-white/10 bg-white/[0.03] text-white/75">{d}</li>
                 ))}
-              </div>
+              </ul>
               <div className="flex flex-col sm:flex-row gap-3">
-                <Link
-                  to={GUIDE_PATH}
-                  data-lead-placement="pricing"
-                  className="flex-1 inline-flex items-center justify-center h-14 px-6 rounded-full bg-gold-500 hover:bg-gold-400 text-black font-semibold transition-colors duration-200 active:scale-[0.98]"
-                >
-                  Önce ücretsiz rehberi okuyun
-                </Link>
                 <a
-                  href={whatsappHref('Merhaba, kliniğim için hasta kazanım paketiniz hakkında bilgi ve kısa analiz istiyorum.')}
+                  href={whatsappHref('Merhaba, kliniğim için ücretsiz ilk aya başvurmak istiyorum.')}
                   target="_blank"
                   rel="noopener noreferrer"
-                  data-lead-placement="pricing"
-                  className="flex-1 inline-flex items-center justify-center gap-2.5 h-14 px-6 rounded-full border border-[#25D366]/50 hover:bg-[#25D366]/10 text-white font-medium transition-colors duration-200 active:scale-[0.98]"
+                  data-lead-placement="first-month"
+                  className="flex-1 inline-flex items-center justify-center gap-2.5 h-14 px-6 rounded-full bg-gold-500 hover:bg-gold-400 text-black font-semibold transition-colors duration-200 active:scale-[0.98]"
                 >
-                  <WhatsAppIcon size={18} className="text-[#25D366]" />
-                  Kısa analiz iste
+                  <WhatsAppIcon size={18} />
+                  Ücretsiz ilk ayımı WhatsApp'tan iste
                 </a>
+                <Link
+                  to={GUIDE_PATH}
+                  data-lead-placement="first-month"
+                  className="flex-1 inline-flex items-center justify-center h-14 px-6 rounded-full border border-white/20 hover:bg-white/5 text-white font-medium transition-colors duration-200 active:scale-[0.98]"
+                >
+                  Ücretsiz rehberi sayfasında incele
+                </Link>
               </div>
             </div>
           </div>

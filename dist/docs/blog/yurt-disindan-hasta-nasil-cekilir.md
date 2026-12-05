@@ -135,7 +135,7 @@ Yeni bir dilde ve ülkede ilk belirgin sonuçlar genellikle 4–6 ay içinde gö
 
 Maliyeti hedef ülke ve dil sayısı, tedavi ve sayfa sayısı, hedef ülkeden alınacak bağlantı hacmi ve tasarım kapsamı belirler. Örneğin Almanya gibi bir pazarda saygın bir siteden tek bir editoryal bağlantı genellikle 300–400 € bandındadır. SenninWeb'de web sitesi tasarımı, uluslararası SEO ve WhatsApp hasta akışı tek bir aylık pakette yer alır ve teklif, ücretsiz kısa analizin ardından kliniğe özel hazırlanır.
 
-Bu yazı sistemin özeti. Hedef ülke testi, 90 günlük yol haritası ve 25 maddelik kontrol listesiyle birlikte tamamını [Yurt Dışından Hasta Çekme Rehberi 2026 (ücretsiz PDF)](https://www.senninweb.com/rehber/yurt-disindan-hasta-cekme) içinde bulabilirsiniz. Kliniğinize özel değerlendirme isterseniz [sağlık turizmi SEO hizmetimizi](https://www.senninweb.com/hizmet/seo-ve-buyume) ve [klinik web sitesi yaklaşımımızı](https://www.senninweb.com/hizmet/web-tasarim) inceleyebilirsiniz.
+Bu yazı sistemin özeti. Hedef ülke testi, 90 günlük yol haritası ve 25 maddelik kontrol listesiyle birlikte tamamını [Yurt Dışından Hasta Çekme Rehberi 2026 (ücretsiz PDF)](https://www.senninweb.com/rehber/yurt-disindan-hasta-cekme) içinde bulabilirsiniz. Kliniğinize özel değerlendirme isterseniz [sağlık turizmi SEO hizmetimizi](https://www.senninweb.com/hizmet/uluslararasi-seo-backlink) ve [klinik web sitesi yaklaşımımızı](https://www.senninweb.com/hizmet/web-tasarim) inceleyebilirsiniz.
 
 **Kliniğinize yurt dışından hasta çekmeye hazır mısınız?**
 Sitenizi ve hedef ülkenizi inceleyip WhatsApp'tan ücretsiz kısa bir analiz gönderelim.

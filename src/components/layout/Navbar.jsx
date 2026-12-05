@@ -9,10 +9,11 @@ const navLinks = [
     label: 'Hizmetler',
     href: '#',
     submenu: [
-      { label: 'Sağlık Turizmi Web Sitesi', href: '/hizmet/web-tasarim' },
-      { label: 'Sağlık Turizmi SEO', href: '/hizmet/seo-ve-buyume' },
-      { label: 'Dijital Pazarlama & Hasta Kazanımı', href: '/hizmet/dijital-pazarlama' },
-      { label: 'Hasta Kazanım Paketi', href: '/#services' },
+      { label: 'AI Görünürlük', href: '/hizmet/ai-gorunurluk' },
+      { label: 'Dönüşüm Optimizasyonu (CRO)', href: '/hizmet/donusum-optimizasyonu' },
+      { label: 'Satış Odaklı İçerik', href: '/hizmet/satis-odakli-icerik' },
+      { label: 'Uluslararası SEO ve Backlink', href: '/hizmet/uluslararasi-seo-backlink' },
+      { label: 'Size Özel Web Sitesi (ayrı proje)', href: '/hizmet/web-tasarim' },
       { label: 'Ücretsiz Rehber (PDF)', href: '/rehber/yurt-disindan-hasta-cekme' },
     ]
   },
@@ -218,7 +219,7 @@ export default function Navbar() {
             <span className="absolute inset-0 rounded-full border border-gold-500/50 group-hover:border-gold-400 transition-colors duration-300" />
             <span className="absolute inset-0 rounded-full bg-gold-500 scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300" />
             <span className="relative z-10 text-gold-400 group-hover:text-black transition-colors duration-300">
-              Ücretsiz Rehber
+              Ücretsiz rehberi incele
             </span>
           </Link>
         </div>
@@ -374,7 +375,7 @@ export default function Navbar() {
             onClick={() => setMenuOpen(false)}
             className="block w-full py-4 rounded-full bg-gold-500 text-black text-center text-base font-semibold tracking-wide"
           >
-            Ücretsiz Rehberi İndir
+            Ücretsiz rehberi sayfasında incele
           </Link>
           <a
             href="/#contact"

@@ -1,22 +1,25 @@
-# Sennin Web
+# SenninWeb
 
-> Sennin Web, yurt dışından hasta çekmek isteyen sağlık kliniklerine (saç ekim merkezleri, diş, estetik ve veteriner klinikleri) size özel web sitesi, uluslararası SEO ve hasta kazanım hizmeti sunan bir ajans. 2025'te Çağatay Macar tarafından kuruldu.
+> SenninWeb, özel kliniklerin (diş, estetik, saç ekimi) yapay zekâ asistanlarında önerilmesine ve web sitesi ziyaretçilerinin randevu talebine dönüşmesine yardımcı olur. 2025'te Çağatay Samet Macar tarafından kuruldu.
+>
+> SenninWeb helps private clinics (dental, aesthetic and hair restoration) get recommended by AI assistants and turn more website visitors into booked enquiries.
+
+Türkiye'deki klinikler ile İngiltere, İrlanda, Avrupa Birliği, Körfez ve ABD'deki kliniklerle Türkçe ve İngilizce çalışır. İlk ay ücretsizdir (AI görünürlük baz raporu, talep ölçümü, varlık ve schema düzeltmeleri, hızlı dönüşüm düzeltmeleri, ay sonu raporu); devam eden klinikler için kliniğe özel aylık ücretle 6 aylık plan yapılır. Fiyatlar teklifte verilir, yayımlanmaz. Aynı anda en fazla 6 klinikle çalışılır. Sıralama, yapay zekâ önerisi veya hasta sayısı garantisi verilmez.
 
 ## Pages
 
-- [English guide for Irish clinics](https://www.senninweb.com/en/llms.txt): English landing page, clinic website examples and published articles.
-
-- [Ana Sayfa](https://www.senninweb.com/): Sağlık klinikleri için hasta kazanım paketi: size özel çok dilli web sitesi, uluslararası SEO, WhatsApp hasta akışı.
-- [Yurt Dışından Hasta Çekme Rehberi](https://www.senninweb.com/rehber/yurt-disindan-hasta-cekme): Klinikler için ücretsiz 15 sayfalık PDF rehber (hedef ülke, çok dilli site, uluslararası SEO, backlink, WhatsApp dönüşümü).
-- [Hakkimizda](https://www.senninweb.com/docs/hakkimizda.md): Sennin Web kurucusu Çağatay Macar ve şirket hikayesi. Tasarım yaklaşımı, SEO felsefesi ve değerler.
-- [SSS](https://www.senninweb.com/docs/sss.md): Hasta Kazanım Paketi, yetki belgesi, yurt dışına yönelik site, sağlık turizmi SEO'su ve WhatsApp hasta akışı hakkında soru-cevap.
-- [Sağlık Turizmi Web Sitesi](https://www.senninweb.com/docs/hizmet/web-tasarim.md): Yurt dışından hasta çekmek isteyen klinikler için çok dilli, size özel web sitesi. Hazır şablon yok.
-- [Sağlık Turizmi SEO](https://www.senninweb.com/docs/hizmet/seo-ve-buyume.md): Klinikler için uluslararası SEO: hedef ülkede anahtar kelime, hreflang, schema, hedef ülkeden backlink, yapay zekâ aramalarında görünürlük.
-- [Sağlık Turizmi Dijital Pazarlama](https://www.senninweb.com/docs/hizmet/dijital-pazarlama.md): Yurt dışından hasta kazanımı: yönetmeliğe uygun yurt dışı tanıtım, WhatsApp hasta akışı, ölçüm.
-- [Gebze](https://www.senninweb.com/docs/gebze.md): Gebze'de web tasarım, yerel SEO, e-ticaret ve dijital pazarlama hizmetleri.
-- [Bilecik](https://www.senninweb.com/docs/bilecik.md): Bilecik'te web tasarım, SEO ve Google Maps optimizasyonu.
-- [Kocaeli](https://www.senninweb.com/docs/kocaeli.md): Kocaeli genelinde web tasarım, SEO ve dijital pazarlama. İzmit, Gebze, Körfez, Gölcük ve tüm ilçeler.
-- [Fiyatlandırma](https://www.senninweb.com/pricing.md): Hasta Kazanım Paketi, kliniğe özel aylık teklif; web sitesi tasarımı dahil
+- [English home](https://www.senninweb.com/en): AI visibility and website conversion for private clinics; first-month plan, services, founder, FAQ and application form. English summary: https://www.senninweb.com/en/llms.txt
+- [Ana Sayfa](https://www.senninweb.com/): Klinikler için AI görünürlük ve dönüşüm optimizasyonu; ücretsiz ilk ay.
+- [AI Görünürlük](https://www.senninweb.com/docs/hizmet/ai-gorunurluk.md): ChatGPT, Perplexity, Gemini ve Google AI Overviews'ta kliniğin nasıl anlatıldığının ölçülmesi ve düzeltilmesi.
+- [Dönüşüm Optimizasyonu (CRO)](https://www.senninweb.com/docs/hizmet/donusum-optimizasyonu.md): Arama, WhatsApp ve form taleplerinin ölçülmesi; randevu yolculuğunun iyileştirilmesi.
+- [Satış Odaklı İçerik](https://www.senninweb.com/docs/hizmet/satis-odakli-icerik.md): Gerçek hasta sorularına cevap veren, doktor onaylı tedavi sayfaları ve makaleler.
+- [Uluslararası SEO ve Backlink](https://www.senninweb.com/docs/hizmet/uluslararasi-seo-backlink.md): Hedef ülke sayfa planı, hreflang ve hedef ülkeden bağlantılar.
+- [Size Özel Web Sitesi](https://www.senninweb.com/docs/hizmet/web-tasarim.md): Aylık planlardan ayrı, tek seferlik klinik web sitesi projesi.
+- [SSS](https://www.senninweb.com/docs/sss.md): Ücretsiz ilk ay, 6 aylık plan, AI görünürlük, web sitesi projesi, yetki belgesi.
+- [Hakkımızda](https://www.senninweb.com/docs/hakkimizda.md): Kurucu Çağatay Samet Macar ve şirket hikayesi.
+- [Fiyatlandırma](https://www.senninweb.com/pricing.md): Fiyatlandırma yaklaşımı (fiyatlar teklifte verilir).
+- [Yurt Dışından Hasta Çekme Rehberi](https://www.senninweb.com/rehber/yurt-disindan-hasta-cekme): Klinikler için ücretsiz 15 sayfalık PDF rehber.
+- [Kocaeli](https://www.senninweb.com/docs/kocaeli.md), [Bilecik](https://www.senninweb.com/docs/bilecik.md), [Gebze](https://www.senninweb.com/docs/gebze.md): Yerel işletmeler için web tasarım ve SEO sayfaları.
 - [Blog](https://www.senninweb.com/docs/llms-full.txt): Tüm blog yazıları ve sayfaların tam metni (tek dosya).
 
 ## Blog Posts

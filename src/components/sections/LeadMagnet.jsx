@@ -34,7 +34,7 @@ export default function LeadMagnet() {
                 <span className="text-gold-gradient">çekme rehberi</span>
               </h2>
               <p className="text-white/60 text-sm md:text-base leading-relaxed mb-7 max-w-md">
-                Saç ekim merkezleri, diş, estetik ve veteriner klinikleri için yazdık.
+                Diş, estetik ve saç ekimi klinikleri için yazdık.
                 Ajansla çalışsanız da çalışmasanız da uygulayabileceğiniz adım adım sistem.
               </p>
               <ul className="space-y-3 mb-9">
@@ -53,17 +53,17 @@ export default function LeadMagnet() {
                   data-lead-placement="lead-magnet"
                   className="inline-flex items-center justify-center h-14 px-8 rounded-full bg-gold-500 hover:bg-gold-400 text-black font-semibold transition-colors duration-200 active:scale-[0.98]"
                 >
-                  Rehberi ücretsiz indir
+                  Ücretsiz rehberi sayfasında incele
                 </Link>
                 <a
-                  href={whatsappHref("Merhaba, kliniğim için yurt dışından hasta kazanımı hakkında kısa analiz istiyorum.")}
+                  href={whatsappHref("Merhaba, kliniğim için ücretsiz ilk aya başvurmak istiyorum.")}
                   target="_blank"
                   rel="noopener noreferrer"
                   data-lead-placement="lead-magnet"
                   className="inline-flex items-center justify-center gap-2.5 h-14 px-7 rounded-full border border-[#25D366]/50 hover:bg-[#25D366]/10 text-white/85 font-medium transition-colors duration-200 active:scale-[0.98]"
                 >
                   <WhatsAppIcon size={18} className="text-[#25D366]" />
-                  Direkt kısa analiz iste
+                  Ücretsiz ilk ayımı WhatsApp'tan iste
                 </a>
               </div>
             </div>

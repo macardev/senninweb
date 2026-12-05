@@ -78,10 +78,10 @@ export default function LeadDock() {
               ×
             </button>
             <p className="text-sm text-white font-medium leading-snug mb-1">
-              Kliniğinize yurt dışından hasta mı çekmek istiyorsunuz?
+              Kliniğiniz yapay zekâda öneriliyor mu?
             </p>
             <p className="text-xs text-white/60 leading-relaxed mb-3">
-              15 sayfalık ücretsiz rehberde tüm sistemi adım adım anlattık.
+              İlk ay ücretsiz: 30 günde baz rapor, ölçüm ve ilk düzeltmeler. Önce okumak isterseniz 15 sayfalık rehberimiz var.
             </p>
             <Link
               to={GUIDE_PATH}
@@ -89,7 +89,7 @@ export default function LeadDock() {
               onClick={dismissNudge}
               className="inline-flex items-center gap-1.5 text-xs font-semibold text-gold-300 hover:text-gold-400"
             >
-              Rehberi ücretsiz indir
+              Ücretsiz rehberi sayfasında incele
               <span aria-hidden="true">→</span>
             </Link>
           </div>
@@ -102,12 +102,12 @@ export default function LeadDock() {
           tabIndex={visible ? 0 : -1}
           data-lead-placement="dock-fab"
           className="lead-fab group relative flex items-center gap-0 h-14 pl-4 pr-4 rounded-full bg-[#25D366] text-white shadow-[0_12px_40px_-8px_rgba(37,211,102,0.55)] hover:gap-2.5 hover:pr-6"
-          aria-label="WhatsApp'tan yazın"
+          aria-label="Ücretsiz ilk ayınızı WhatsApp'tan isteyin"
         >
           <span className="lead-fab-ring" aria-hidden="true" />
           <WhatsAppIcon size={24} />
           <span className="lead-fab-label text-sm font-semibold whitespace-nowrap">
-            WhatsApp'tan yazın
+            Ücretsiz ilk ayımı WhatsApp'tan iste
           </span>
         </a>
       </div>
@@ -128,7 +128,7 @@ export default function LeadDock() {
             className="flex items-center justify-center gap-2 h-12 rounded-xl bg-[#25D366] text-white text-sm font-semibold active:scale-[0.97] transition-transform duration-150"
           >
             <WhatsAppIcon size={18} />
-            WhatsApp
+            WhatsApp'tan yaz
           </a>
           <a
             href={PHONE_HREF}
@@ -136,7 +136,7 @@ export default function LeadDock() {
             data-lead-placement="mobile-bar"
             className="flex items-center justify-center h-12 rounded-xl border border-white/15 bg-white/[0.04] text-white text-sm font-medium active:scale-[0.97] transition-transform duration-150"
           >
-            Ara
+            Hemen ara
           </a>
           <Link
             to={GUIDE_PATH}
@@ -144,7 +144,7 @@ export default function LeadDock() {
             data-lead-placement="mobile-bar"
             className="flex items-center justify-center h-12 rounded-xl bg-gold-500 text-black text-sm font-semibold active:scale-[0.97] transition-transform duration-150"
           >
-            Ücretsiz Rehber
+            Rehberi incele
           </Link>
         </div>
       </div>

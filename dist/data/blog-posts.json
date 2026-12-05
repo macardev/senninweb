@@ -1,5 +1,32 @@
 [
   {
+    "slug": "ingilizce-klinik-sitesi-yurt-disindan-hasta",
+    "title": "Kliniğinizin İngilizce sitesi hazır. Peki yurt dışındaki hastalar sizi nasıl bulacak?",
+    "shortTitle": "İngilizce klinik sitesi yayına girdikten sonra",
+    "description": "İngilizce sitenizi yayına aldıktan sonra hastanın ilk aramasından randevuya kadar izlediği yolu üç soruyla inceleyin.",
+    "desc": "Yurt dışındaki hasta sizi nerede buluyor, hangi soruyla size ulaşıyor ve bu görüşme nasıl randevuya dönüşüyor?",
+    "tag": "Sağlık Turizmi",
+    "readingTime": "2 dk",
+    "date": "2026-11-30",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "author": "Çağatay Samet Macar",
+    "authorTitle": "Senior Web Developer",
+    "metaDescription": "İngilizce klinik sitenize yurt dışından gelen hastaların sizi nasıl bulduğunu, nasıl iletişime geçtiğini ve nerede randevudan vazgeçtiğini inceleyin.",
+    "schemaUrl": "https://www.senninweb.com/blog/ingilizce-klinik-sitesi-yurt-disindan-hasta",
+    "sections": [
+      {"type":"intro","content":"Geçenlerde bir hekim bana “Web sitemin İngilizcesine ihtiyacım var” dedi. Aklıma şu soru geldi. Diyelim ki siteyi çevirdik ve bugün yayına aldık. Yarın sabah ne değişecek? Yurt dışındaki bir hasta artık sizi okuyabiliyor. Peki sayfanızdan nasıl haberi olacak?"},
+      {"type":"heading2","content":"Hasta kliniğinizi bulabiliyor mu?"},
+      {"type":"paragraph","content":"Dublin’de diş hekimi arayan birini düşünün. Hangi tedaviye ihtiyacı olduğunu biliyor ama kliniğinizin adını hiç duymamış. Sizce Google’a ne yazar? Search Console’u açıp İngilizce tedavi sayfanızın hangi aramalarda göründüğüne bakın. Hastanın arayacağı tedaviyi ve şehri bu listede görebiliyor musunuz?"},
+      {"type":"heading2","content":"Sayfaya gelen kişi neden size yazsın?"},
+      {"type":"paragraph","content":"Şimdi aynı sayfayı telefonunuzda açın. Tedavi için başka bir ülkeye gidecek olsanız kiminle görüşeceğinizi, ilk muayenede neler olacağını, uçak bileti almadan önce soru sorup soramayacağınızı merak etmez miydiniz? Yanıtları bulduğunuzu varsayalım. Aklınıza yeni bir soru geldiğinde o sayfadan kliniğe ulaşabiliyor musunuz?"},
+      {"type":"heading2","content":"Size yazan hastanın randevu alması ne kadar kolay?"},
+      {"type":"paragraph","content":"Bir deney yapın. İngilizce formdan danışma ekibinize bir deneme mesajı gönderin. Gelen yanıtı hastanın gözüyle okuyun. Sizinle kimin iletişime geçeceği, ilk görüşmeyi nasıl ayarlayacağınız ve şimdi ne yapmanız gerektiği anlaşılıyor mu?"},
+      {"type":"paragraph","content":"Pazarlama bütçenizi artırmadan önce geçen ayın üç sayısını yan yana koyun. İngilizce sayfalarınıza kaç ziyaret geldi? Kaç kişi size ulaştı? Bu görüşmelerin kaçı randevuya dönüştü? İnsanlar zaten yazıyorsa birkaç talebi danışma ekibinizle baştan sona incelemek iyi bir başlangıç olabilir."},
+      {"type":"paragraph","isHtml":true,"content":"Sizin kliniğinizde en zor adım hangisi? Bulunmak mı, ilk mesajı almak mı, görüşmeyi randevuya dönüştürmek mi? Nereden başlayacağınızı düşünüyorsanız <a href='/rehber/yurt-disindan-hasta-cekme-rehberi.pdf'>ücretsiz Yurt Dışından Hasta Çekme Rehberi’ni okuyabilirsiniz</a>."}
+    ]
+  },
+  {
     "slug": "ai-gorunurluk-yol-haritasi-2027",
     "title": "AI Görünürlük Yol Haritası 2027: İşletmeler İçin Başlangıç Rehberi",
     "description": "Yapay zeka aramalarında bulunmak isteyen işletmeler için sade, uygulanabilir bir başlangıç rehberi. Web sitesi, sosyal medya, Google İşletme Profili ve güvenilir kaynaklarla 2027'ye hazırlanın.",
@@ -103,7 +130,7 @@
       {
         "type": "paragraph",
         "isHtml": true,
-        "content": "Fiyatlandırma için de aynı açıklık önemli. Standart bir fiyatınız yoksa ücretin hangi ihtiyaçlara göre belirlendiğini ve teklifin nasıl alındığını anlatabilirsiniz. SenninWeb'de de kliniğe özel aylık teklif yaklaşımı kullanıyoruz; kapsamı <a href=\"/hizmet/seo-ve-buyume\">SEO ve büyüme hizmeti sayfamızda</a> açıklıyoruz. Amaç, ziyaretçiyi belirsizlik içinde bırakmamak."
+        "content": "Fiyatlandırma için de aynı açıklık önemli. Standart bir fiyatınız yoksa ücretin hangi ihtiyaçlara göre belirlendiğini ve teklifin nasıl alındığını anlatabilirsiniz. SenninWeb'de de kliniğe özel aylık teklif yaklaşımı kullanıyoruz; kapsamı <a href=\"/hizmet/uluslararasi-seo-backlink\">SEO ve büyüme hizmeti sayfamızda</a> açıklıyoruz. Amaç, ziyaretçiyi belirsizlik içinde bırakmamak."
       },
       {
         "type": "heading2",
@@ -401,7 +428,7 @@
       {
         "type": "finalParagraph",
         "isHtml": true,
-        "content": "Bu yazı sistemin özeti. Hedef ülke testi, 90 günlük yol haritası ve 25 maddelik kontrol listesiyle birlikte tamamını <a href=\"/rehber/yurt-disindan-hasta-cekme\">Yurt Dışından Hasta Çekme Rehberi 2026 (ücretsiz PDF)</a> içinde bulabilirsiniz. Kliniğinize özel değerlendirme isterseniz <a href=\"/hizmet/seo-ve-buyume\">sağlık turizmi SEO hizmetimizi</a> ve <a href=\"/hizmet/web-tasarim\">klinik web sitesi yaklaşımımızı</a> inceleyebilirsiniz."
+        "content": "Bu yazı sistemin özeti. Hedef ülke testi, 90 günlük yol haritası ve 25 maddelik kontrol listesiyle birlikte tamamını <a href=\"/rehber/yurt-disindan-hasta-cekme\">Yurt Dışından Hasta Çekme Rehberi 2026 (ücretsiz PDF)</a> içinde bulabilirsiniz. Kliniğinize özel değerlendirme isterseniz <a href=\"/hizmet/uluslararasi-seo-backlink\">sağlık turizmi SEO hizmetimizi</a> ve <a href=\"/hizmet/web-tasarim\">klinik web sitesi yaklaşımımızı</a> inceleyebilirsiniz."
       },
       {
         "type": "finalCta",

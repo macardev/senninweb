@@ -6,7 +6,7 @@ import { trackLead } from '@/utils/leads'
 // Qualifying questions as one-tap chips: less typing, better-qualified leads.
 // Values map onto the existing EmailJS template fields q1–q3 (no budget/price question on purpose).
 const CHIP_GROUPS = [
-  { name: 'q1', label: 'Klinik türünüz', options: ['Saç ekim merkezi', 'Diş kliniği', 'Estetik / güzellik', 'Veteriner kliniği', 'Diğer'] },
+  { name: 'q1', label: 'Klinik türünüz', options: ['Saç ekim merkezi', 'Diş kliniği', 'Estetik / güzellik', 'Diğer'] },
   { name: 'q2', label: 'Yurt dışından hasta alıyor musunuz?', options: ['Evet, artırmak istiyoruz', 'Az sayıda', 'Henüz değil, başlamak istiyoruz'] },
   { name: 'q3', label: 'Ne zaman başlamak istersiniz?', options: ['Hemen', '1 ay içinde', 'Sadece araştırıyorum'] },
 ]
@@ -413,11 +413,11 @@ const handleSubmit = async (e) => {
                       <>
                         <span className="block w-4 h-4 border-2 border-black/30
                                         border-t-black rounded-full animate-spin" />
-                        Gönderiliyor...
+                        Başvurunuz gönderiliyor...
                       </>
                     ) : (
                       <>
-                        Ücretsiz Teklif İste
+                        Başvurumu gönder
                         <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
                           <path d="M3 7h8M7 3l4 4-4 4"
                             stroke="currentColor" strokeWidth="1.5"

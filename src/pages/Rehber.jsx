@@ -6,9 +6,9 @@ import GuideBook from "@/components/ui/GuideBook"
 import { whatsappHref, trackLead, GUIDE_PDF_URL as PDF_URL } from "@/utils/leads"
 import useReleaseStaticBody from "@/hooks/useReleaseStaticBody"
 const TITLE = "Yurt Dışından Hasta Çekme Rehberi 2026 (Ücretsiz PDF) | SenninWeb"
-const DESCRIPTION = "Saç ekim merkezleri, diş, estetik ve veteriner klinikleri için ücretsiz rehber: hedef ülke seçimi, çok dilli site, uluslararası SEO, backlink ve WhatsApp'ta hastaya dönüşüm."
+const DESCRIPTION = "Diş, estetik ve saç ekimi klinikleri için ücretsiz rehber: hedef ülke seçimi, çok dilli site, uluslararası SEO, backlink ve WhatsApp'ta hastaya dönüşüm."
 
-const CLINIC_TYPES = ["Saç ekim merkezi", "Diş kliniği", "Estetik / güzellik", "Veteriner kliniği", "Diğer"]
+const CLINIC_TYPES = ["Saç ekim merkezi", "Diş kliniği", "Estetik / güzellik", "Diğer"]
 
 const CHAPTERS = [
   ["Uluslararası hasta nasıl karar veriyor?", "7 aşamalı hasta yolculuğu ve kliniklerin en çok kaybettiği noktalar"],
@@ -134,7 +134,7 @@ export default function Rehber() {
               <span className="text-gold-gradient">rehberi 2026</span>
             </h1>
             <p className="text-white/65 text-base md:text-lg leading-relaxed mb-8 max-w-xl">
-              Saç ekim merkezleri, diş klinikleri, estetik ve veteriner klinikleri için:
+              Diş, estetik ve saç ekimi klinikleri için:
               yurtdışından hasta bulma sürecini hedef ülke seçiminden sağlık turizmi SEO'suna,
               hastanın kendi dilinde Google'da bulunmaktan WhatsApp'a gelen yabancı hasta talebini
               randevuya dönüştürmeye kadar adım adım anlatan sistem.
@@ -258,7 +258,7 @@ export default function Rehber() {
           <div className="mt-14 p-8 rounded-2xl border border-white/8 bg-white/[0.02]">
             <h2 className="font-display font-bold text-2xl text-white mb-3">Bu rehber kimin için?</h2>
             <p className="text-white/60 leading-relaxed">
-              Türkiye'de hizmet veren ve yurt dışından hasta çekmek isteyen saç ekim, diş, estetik ve veteriner
+              Türkiye'de hizmet veren ve yurt dışından hasta çekmek isteyen diş, estetik ve saç ekimi
               kliniklerinin sahipleri ve yöneticileri için. 2025'te değişen yetki belgesi ve tanıtım yönetmeliği
               kurallarını, yurt dışına yönelik ayrı sağlık turizmi web sitesi gerekliliğini de kapsar. Reklama sürekli bütçe harcamak yerine hedef ülkede Google'da kalıcı
               olarak bulunmak, aracı platformlara bağımlılığı azaltmak ve gelen her talebi randevuya

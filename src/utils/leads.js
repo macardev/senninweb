@@ -5,13 +5,15 @@ export const EMAIL = "business@senninweb.com"
 export const GUIDE_PATH = "/rehber/yurt-disindan-hasta-cekme"
 export const GUIDE_PDF_URL = "/rehber/yurt-disindan-hasta-cekme-rehberi.pdf"
 
-const DEFAULT_MESSAGE = "Merhaba, kliniğim için yurt dışından hasta kazanımı hakkında bilgi almak istiyorum."
+const DEFAULT_MESSAGE = "Merhaba, kliniğim için ücretsiz ilk aya başvurmak istiyorum."
 
 // Path-aware opener so the first WhatsApp message already tells us what the lead wants
 const PATH_MESSAGES = [
-  ["/hizmet/web-tasarim", "Merhaba, kliniğim için yurt dışına yönelik çok dilli bir web sitesi planlıyorum. Kısa analiz alabilir miyim?"],
-  ["/hizmet/seo-ve-buyume", "Merhaba, kliniğimin hedef ülkede Google'da görünmesi için sağlık turizmi SEO hizmetiniz hakkında bilgi almak istiyorum."],
-  ["/hizmet/dijital-pazarlama", "Merhaba, kliniğim için yurt dışından hasta kazanımı (WhatsApp akışı ve pazarlama) hakkında bilgi almak istiyorum."],
+  ["/hizmet/ai-gorunurluk", "Merhaba, kliniğimin ChatGPT ve Google'da önerilmesi için ücretsiz ilk aya başvurmak istiyorum."],
+  ["/hizmet/donusum-optimizasyonu", "Merhaba, sitemize gelen ziyaretçilerin randevu talebine dönüşmesi için ücretsiz ilk aya başvurmak istiyorum."],
+  ["/hizmet/satis-odakli-icerik", "Merhaba, kliniğimin tedavi sayfaları ve içerikleri için ücretsiz ilk aya başvurmak istiyorum."],
+  ["/hizmet/uluslararasi-seo-backlink", "Merhaba, kliniğimin hedef ülkede görünmesi için uluslararası SEO hakkında ücretsiz ilk aya başvurmak istiyorum."],
+  ["/hizmet/web-tasarim", "Merhaba, kliniğim için size özel bir web sitesi projesi hakkında teklif almak istiyorum."],
   ["/blog/yurt-disindan-hasta", "Merhaba, yurt dışından hasta çekme yazınızı okudum. Kliniğim için kısa analiz istiyorum."],
   ["/kocaeli", "Merhaba, Kocaeli'deki işletmem için web sitesi / SEO hakkında bilgi almak istiyorum."],
   ["/bilecik", "Merhaba, Bilecik'teki işletmem için web sitesi / SEO hakkında bilgi almak istiyorum."],

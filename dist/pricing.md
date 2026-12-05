@@ -1,21 +1,21 @@
-# Pricing — Sennin Web
+# Pricing — SenninWeb
 
-## Hasta Kazanım Paketi (tek paket)
-- Price: Kliniğe özel aylık teklif (ücretsiz kısa analizin ardından hazırlanır; fiyat aralığı yayımlanmaz)
-- Who: Yurt dışından hasta çekmek isteyen sağlık klinikleri — saç ekim merkezleri, diş klinikleri, estetik & güzellik klinikleri, veteriner klinikleri
-- Includes:
-  - Size özel web sitesi tasarımı ve geliştirmesi (pakete dahil, ayrıca ücretlendirilmez). Hazır şablon kullanılmaz; tasarım ve animasyon kapsamı ihtiyaca göre belirlenir.
-  - Çok dilli yapı (hreflang), tedavi / doktor / fiyat sayfaları, mobil performans (Core Web Vitals)
-  - Uluslararası SEO: hedef dilde anahtar kelime ve içerik, schema, Google İşletme Profili, yapay zekâ aramalarında görünürlük
-  - Hedef ülkeden backlink ve dizin çalışmaları
-  - WhatsApp hasta karşılama ve takip akışı, ülke/sayfa bazında ölçüm, aylık performans raporu
-- Teklifi belirleyenler: hedef ülke ve dil sayısı, tedavi/sayfa sayısı, backlink hacmi, tasarım ve animasyon kapsamı
+SenninWeb helps private clinics (dental, aesthetic and hair restoration) get recommended by AI assistants and turn more website visitors into booked enquiries.
 
-## Ücretsiz kaynaklar
-- Yurt Dışından Hasta Çekme Rehberi (PDF, 15 sayfa): https://www.senninweb.com/rehber/yurt-disindan-hasta-cekme
-- Ücretsiz kısa analiz: WhatsApp +90 531 405 15 84
+## How pricing works
+- **First month: free.** No card, no contract. In 30 days the clinic receives an AI visibility baseline report, enquiry tracking, entity and structured data fixes, quick conversion fixes, and a month-one report with a six-month plan.
+- **After the first month:** a six-month plan with a monthly fee tailored to the clinic. The proposal includes options. Prices are not published.
+- **What sets the fee:** target markets and languages, number of treatments, scope of content, and (in the most comprehensive plan) international link building.
+- **Custom website:** a separate one-off project, quoted on its own. Not part of the monthly plans.
+- **Capacity:** up to six clinics at a time.
+- **No guarantees** of rankings, AI recommendations or patient numbers. We commit to the work, measurement and transparent reporting.
 
-## İletişim
-- Website: https://www.senninweb.com
+## Fiyatlandırma (TR)
+- İlk ay ücretsiz; kart ve sözleşme yok.
+- Sonrasında kliniğe özel aylık ücretle 6 aylık plan; teklif seçenekli hazırlanır, fiyatlar yayımlanmaz.
+- Web sitesi ayrı, tek seferlik projedir.
+
+## Contact
+- Apply (EN): https://www.senninweb.com/en#contact
+- WhatsApp: +90 531 405 15 84 (https://wa.me/905314051584)
 - Email: business@senninweb.com
-- Phone / WhatsApp: +90 (531) 405 15 84

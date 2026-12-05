@@ -14,9 +14,7 @@ const BlogPost = lazy(() => import("@/pages/BlogPost"))
 const Bilecik = lazy(() => import("@/pages/Bilecik"))
 const Kocaeli = lazy(() => import("@/pages/Kocaeli"))
 const SSS = lazy(() => import("@/pages/SSS"))
-const HizmetWebTasarim = lazy(() => import("@/pages/HizmetWebTasarim"))
-const HizmetSeoVeBuyume = lazy(() => import("@/pages/HizmetSeoVeBuyume"))
-const HizmetDijitalPazarlama = lazy(() => import("@/pages/HizmetDijitalPazarlama"))
+const HizmetPage = lazy(() => import("@/pages/HizmetPage"))
 const Rehber = lazy(() => import("@/pages/Rehber"))
 const NotFound = lazy(() => import("@/pages/NotFound"))
 
@@ -64,19 +62,9 @@ export default function App() {
               <SSS />
             </Suspense>
           } />
-          <Route path="/hizmet/web-tasarim" element={
+          <Route path="/hizmet/:slug" element={
             <Suspense fallback={<div className="min-h-screen bg-black" />}>
-              <HizmetWebTasarim />
-            </Suspense>
-          } />
-          <Route path="/hizmet/seo-ve-buyume" element={
-            <Suspense fallback={<div className="min-h-screen bg-black" />}>
-              <HizmetSeoVeBuyume />
-            </Suspense>
-          } />
-          <Route path="/hizmet/dijital-pazarlama" element={
-            <Suspense fallback={<div className="min-h-screen bg-black" />}>
-              <HizmetDijitalPazarlama />
+              <HizmetPage />
             </Suspense>
           } />
           <Route path="/rehber/yurt-disindan-hasta-cekme" element={

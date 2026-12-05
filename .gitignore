@@ -1,3 +1,6 @@
 node_modules
 .env
 logs/
+
+# Internal offer with pricing — never publish (repo is public)
+reports/offer-v1.md

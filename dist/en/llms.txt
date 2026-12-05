@@ -1,0 +1,33 @@
+# SenninWeb
+
+> SenninWeb helps private clinics (dental, aesthetic and hair restoration) get recommended by AI assistants and turn more website visitors into booked enquiries.
+
+We work with clinics in the UK, Ireland, the EU, the Gulf and the US, and with Turkish clinics that serve international patients. Founder: Çağatay Samet Macar. Languages: English and Turkish.
+
+## How we work
+
+- First month free: AI visibility baseline report, enquiry tracking, entity and structured data fixes, quick conversion fixes, and a month-one report with a six-month plan.
+- After the first month: a six-month plan with a monthly fee tailored to the clinic (markets, treatments, scope). Prices are given in a proposal, not published.
+- Capacity: up to six clinics at a time.
+- No guarantees of rankings, AI recommendations or patient numbers; we commit to the work, measurement and reporting.
+- A new website is a separate one-off project, not part of the monthly plans.
+
+## Clinic resources
+
+- [English home](https://www.senninweb.com/en): Services, first-month plan, founder and contact form.
+- [Dental website example](https://www.senninweb.com/demo/dental/): Fictional practice with sample treatments and fees.
+- [Attracting Patients from Abroad](https://www.senninweb.com/rehber/patient-enquiry-playbook.pdf): English PDF guide.
+
+## Services
+
+- [AI Visibility](https://www.senninweb.com/en/services/ai-visibility): Find out what ChatGPT, Perplexity, Gemini and Google AI Overviews say about your clinic, then fix the pages, listings and structured data they rely on.
+- [Website Conversion (CRO)](https://www.senninweb.com/en/services/cro-updates): Measure every call, WhatsApp message and form, then improve the buttons, forms and wording where patients drop off.
+- [Copywriting That Sells](https://www.senninweb.com/en/services/copywriting-that-sells): Treatment pages and articles that answer real patient questions and give the reader a natural next step.
+- [International SEO & Link Building](https://www.senninweb.com/en/services/international-seo-link-building): Target-country search plans, hreflang and links from respected sites in the countries you want patients from.
+- [Unique Website Design](https://www.senninweb.com/en/services/unique-website-design): A custom website that shows patients what makes your practice distinctive and makes it easy to book. A separate one-off project.
+
+## Articles
+
+- [Clinic blog](https://www.senninweb.com/en/blog)
+- [Your Clinic Website Is in English. How Will International Patients Find You?](https://www.senninweb.com/en/blog/english-clinic-website-international-patients): Once your English website goes live, follow a patient from their first search to a booked appointment. Where does the journey stop?
+- [5 Things Health Practices Should Stop Doing to Get More Booked Appointments From Their Website](https://www.senninweb.com/en/blog/5-clinic-website-mistakes): Five changes to help patients understand your treatments, trust your practice and book an appointment on your clinic website.

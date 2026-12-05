@@ -5,7 +5,8 @@ import { SERVICES, serviceJsonLd, serviceFaqJsonLd } from './src/data/services.j
 import { blogContact } from './src/content/blogContact.js'
 import { englishPosts } from './src/data/englishPosts.js'
 import { englishHero } from './src/content/englishHero.js'
-import { services as englishServices, servicePath } from './src/data/englishServices.js'
+import { EN_TITLE, EN_DESCRIPTION, EN_ENTITY, firstMonth as englishFirstMonth, faqItems as englishFaq } from './src/content/englishLanding.js'
+import { services as englishServices, servicePath, serviceJsonLd as englishServiceJsonLd } from './src/data/englishServices.js'
 import { englishBlogPage, blogPath, articlePath } from './src/content/englishBlog.js'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
@@ -88,9 +89,11 @@ function rich(str, isHtml) {
 }
 
 const NAV_LINKS = [
-  ['/hizmet/web-tasarim', 'Sağlık Turizmi Web Sitesi'],
-  ['/hizmet/seo-ve-buyume', 'Sağlık Turizmi SEO'],
-  ['/hizmet/dijital-pazarlama', 'Sağlık Turizmi Dijital Pazarlama'],
+  ['/hizmet/ai-gorunurluk', 'AI Görünürlük'],
+  ['/hizmet/donusum-optimizasyonu', 'Dönüşüm Optimizasyonu'],
+  ['/hizmet/satis-odakli-icerik', 'Satış Odaklı İçerik'],
+  ['/hizmet/uluslararasi-seo-backlink', 'Uluslararası SEO ve Backlink'],
+  ['/hizmet/web-tasarim', 'Size Özel Web Sitesi'],
   ['/kocaeli', 'Kocaeli'],
   ['/bilecik', 'Bilecik'],
   ['/rehber/yurt-disindan-hasta-cekme', 'Yurt Dışından Hasta Çekme Rehberi'],
@@ -215,7 +218,7 @@ function serviceMarkdown(service) {
     else if (s.type === 'section') out.push(md(s.content), '', ...s.subsections.flatMap(sub => [`### ${sub.heading}`, md(sub.content), '']))
     else if (s.type === 'comparisonTable') out.push(`## ${s.title}`, '', `| ${s.headers.join(' | ')} |`, `| ${s.headers.map(() => '---').join(' | ')} |`, ...s.rows.map(r => `| ${r.join(' | ')} |`), '')
     else if (s.type === 'faq') out.push(`## ${s.title}`, '', ...s.items.flatMap(i => [`### ${i.q}`, md(i.a), '']))
-    else if (s.type === 'finalCta') out.push(`**${s.question}** ${s.ctaText}`, '', 'Ücretsiz rehber: https://www.senninweb.com/rehber/yurt-disindan-hasta-cekme', '')
+    else if (s.type === 'finalCta') out.push(`**${s.question}** ${s.ctaText}`, '', 'WhatsApp: https://wa.me/905314051584 · Ücretsiz rehber: https://www.senninweb.com/rehber/yurt-disindan-hasta-cekme', '')
   }
   return out.join('\n')
 }
@@ -230,7 +233,7 @@ function blogIndexBody() {
 
 // Mirrors the hero copy and chapter list of src/pages/Rehber.jsx
 function guideBody() {
-  const lead = "Saç ekim merkezleri, diş klinikleri, estetik ve veteriner klinikleri için: yurtdışından hasta bulma sürecini hedef ülke seçiminden sağlık turizmi SEO'suna, hastanın kendi dilinde Google'da bulunmaktan WhatsApp'a gelen yabancı hasta talebini randevuya dönüştürmeye kadar adım adım anlatan sistem."
+  const lead = "Diş, estetik ve saç ekimi klinikleri için: yurtdışından hasta bulma sürecini hedef ülke seçiminden sağlık turizmi SEO'suna, hastanın kendi dilinde Google'da bulunmaktan WhatsApp'a gelen yabancı hasta talebini randevuya dönüştürmeye kadar adım adım anlatan sistem."
   const chapters = [
     'Uluslararası hasta nasıl karar veriyor?', 'Doğru hedef ülkeyi seçmek', 'Yasal zemin ve güven temeli (yetki belgesi, 2025 tanıtım yönetmeliği, KVKK/GDPR)',
     'Çok dilli sağlık turizmi web sitesi', "Hedef ülkede Google'da görünmek", 'Hedef ülkeden otorite kazanmak (backlink)', 'Güven sinyalleri ve sosyal kanıt',
@@ -242,11 +245,11 @@ function guideBody() {
 // SSS: same source (src/data/faqs.json) as src/pages/SSS.jsx
 function faqBody() {
   const qa = faqs.map(f => `<h2 style="color:#FFF;font-size:1.15rem">${escapeHtml(f.question)}</h2><p style="white-space:pre-line">${escapeHtml(f.answer)}</p>`).join('')
-  return `<main style="${BODY_STYLE}"><h1 style="${H1_STYLE}">Sıkça Sorulan Sorular</h1><p>Yurt dışından hasta çekmek isteyen saç ekim, diş, estetik ve veteriner kliniklerinin en çok sorduğu sorular.</p>${qa}${navHtml()}</main>`
+  return `<main style="${BODY_STYLE}"><h1 style="${H1_STYLE}">Sıkça Sorulan Sorular</h1><p>Diş, estetik ve saç ekimi kliniklerinin en çok sorduğu sorular.</p>${qa}${navHtml()}</main>`
 }
 
 function faqMarkdown() {
-  return ['# Sık Sorulan Sorular | SenninWeb', '', '> Sağlık turizmi web sitesi, SEO ve Hasta Kazanım Paketi hakkında kliniklerin en çok sorduğu sorular.', '', 'URL: https://www.senninweb.com/sss', '',
+  return ['# Sık Sorulan Sorular | SenninWeb', '', '> AI görünürlük, dönüşüm optimizasyonu, ücretsiz ilk ay, 6 aylık plan, web sitesi projesi ve yetki belgesi hakkında kliniklerin en çok sorduğu sorular.', '', 'URL: https://www.senninweb.com/sss', '',
     ...faqs.flatMap(f => [`## ${f.question}`, '', f.answer, ''])].join('\n')
 }
 
@@ -272,7 +275,7 @@ const homeHtml = indexHtml
     `
     <link rel="canonical" href="https://www.senninweb.com/">
     <link rel="alternate" hreflang="tr" href="https://www.senninweb.com/">
-    <link rel="alternate" hreflang="en-IE" href="https://www.senninweb.com/en">
+    <link rel="alternate" hreflang="en" href="https://www.senninweb.com/en">
     <link rel="alternate" hreflang="x-default" href="https://www.senninweb.com/">`
   )
   .replace('</head>', `  <meta property="og:title" content="${homeTitle}">
@@ -291,55 +294,56 @@ writeFileSync(distHtmlPath, homeHtml, 'utf-8')
 // ── Prerender static HTML pages ──
 console.log('\n📄 Prerendering static pages:')
 
-const faqItemsForEnglish = [
-  ['Do you only work with clinics in Turkey?', 'No. This English service is built for private clinics in Ireland that want a stronger website, clearer patient journeys and visibility in selected European markets.'],
-  ['Can you work with our existing brand?', 'Yes. We can retain your identity and rebuild the website around clearer treatment information, stronger proof and a more direct enquiry path.'],
-  ['Do you guarantee patient numbers or Google rankings?', 'No responsible agency can guarantee either. We agree on measurable work such as technical health, qualified visibility, enquiry quality and conversion points.'],
-  ['What does the first review include?', 'We review your website, treatment structure, search visibility and enquiry journey, then share the most important opportunities.'],
-  ['Will the site support more than one country?', 'Yes. We plan country and language architecture, hreflang, local search intent and market-specific treatment pages.'],
-]
-
 function englishBody() {
-  return `<main lang="en-IE">${englishHero}<div style="${BODY_STYLE}">
-    <nav><a href="/en/blog">Clinic blog</a> · <a href="#about">About the founder</a></nav>
-    <nav aria-label="Services">${englishServices.map(s => `<a href="${servicePath(s)}">${escapeHtml(s.name)}</a>`).join(' · ')}</nav>
-    <section id="free-book"><h2>Attracting Patients from Abroad</h2><p>Free e-book. 15 pages. No email required. The English translation of our original guide, with a 90-day roadmap and a 25-point checklist. Examples and legal references retain the original guide's Turkish context.</p><a href="/rehber/patient-enquiry-playbook.pdf" download>Download my free e-book (PDF)</a><p>After reading, <a href="https://wa.me/905314051584?text=Hello%2C%20I%20read%20your%20Attracting%20Patients%20from%20Abroad%20guide%20and%20would%20like%20a%20free%20clinic%20website%20review.">discuss your clinic on WhatsApp</a>.</p></section>
-    <section><h2>Built for private clinics</h2><p>SenninWeb combines clear treatment content, custom design, technical SEO and a practical enquiry journey.</p></section>
-    <section><h2>Start with your clinic</h2><p>Dental, aesthetic, hair restoration and private clinics receive a website and search plan shaped around their treatments and patient questions.</p></section>
-    <section><h2>A patient journey you can measure</h2><h3>Clarify</h3><p>Define treatments, markets and patient questions.</p><h3>Build</h3><p>Create a custom English website and direct enquiry route.</p><h3>Reach</h3><p>Structure international SEO around real search intent.</p><h3>Convert</h3><p>Measure calls, messages and forms.</p></section>
-    <section id="about"><h2>Çağatay Samet Macar</h2><p>Founder of SenninWeb, working with clinics on the journey from first search to booked appointment.</p><img src="/images/en/cagatay-ink.webp" width="360" height="407" loading="lazy" alt="Ink illustration of Çağatay Samet Macar"><p><a href="https://www.linkedin.com/in/çağatay-samet-macar-5bb930411/">Çağatay on LinkedIn</a></p></section>
-    <section><h2>Questions before we begin</h2>${faqItemsForEnglish.map(([q, a]) => `<h3>${escapeHtml(q)}</h3><p>${escapeHtml(a)}</p>`).join('')}</section>
-    <p><a href="mailto:business@senninweb.com?subject=Irish%20clinic%20review">Request a clinic review</a></p>
+  const faq = englishFaq.map(([q, a]) => `<h3>${escapeHtml(q)}</h3><p>${escapeHtml(a)}</p>`).join('')
+  const weeks = englishFirstMonth.map(([w, work, result]) => `<h3>${escapeHtml(w)}</h3><p>${escapeHtml(work)}</p><p>You get: ${escapeHtml(result)}</p>`).join('')
+  return `<main lang="en">${englishHero}<div style="${BODY_STYLE}">
+    <p>${escapeHtml(EN_ENTITY)}</p>
+    <section id="services"><h2>What we do</h2>${englishServices.map(s => `<h3><a href="${servicePath(s)}">${escapeHtml(s.name)}</a></h3><p>${escapeHtml(s.description)}</p>`).join('')}</section>
+    <section id="first-month"><h2>Your first 30 days, free</h2><p>Before you pay anything, you see what we found, what we changed and what moved.</p>${weeks}<p>AI visibility and links usually take two to three months to show their full effect.</p><h3>After the first month</h3><p>If you want to continue, we agree a six-month plan with a monthly fee tailored to your clinic. If you don't, you pay nothing, and the report and fixes stay with you.</p></section>
+    <section id="about"><img src="/images/cagatay-macar-biometrik.webp" width="176" height="176" loading="lazy" alt="Photo of Çağatay Samet Macar, founder of SenninWeb"><h2>Çağatay Samet Macar</h2><p>Founder of SenninWeb. Works with up to six clinics at a time, from the first search to the conversation with reception.</p><p><a href="https://www.linkedin.com/in/çağatay-samet-macar-5bb930411/">Çağatay on LinkedIn</a></p></section>
+    <section id="free-book"><h2>Attracting Patients from Abroad</h2><p>Free e-book: a 90-day roadmap and a 25-point checklist.</p><a href="/rehber/patient-enquiry-playbook.pdf" download>Download the free e-book (PDF)</a></section>
+    <section id="faq"><h2>Before we begin</h2>${faq}</section>
+    <section id="contact"><h2>Apply for a free first month</h2><p><a href="https://wa.me/905314051584?text=${encodeURIComponent("Hello, I'd like to apply for a free first month for my clinic.")}">Apply on WhatsApp</a> · <a href="mailto:business@senninweb.com?subject=Free%20first%20month%20application">Email your application</a></p></section>
   </div></main>`
 }
 
 prerender(
   '/en',
-  'Web Design & International SEO for Irish Clinics | SenninWeb',
-  'Patient-focused websites and international SEO for dental, aesthetic, hair restoration and private clinics in Ireland. Reach patients across Europe with SenninWeb.',
+  EN_TITLE,
+  EN_DESCRIPTION,
   {
-    lang: 'en-IE',
+    lang: 'en',
     bodyHtml: englishBody(),
     alternates: [
-      { lang: 'en-IE', href: 'https://www.senninweb.com/en' },
+      { lang: 'en', href: 'https://www.senninweb.com/en' },
       { lang: 'tr', href: 'https://www.senninweb.com/' },
       { lang: 'x-default', href: 'https://www.senninweb.com/' },
     ],
-    jsonLd: {
-      '@context': 'https://schema.org', '@type': 'ProfessionalService', name: 'SenninWeb',
-      url: 'https://www.senninweb.com/en', inLanguage: 'en-IE',
-      areaServed: { '@type': 'Country', name: 'Ireland' },
-      serviceType: ['Healthcare website design', 'International SEO', 'Patient acquisition strategy'],
-    },
+    jsonLd: [
+      {
+        '@context': 'https://schema.org', '@type': 'ProfessionalService', name: 'SenninWeb',
+        url: 'https://www.senninweb.com/en', description: EN_DESCRIPTION, inLanguage: 'en',
+        parentOrganization: { '@id': 'https://www.senninweb.com' },
+        founder: { '@type': 'Person', name: 'Çağatay Samet Macar', image: 'https://www.senninweb.com/images/cagatay-macar-biometrik.webp', url: 'https://www.linkedin.com/in/%C3%A7a%C4%9Fatay-samet-macar-5bb930411/' },
+        areaServed: ['United Kingdom', 'Ireland', 'European Union', 'United Arab Emirates', 'United States', 'Turkey'].map(name => ({ '@type': 'Place', name })),
+        availableLanguage: ['English', 'Turkish'],
+        serviceType: englishServices.map(s => s.name),
+      },
+      {
+        '@context': 'https://schema.org', '@type': 'FAQPage',
+        mainEntity: englishFaq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+      },
+    ],
   }
 )
 
 // Static pages
 prerender(
   '/hakkimizda',
-  'Hakkımızda: SenninWeb Web Tasarım & SEO Ajansı',
-  "SenninWeb'i tanıyın: KOBİ'ler için premium web tasarım ve SEO çözümleri üreten butik ajans. Çalışma sürecimizi keşfedin, ücretsiz teklif alın.",
-  { bodyHtml: pageBody('Çağatay Macar — SenninWeb Kurucusu', "KOBİ'ler için premium web tasarım ve SEO çözümleri üreten butik ajans. Çalışma sürecimizi keşfedin, ücretsiz teklif alın.") }
+  'Hakkımızda: SenninWeb, Klinikler İçin AI Görünürlük ve Dönüşüm',
+  "SenninWeb'i ve kurucusu Çağatay Samet Macar'ı tanıyın: diş, estetik ve saç ekimi kliniklerine AI görünürlük ve dönüşüm optimizasyonu. İlk ay ücretsiz.",
+  { bodyHtml: pageBody('Çağatay Samet Macar — SenninWeb Kurucusu', "SenninWeb, özel kliniklerin (diş, estetik, saç ekimi) yapay zekâ asistanlarında önerilmesine ve web sitesi ziyaretçilerinin randevu talebine dönüşmesine yardımcı olur. Kurucu Çağatay Samet Macar aynı anda en fazla 6 klinikle çalışır.") }
 )
 prerender(
   '/blog',
@@ -361,14 +365,14 @@ prerender(
 )
 prerender(
   '/sss',
-  'Sağlık Turizmi Web Sitesi & SEO: Sık Sorulan Sorular | SenninWeb',
-  "Hasta Kazanım Paketi, yetki belgesi, yurt dışına yönelik site, sağlık turizmi SEO'su ve WhatsApp hasta akışı hakkında kliniklerin en çok sorduğu sorular.",
+  'Klinikler İçin AI Görünürlük ve Dönüşüm: Sık Sorulan Sorular | SenninWeb',
+  "AI görünürlük, dönüşüm optimizasyonu, ücretsiz ilk ay, 6 aylık plan, web sitesi projesi ve yetki belgesi hakkında kliniklerin en çok sorduğu sorular.",
   {
     bodyHtml: faqBody(),
     jsonLd: {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "name": "Sağlık Turizmi Web Sitesi & SEO: Sık Sorulan Sorular | SenninWeb",
+      "name": "Klinikler İçin AI Görünürlük ve Dönüşüm: Sık Sorulan Sorular | SenninWeb",
       "mainEntity": faqs.map(f => ({
         "@type": "Question",
         "name": f.question,
@@ -382,6 +386,11 @@ writeFileSync(resolve(publicDir, 'docs', 'sss.md'), faqMarkdown(), 'utf-8')
 for (const service of Object.values(SERVICES)) {
   prerender(service.path, service.title, service.metaDescription, {
     bodyHtml: serviceBody(service),
+    alternates: [
+      { lang: 'tr', href: `https://www.senninweb.com${service.path}` },
+      { lang: 'en', href: `https://www.senninweb.com${service.enPath}` },
+      { lang: 'x-default', href: `https://www.senninweb.com${service.path}` },
+    ],
     jsonLd: [serviceJsonLd(service, `https://www.senninweb.com${service.path}`), serviceFaqJsonLd(service)].filter(Boolean),
   })
   writeFileSync(resolve(publicDir, 'docs', `${service.path.slice(1)}.md`), serviceMarkdown(service), 'utf-8')
@@ -390,7 +399,7 @@ for (const service of Object.values(SERVICES)) {
 prerender(
   '/rehber/yurt-disindan-hasta-cekme',
   'Yurt Dışından Hasta Çekme Rehberi 2026 (Ücretsiz PDF) | SenninWeb',
-  "Saç ekim merkezleri, diş, estetik ve veteriner klinikleri için ücretsiz rehber: hedef ülke seçimi, çok dilli site, uluslararası SEO, backlink ve WhatsApp'ta hastaya dönüşüm.",
+  "Diş, estetik ve saç ekimi klinikleri için ücretsiz rehber: hedef ülke seçimi, çok dilli site, uluslararası SEO, backlink ve WhatsApp'ta hastaya dönüşüm.",
   { bodyHtml: guideBody() }
 )
 
@@ -413,15 +422,28 @@ for (const post of [null, ...englishPosts]) {
 const siteUrl = 'https://www.senninweb.com'
 for (const item of englishServices) {
   const path = servicePath(item)
-  const bodyHtml = `<article class="clinic-blog"><a href="/en">SenninWeb</a><div class="clinic-blog-copy"><h1>${escapeHtml(item.name)}</h1><p>${escapeHtml(item.lead)}</p>${item.paragraphs.map(p => '<p>' + escapeHtml(p) + '</p>').join('')}${item.source ? '<p><a href="' + escapeAttr(item.source[1]) + '">' + escapeHtml(item.source[0]) + '</a></p>' : ''}<a class="en-cta" href="/en#contact">${escapeHtml(item.cta)}</a></div></article>`
-  prerender(path, item.name + ' | SenninWeb', item.description, { lang:'en-IE', bodyHtml,
-    jsonLd:{ '@context':'https://schema.org', '@type':'Service', name:item.name, description:item.description, url:siteUrl + path } })
+  const list = arr => '<ul>' + arr.map(t => '<li>' + escapeHtml(t) + '</li>').join('') + '</ul>'
+  const bodyHtml = `<article class="clinic-blog"><a href="/en">SenninWeb</a><div class="clinic-blog-copy"><h1>${escapeHtml(item.name)}</h1><p>${escapeHtml(item.lead)}</p>${item.paragraphs.map(p => '<p>' + escapeHtml(p) + '</p>').join('')}${item.source ? '<p><a href="' + escapeAttr(item.source[1]) + '">' + escapeHtml(item.source[0]) + '</a></p>' : ''}<h2>What’s included</h2>${list(item.included)}<h2>How we measure it</h2><p>${escapeHtml(item.measure)}</p><h2>Questions</h2>${item.faqs.map(([q, a]) => '<h3>' + escapeHtml(q) + '</h3><p>' + escapeHtml(a) + '</p>').join('')}<h2>Start with a free first month</h2><p>In 30 days you get an AI visibility baseline, enquiry tracking, structured data fixes and quick conversion fixes. No card, no contract for the first month. We work with up to six clinics at a time.</p><a class="en-cta" href="/en#contact">Apply for my free first month</a></div></article>`
+  prerender(path, item.name + ' | SenninWeb', item.description, { lang: 'en', bodyHtml,
+    alternates: [
+      { lang: 'en', href: siteUrl + path },
+      { lang: 'tr', href: siteUrl + item.trPath },
+      { lang: 'x-default', href: siteUrl + path },
+    ],
+    jsonLd: englishServiceJsonLd(item) })
 }
 writeFileSync(resolve(distDir, 'en/llms.txt'), [
-  '# SenninWeb for clinics in Ireland', '',
-  '> SenninWeb designs clinic websites and helps patients find treatments and contact the practice.', '',
+  '# SenninWeb', '',
+  '> SenninWeb helps private clinics (dental, aesthetic and hair restoration) get recommended by AI assistants and turn more website visitors into booked enquiries.', '',
+  'We work with clinics in the UK, Ireland, the EU, the Gulf and the US, and with Turkish clinics that serve international patients. Founder: Çağatay Samet Macar. Languages: English and Turkish.', '',
+  '## How we work', '',
+  '- First month free: AI visibility baseline report, enquiry tracking, entity and structured data fixes, quick conversion fixes, and a month-one report with a six-month plan.',
+  '- After the first month: a six-month plan with a monthly fee tailored to the clinic (markets, treatments, scope). Prices are given in a proposal, not published.',
+  '- Capacity: up to six clinics at a time.',
+  '- No guarantees of rankings, AI recommendations or patient numbers; we commit to the work, measurement and reporting.',
+  '- A new website is a separate one-off project, not part of the monthly plans.', '',
   '## Clinic resources', '',
-  `- [English home](${siteUrl}/en): Services, founder and contact details.`,
+  `- [English home](${siteUrl}/en): Services, first-month plan, founder and contact form.`,
   `- [Dental website example](${siteUrl}/demo/dental/): Fictional practice with sample treatments and fees.`,
   `- [Attracting Patients from Abroad](${siteUrl}/rehber/patient-enquiry-playbook.pdf): English PDF guide.`,
   '', '## Services', '', ...englishServices.map(s => `- [${s.name}](${siteUrl}${servicePath(s)}): ${s.description}`),
@@ -429,7 +451,7 @@ writeFileSync(resolve(distDir, 'en/llms.txt'), [
   ...englishPosts.map(post => `- [${post.title}](${siteUrl}${articlePath(post)}): ${post.description}`), ''
 ].join('\n'))
 const pages = [
-  ...englishServices.map(s => ({ loc: servicePath(s), priority: '0.8', lastmod: '2026-11-19' })),
+  ...englishServices.map(s => ({ loc: servicePath(s), priority: '0.8', lastmod: '2026-12-05' })),
   { loc: blogPath, priority: '0.8', lastmod: englishPosts.map(p => p.date).sort().at(-1) },
   ...englishPosts.map(p => ({ loc: articlePath(p), priority: '0.7', lastmod: p.date })),
   { loc: '/', priority: '1.0' },
@@ -440,9 +462,7 @@ const pages = [
   { loc: '/kocaeli', priority: '0.9' },
   ...blogPosts.map(p => ({ loc: `/blog/${p.slug}`, priority: '0.7', lastmod: p.dateModified || p.datePublished })),
   { loc: '/sss', priority: '0.8' },
-  { loc: '/hizmet/web-tasarim', priority: '0.9' },
-  { loc: '/hizmet/seo-ve-buyume', priority: '0.9' },
-  { loc: '/hizmet/dijital-pazarlama', priority: '0.9' },
+  ...Object.values(SERVICES).map(s => ({ loc: s.path, priority: '0.9', lastmod: '2026-12-05' })),
   { loc: '/rehber/yurt-disindan-hasta-cekme', priority: '0.9' },
 ]
 

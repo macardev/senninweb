@@ -5,10 +5,10 @@ import useInView from '@/hooks/useInView'
 const steps = [
   {
     number: '01',
-    title: 'Keşif & Strateji',
+    title: 'Baz ölçüm',
     description:
-      'İşletmenizi, hedef kitlenizi ve rakiplerinizi analiz ediyoruz. Sizi öne çıkaracak dijital stratejiyi birlikte belirliyoruz.',
-    duration: '1 gün',
+      '30 dakikalık tanışma ve erişimler. 20–30 gerçek hasta sorusunu ChatGPT, Perplexity, Gemini ve Google AI Overviews\'ta test eder, talep ölçümünü kurarız. Çıktı: ekran görüntülü AI görünürlük baz raporu.',
+    duration: '1. hafta',
     icon: (
       <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
         <circle cx="11" cy="11" r="7" stroke="currentColor" strokeWidth="1.5"/>
@@ -19,10 +19,10 @@ const steps = [
   },
   {
     number: '02',
-    title: 'Tasarım & Onay',
+    title: 'Varlık ve schema',
     description:
-      'Markanıza özel tasarım konseptleri hazırlıyor, geri bildirimlerinizle şekillendirip onayınıza sunuyoruz.',
-    duration: '2 gün',
+      'MedicalClinic, Physician ve FAQPage schema, Google İşletme Profili, dizinlerde tutarlı isim-adres-telefon, llms.txt ve Bing indeksleme.',
+    duration: '2. hafta',
     icon: (
       <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
         <rect x="3" y="3" width="16" height="12" rx="2" stroke="currentColor" strokeWidth="1.5"/>
@@ -33,10 +33,10 @@ const steps = [
   },
   {
     number: '03',
-    title: 'Geliştirme',
+    title: 'Hızlı dönüşüm düzeltmeleri',
     description:
-      'Onaylanan tasarımı hayata geçiriyoruz. Hızlı, animasyonlu ve mobil uyumlu — production-ready kod.',
-    duration: '4 gün',
+      'Mobil randevu butonu, WhatsApp, kısa formlar ve tedavi sayfalarında net bir sonraki adım. Hastaların en çok sorduğu sorulara cevaplar.',
+    duration: '3. hafta',
     icon: (
       <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
         <path d="M7 8l-4 3 4 3M15 8l4 3-4 3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
@@ -46,10 +46,10 @@ const steps = [
   },
   {
     number: '04',
-    title: 'Yayın & SEO',
+    title: 'Ay sonu raporu',
     description:
-      'Sitenizi yayına alıyor, domain & hosting kurulumunu yapıyor ve temel SEO optimizasyonunu tamamlıyoruz.',
-    duration: '1 gün',
+      'Aynı soruları yeniden sorar, ilk talep rakamlarını çıkarırız. Neyin değiştiğini ve neyin henüz değişmediğini gösteren rapor ve 6 aylık plan.',
+    duration: '4. hafta',
     icon: (
       <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
         <path d="M11 3C6.58 3 3 6.58 3 11s3.58 8 8 8 8-3.58 8-8-3.58-8-8-8z" stroke="currentColor" strokeWidth="1.5"/>
@@ -156,15 +156,15 @@ export default function HowWeWork() {
               </h2>
 
               <p className="text-white/60 text-sm leading-relaxed mb-10 max-w-sm">
-                Şeffaf, hızlı ve sonuç odaklı bir süreç. Başlangıçtan yayına
-                kadar her adımda ne olduğunu bilirsiniz.
+                İlk ay ücretsiz. 30 gün boyunca her hafta ne yaptığımızı
+                ve ne değiştiğini görürsünüz.
               </p>
 
               <div className="inline-flex items-center gap-3 px-5 py-3
                               rounded-full border border-gold-500/20 bg-gold-500/5">
                 <div className="w-1.5 h-1.5 rounded-full bg-gold-500" />
                 <span className="text-sm text-gold-400 font-medium">
-                  Ortalama 8 günde teslim
+                  İlk ay ücretsiz · en fazla 6 klinik
                 </span>
               </div>
 
@@ -178,10 +178,10 @@ export default function HowWeWork() {
                   Neden SenninWeb?
                 </p>
                 {[
-                  '48 saatte demo tasarım',
-                  'Proje boyunca doğrudan iletişim',
-                  'Yayın sonrası 30 gün destek',
-                  'SEO her pakette standart',
+                  'Kurucuyla doğrudan iletişim',
+                  'Her ay aynı sorularla ölçüm',
+                  'Garanti değil, şeffaf rapor',
+                  'Devam etmezseniz rapor ve düzeltmeler sizde',
                 ].map((item, i) => (
                   <div
                     key={i}

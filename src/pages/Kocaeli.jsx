@@ -120,7 +120,7 @@ const kocaeliContent = {
     {
       type: "paragraph",
       "isHtml": true,
-      content: "Kocaeli'de işletmeniz için sunduğumuz tüm dijital çözümleri detaylı olarak inceleyin. Size özel <a href=\"/hizmet/web-tasarim\" class=\"text-gold-400 hover:text-gold-300 underline transition-colors\">web tasarım</a>, <a href=\"/hizmet/seo-ve-buyume\" class=\"text-gold-400 hover:text-gold-300 underline transition-colors\">SEO & büyüme</a> ve <a href=\"/hizmet/dijital-pazarlama\" class=\"text-gold-400 hover:text-gold-300 underline transition-colors\">dijital pazarlama</a> hizmetlerimizle işletmenizi dijitalde büyütün."
+      content: "Kocaeli'de işletmeniz için sunduğumuz tüm dijital çözümleri detaylı olarak inceleyin. Size özel <a href=\"/hizmet/web-tasarim\" class=\"text-gold-400 hover:text-gold-300 underline transition-colors\">web tasarım</a>, <a href=\"/hizmet/uluslararasi-seo-backlink\" class=\"text-gold-400 hover:text-gold-300 underline transition-colors\">SEO & büyüme</a> ve <a href=\"/hizmet/donusum-optimizasyonu\" class=\"text-gold-400 hover:text-gold-300 underline transition-colors\">dijital pazarlama</a> hizmetlerimizle işletmenizi dijitalde büyütün."
     },
     {
       type: "paragraph",
