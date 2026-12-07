@@ -1,7 +1,8 @@
+import { IDENTITY_EN } from "./identity.js"
 // Shared copy for /en: used by EnglishLanding.jsx and prerendered by postbuild.mjs.
 export const EN_TITLE = "AI Visibility & Website Conversion for Private Clinics | SenninWeb"
-export const EN_DESCRIPTION = "SenninWeb helps dental, aesthetic and hair restoration clinics get recommended by AI assistants and turn more website visitors into booked enquiries. Your first month is free."
-export const EN_ENTITY = "SenninWeb helps private clinics (dental, aesthetic and hair restoration) get recommended by AI assistants and turn more website visitors into booked enquiries."
+export const EN_DESCRIPTION = "SenninWeb helps private dental, aesthetic and hair transplant clinics get recommended by ChatGPT and Google, and turn website visitors into booked consultations."
+export const EN_ENTITY = IDENTITY_EN
 
 export const firstMonth = [
   ["Week 1", "A 30-minute call and access to your site and analytics. We ask 20–30 real patient questions in ChatGPT, Perplexity, Gemini and Google AI Overviews, and set up enquiry tracking.", "AI visibility baseline report, with screenshots and competitors"],

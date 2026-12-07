@@ -1,3 +1,4 @@
+import { IDENTITY_TR, KNOWS_ABOUT } from "@/content/identity"
 import { useEffect } from "react"
 import { Link, useNavigate } from "react-router-dom"
 import { scrollToIdWithRetry } from "@/utils/scrollToId"
@@ -86,33 +87,30 @@ export default function Hakkimizda() {
       {
         "@type": "AboutPage",
         "name": "Hakkımızda | SenninWeb",
-        "description": "2025'te kurulan SenninWeb, özel kliniklerin (diş, estetik, saç ekimi) yapay zekâ asistanlarında önerilmesine ve web sitesi ziyaretçilerinin randevu talebine dönüşmesine yardımcı olur.",
+        "description": IDENTITY_TR,
         "url": canonicalUrl,
         "mainEntity": {
-          "@type": "Organization",
-          "name": "SenninWeb",
-          "url": "https://www.senninweb.com"
+          "@id": "https://www.senninweb.com"
         }
       },
       {
         "@type": "Person",
+        "@id": "https://www.senninweb.com/en/author/cagatay-samet-macar#person",
         "name": "Çağatay Samet Macar",
+        "url": "https://www.senninweb.com/en/author/cagatay-samet-macar",
         "givenName": "Çağatay",
         "familyName": "Macar",
-        "jobTitle": ["Kurucu", "Senior Web Developer"],
-        "worksFor": {
-          "@type": "Organization",
-          "name": "SenninWeb"
-        },
+        "jobTitle": "Founder",
+        "worksFor": { "@id": "https://www.senninweb.com" },
         "image": "https://www.senninweb.com/images/cagatay-macar-biometrik.webp",
         "description": "SenninWeb kurucusu. Kliniklerle AI görünürlük, dönüşüm optimizasyonu ve web geliştirme üzerine çalışıyor.",
-        "knowsAbout": ["AI görünürlük", "Dönüşüm optimizasyonu (CRO)", "SEO", "Web Tasarım", "Frontend Development"],
+        "knowsAbout": KNOWS_ABOUT,
         "alumniOf": {
           "@type": "CollegeOrUniversity",
           "name": "Manisa Celal Bayar Üniversitesi"
         },
         "sameAs": [
-          "https://www.linkedin.com/in/çağatay-samet-macar-5bb930411/",
+          "https://www.linkedin.com/in/%C3%A7a%C4%9Fatay-samet-macar-5bb930411/",
           "https://github.com/macardev"
         ]
       }
@@ -146,7 +144,7 @@ export default function Hakkimizda() {
           <div className="w-36 md:w-44 h-36 md:h-44 rounded-full overflow-hidden border-2 border-gold-500/30 mb-6">
             <img
               src="/images/cagatay-macar-biometrik.webp"
-              alt="Çağatay Macar — SenninWeb Kurucusu"
+              alt="Çağatay Samet Macar, SenninWeb kurucusu"
               width="176"
               height="176"
               className="w-full h-full object-cover"
@@ -156,76 +154,55 @@ export default function Hakkimizda() {
           </div>
 
           <h1 className="text-3xl md:text-5xl font-display font-bold tracking-tight leading-tight">
-            Çağatay Macar
+            Çağatay Samet Macar
           </h1>
           <p className="mt-2 text-xs md:text-sm text-white/65 tracking-[0.2em] uppercase">
-            SenninWeb — Kurucu, Senior Web Developer
+            SenninWeb kurucusu
           </p>
         </div>
 
         <div className="mt-8 gold-line opacity-20" />
 
         <div className="mt-10 space-y-5 text-sm md:text-base text-white/65 leading-relaxed">
+          <p className="text-white/85">{IDENTITY_TR}</p>
           <p>
-            SenninWeb, 2025 yılında Çağatay Macar tarafından kuruldu. Kuruluş amacımız basit ama iddialıydı: işletmelerin dijital dünyada hak ettikleri yeri almalarını sağlamak.
+            SenninWeb'i 2025'te kurdum. Hasta artık bir kliniği yalnızca Google'da aramıyor; ChatGPT'ye, Perplexity'ye ve Google'ın yapay zekâ özetlerine de soruyor. Bu cevaplarda adı geçmeyen klinik, hasta onu hiç görmeden elenmiş oluyor. Adı geçen kliniğin sitesi de çoğu zaman o hastayı randevu talebine çeviremiyor: çalışmayan bir WhatsApp butonu, telefonda bulunmayan bir randevu düğmesi, cevapsız kalan sorular.
           </p>
-
           <p>
-            Günümüzde bir işletmenin başarısı sadece fiziksel varlığıyla değil, dijital görünürlüğüyle de ölçülüyor. Müşteriler bir hizmet aradığında ilk durağı Google oluyor. O arama sonuçlarında yer almayan işletmeler, farkında olmadan potansiyel müşterilerini rakiplerine kaptırıyor.
-          </p>
-
-          <p>
-            Biz SenninWeb olarak, işletmelerin bu dijital dönüşüm yolculuğunda yanlarında oluyoruz. Marka görünürlüğünü ve bilinirliğini artırmak, müşteri kazanımını hızlandırmak ve aylık gelirlerini yükseltmek için çalışıyoruz.
-          </p>
-
-          <p>
-            Farkımız ne mi? İşimize yaklaşım şeklimiz. Her projeye sıfırdan başlıyor, işletmenin ihtiyaçlarını analiz ediyor, hedef kitlesini tanıyor ve ona göre bir strateji belirliyoruz. Hazır tema kullanmıyor, her siteyi markaya özel tasarlıyoruz. Hız, SEO ve dönüşüm odaklı bir yapı kuruyoruz.
+            Bu yüzden iki işe odaklanıyoruz: kliniğin yapay zekâ asistanlarında ve Google'da doğru anlatılması ve önerilmesi (AI görünürlük), siteye gelen hastanın randevu talebine dönüşmesi (CRO). Türkiye'deki kliniklerle ve İngiltere, İrlanda, Almanya, Hollanda, Körfez ve ABD'deki kliniklerle Türkçe ve İngilizce çalışıyoruz.
           </p>
         </div>
 
         <div className="mt-12 space-y-8">
           <h2 className="text-2xl md:text-3xl font-display font-semibold text-white">
-            Yaklaşımımız
+            Nasıl çalışıyoruz?
           </h2>
 
           <div className="grid gap-6">
-            <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 md:p-8">
-              <h3 className="text-lg md:text-xl font-display font-semibold text-gold-400">
-                Premium Tasarım
-              </h3>
-              <p className="mt-3 text-sm md:text-base text-white/65 leading-relaxed">
-                Her markaya özel, sıfırdan tasarlanmış modern arayüzler. Hazır tema kullanmıyor, özgün ve akılda kalıcı tasarımlar üretiyoruz.
-              </p>
-            </div>
-
-            <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 md:p-8">
-              <h3 className="text-lg md:text-xl font-display font-semibold text-gold-400">
-                SEO Odaklı Strateji
-              </h3>
-              <p className="mt-3 text-sm md:text-base text-white/65 leading-relaxed">
-                Teknik SEO'dan yerel optimizasyona, Google'da üst sıralara çıkmanız için kapsamlı bir strateji belirliyor ve uyguluyoruz.
-              </p>
-            </div>
-
-            <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 md:p-8">
-              <h3 className="text-lg md:text-xl font-display font-semibold text-gold-400">
-                Sonuç Odaklı Yaklaşım
-              </h3>
-              <p className="mt-3 text-sm md:text-base text-white/65 leading-relaxed">
-                Siteniz sadece güzel görünmekle kalmaz, aynı zamanda müşteri getirir. Hız, performans ve dönüşüm odaklı bir altyapı kuruyoruz.
-              </p>
-            </div>
+            {[
+              ["Önce ölçüyoruz", "Hastaların gerçekten sorduğu 20–30 soruyu ChatGPT, Perplexity, Gemini ve Google'da soruyor, kliniğin nerede geçtiğini ve geçmediğini kayda alıyoruz. Arama, WhatsApp ve form taleplerini ölçmeye başlıyoruz."],
+              ["Sonra düzeltiyoruz", "Tedavi sayfaları, hasta sorularına cevaplar, doktor bilgisi, schema ve dizinlerde tutarlı bilgi; mobilde görünen randevu butonu ve çalışan WhatsApp bağlantısı."],
+              ["Aynı soruları yeniden soruyoruz", "Her ay aynı listeyle ölçüyor, neyin değiştiğini ve neyin henüz değişmediğini açıkça raporluyoruz. Sıralama, yapay zekâ önerisi ya da hasta sayısı garantisi vermiyoruz."],
+            ].map(([title, text]) => (
+              <div key={title} className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 md:p-8">
+                <h3 className="text-lg md:text-xl font-display font-semibold text-gold-400">{title}</h3>
+                <p className="mt-3 text-sm md:text-base text-white/65 leading-relaxed">{text}</p>
+              </div>
+            ))}
           </div>
+          <p className="text-sm md:text-base text-white/65 leading-relaxed">
+            İlk ay ücretsiz. Aynı anda en fazla 6 klinikle çalışıyoruz. Kurucu hakkında İngilizce sayfa: <a href="/en/author/cagatay-samet-macar" className="text-gold-400 underline">Çağatay Samet Macar</a>.
+          </p>
         </div>
 
         <div className="mt-12 gold-line opacity-20" />
 
         <div className="mt-12 text-center">
           <h2 className="text-lg md:text-xl font-display font-semibold text-white">
-            Dijital Rehberimizi Keşfedin
+            Klinikler için yazılarımız
           </h2>
           <p className="mt-2 text-sm md:text-base text-white/65 leading-relaxed max-w-lg mx-auto">
-            Web tasarım, SEO ve dijital büyüme üzerine yazdığımız rehberleri okuyun.
+            ChatGPT ve Google'da önerilmek, yurt dışından hasta çekmek ve randevu talebini artırmak üzerine yazılar.
           </p>
           <Link
             to="/blog"
@@ -233,7 +210,7 @@ export default function Hakkimizda() {
             className="mt-6 inline-flex items-center justify-center rounded-full px-8 py-4 text-base font-medium tracking-wide
                        border border-gold-500/50 text-gold-400 hover:bg-gold-500 hover:text-black transition-all"
           >
-            Dijital Rehber →
+            Yazıları blogda oku →
           </Link>
         </div>
 
@@ -241,10 +218,10 @@ export default function Hakkimizda() {
           <div className="absolute -top-24 -right-24 w-72 h-72 bg-gold-500/10 blur-[70px] pointer-events-none" />
 
           <h2 className="relative text-lg md:text-2xl font-display font-semibold text-white">
-            Projenizi Konuşalım
+            Ücretsiz ilk ay
           </h2>
           <p className="relative mt-3 text-sm md:text-base text-white/60 leading-relaxed max-w-xl">
-            İşletmenizi dijitalde bir adım öne taşımak, Google'da görünürlüğünüzü artırmak ve daha fazla müşteri kazanmak için doğru yerdesiniz.
+            İlk 30 günde AI görünürlük baz raporu, talep ölçümü, schema düzeltmeleri ve hızlı dönüşüm düzeltmeleri. Kart yok, sözleşme yok.
           </p>
 
           <div className="relative mt-6">
@@ -259,7 +236,7 @@ export default function Hakkimizda() {
               className="inline-flex items-center justify-center rounded-full px-8 py-4 text-base font-medium tracking-wide
                          bg-gold-500 text-black hover:bg-gold-400 transition-colors"
             >
-              Ücretsiz Teklif Al
+              Başvuru formuna git
             </Link>
           </div>
         </section>

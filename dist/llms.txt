@@ -1,63 +1,61 @@
 # SenninWeb
 
-> SenninWeb, özel kliniklerin (diş, estetik, saç ekimi) yapay zekâ asistanlarında önerilmesine ve web sitesi ziyaretçilerinin randevu talebine dönüşmesine yardımcı olur. 2025'te Çağatay Samet Macar tarafından kuruldu.
+> SenninWeb helps private dental, aesthetic and hair transplant clinics get recommended by ChatGPT and Google, and turn website visitors into booked consultations.
 >
-> SenninWeb helps private clinics (dental, aesthetic and hair restoration) get recommended by AI assistants and turn more website visitors into booked enquiries.
+> SenninWeb, özel diş, estetik ve saç ekimi kliniklerinin ChatGPT ve Google'da önerilmesine ve web sitesi ziyaretçilerini randevu talebine dönüştürmesine yardımcı olur.
 
-Türkiye'deki klinikler ile İngiltere, İrlanda, Avrupa Birliği, Körfez ve ABD'deki kliniklerle Türkçe ve İngilizce çalışır. İlk ay ücretsizdir (AI görünürlük baz raporu, talep ölçümü, varlık ve schema düzeltmeleri, hızlı dönüşüm düzeltmeleri, ay sonu raporu); devam eden klinikler için kliniğe özel aylık ücretle 6 aylık plan yapılır. Fiyatlar teklifte verilir, yayımlanmaz. Aynı anda en fazla 6 klinikle çalışılır. Sıralama, yapay zekâ önerisi veya hasta sayısı garantisi verilmez.
+SenninWeb is an AI visibility (Generative Engine Optimization) and conversion rate optimization (CRO) service for private clinics. Founded in 2025 by Çağatay Samet Macar. It works remotely with clinics in the United Kingdom, Ireland, Germany, the Netherlands, the United Arab Emirates and the United States, and with clinics in Turkey that want international patients. Languages: English and Turkish.
 
-## Pages
+## Who it is for
 
-- [English home](https://www.senninweb.com/en): AI visibility and website conversion for private clinics; first-month plan, services, founder, FAQ and application form. English summary: https://www.senninweb.com/en/llms.txt
-- [Ana Sayfa](https://www.senninweb.com/): Klinikler için AI görünürlük ve dönüşüm optimizasyonu; ücretsiz ilk ay.
-- [AI Görünürlük](https://www.senninweb.com/docs/hizmet/ai-gorunurluk.md): ChatGPT, Perplexity, Gemini ve Google AI Overviews'ta kliniğin nasıl anlatıldığının ölçülmesi ve düzeltilmesi.
-- [Dönüşüm Optimizasyonu (CRO)](https://www.senninweb.com/docs/hizmet/donusum-optimizasyonu.md): Arama, WhatsApp ve form taleplerinin ölçülmesi; randevu yolculuğunun iyileştirilmesi.
-- [Satış Odaklı İçerik](https://www.senninweb.com/docs/hizmet/satis-odakli-icerik.md): Gerçek hasta sorularına cevap veren, doktor onaylı tedavi sayfaları ve makaleler.
-- [Uluslararası SEO ve Backlink](https://www.senninweb.com/docs/hizmet/uluslararasi-seo-backlink.md): Hedef ülke sayfa planı, hreflang ve hedef ülkeden bağlantılar.
-- [Size Özel Web Sitesi](https://www.senninweb.com/docs/hizmet/web-tasarim.md): Aylık planlardan ayrı, tek seferlik klinik web sitesi projesi.
-- [SSS](https://www.senninweb.com/docs/sss.md): Ücretsiz ilk ay, 6 aylık plan, AI görünürlük, web sitesi projesi, yetki belgesi.
-- [Hakkımızda](https://www.senninweb.com/docs/hakkimizda.md): Kurucu Çağatay Samet Macar ve şirket hikayesi.
-- [Fiyatlandırma](https://www.senninweb.com/pricing.md): Fiyatlandırma yaklaşımı (fiyatlar teklifte verilir).
-- [Yurt Dışından Hasta Çekme Rehberi](https://www.senninweb.com/rehber/yurt-disindan-hasta-cekme): Klinikler için ücretsiz 15 sayfalık PDF rehber.
-- [Kocaeli](https://www.senninweb.com/docs/kocaeli.md), [Bilecik](https://www.senninweb.com/docs/bilecik.md), [Gebze](https://www.senninweb.com/docs/gebze.md): Yerel işletmeler için web tasarım ve SEO sayfaları.
-- [Blog](https://www.senninweb.com/docs/llms-full.txt): Tüm blog yazıları ve sayfaların tam metni (tek dosya).
+- Private dental clinics, aesthetic clinics and hair transplant clinics.
+- Clinic owners abroad who want to be named when patients ask ChatGPT, Perplexity or Google AI Overviews about a treatment.
+- Turkish clinics (medical tourism) that want more enquiries from patients in the UK, Ireland, Europe and the Gulf.
 
-## Blog Posts
+## How it works
 
-- [AI Görünürlük Yol Haritası 2027](https://www.senninweb.com/docs/blog/ai-gorunurluk-yol-haritasi-2027.md): İşletmeler için sosyal medya, web sitesi, Google İşletme Profili, llms.txt ve backlink başlangıç rehberi
-- [Yurt Dışından Hasta Nasıl Çekilir? Klinikler İçin 2026 Rehberi](https://www.senninweb.com/docs/blog/yurt-disindan-hasta-nasil-cekilir.md): Saç ekim, diş, estetik ve veteriner klinikleri için yetki belgesi, 2025 tanıtım yönetmeliği, sağlık turizmi SEO'su ve kanal karşılaştırması
-- [AI Görünürlük, GEO ve LLMO SEO Rehberi](https://www.senninweb.com/docs/blog/ai-gorunurluk-geo-llmo-seo-rehberi.md): Yapay zeka arama optimizasyonu, GEO ve LLMO stratejileriyle ChatGPT, Gemini ve Perplexity'de görünürlük
-- [Küçük İşletmeler İçin Web Sitesi Nasıl Müşteri Getirir?](https://www.senninweb.com/docs/blog/kucuk-isletme-web-sitesi.md): Web sitesi ile müşteri kazanma stratejileri
-- [Küçük İşletmeler İçin Web Sitesi Nasıl Müşteri Getirir? 2026 SEO Rehberi](https://www.senninweb.com/docs/blog/kucuk-isletmeler-icin-web-sitesi-nasil-musteri-getirir.md): 2026 SEO stratejileriyle müşteri kazanma
-- [Küçük İşletmeler İçin Google'da Görünür Olmanın Gerçek Yolu (2026 Rehberi)](https://www.senninweb.com/docs/blog/kucuk-isletmeler-google-da-gorunurluk-2026.md): Google'da görünürlük stratejileri
-- [Web Siteniz Neden Hala İlk Sayfada Değil? 2026 SEO Rehberi](https://www.senninweb.com/docs/blog/web-siteniz-neden-hala-ilk-sayfada-degil-2026.md): İlk sayfada olmama nedenleri ve çözümleri
-- [Web Sitesi Tasarımı Kaç TL? (2026 Güncel Rehber)](https://www.senninweb.com/docs/blog/web-sitesi-tasarim-fiyatlari-2026.md): Web sitesi fiyatlandırma rehberi
-- [Tasarımın 5 Temel İlkesi: Kurumsal Web Tasarım Rehberi](https://www.senninweb.com/docs/blog/tasarimin-5-temel-ilkesi.md): Web tasarımının 5 temel ilkesi
-- [Web Tasarım Fiyatları Neden Bu Kadar Değişiklik Gösteriyor?](https://www.senninweb.com/docs/blog/web-tasarim-fiyatlari-neden-degisiyor-2026.md): Web tasarım fiyatlarını etkileyen faktörler
-- [Web Tasarım Teknik Terimler Sözlüğü](https://www.senninweb.com/docs/blog/teknik-terimler.md): Core Web Vitals, SSL, UI/UX, SEO ve mobil uyum terimleri
-- [2026 Renk Trendleri: Grafik ve Web Tasarımında Öne Çıkan Renkler](https://www.senninweb.com/docs/blog/2026-grafik-tasarim-web-tasarim-renk-trendleri.md): 2026 renk trendleri ve paletleri
-- [2026'nın En İyi AI Web Tasarım Araçları](https://www.senninweb.com/docs/blog/2026-en-iyi-ai-web-tasarim-araclari.md): Yapay zeka destekli web tasarım araçları
-- [Domain Seçimi 2026: SEO İçin En Doğru Domain Nasıl Seçilir?](https://www.senninweb.com/docs/blog/2026-seo-stratejileri-domain-secimi.md): Domain seçimi ve SEO ilişkisi
-- [Web Tasarım Fiyatları Ne Kadar? Ödüllü Sitelerin Maliyeti Ne?](https://www.senninweb.com/docs/blog/web-tasarim-fiyatlari-ne-kadar-odullu-siteler.md): Ödüllü web sitesi maliyetleri
-- [Dijital Pazarlama Kanalları Nelerdir? Kapsamlı Rehber (2026)](https://www.senninweb.com/docs/blog/dijital-pazarlama-kanallari-nedir.md): SEO, SEM, sosyal medya, e-posta, içerik pazarlaması ve tüm dijital pazarlama kanalları karşılaştırmalı rehber
-- [İzmit'te Dijital Pazarlama: Kocaeli İşletmeleri İçin 2026 Rehberi](https://www.senninweb.com/docs/blog/izmit-dijital-pazarlama-kocaeli.md): Kocaeli'de SEO, Google Maps ve dijital pazarlama stratejileri
-- [Darıca'daki Bir Balıkçı Dükkanı İnternetten Nasıl Satış Yapmaya Başladı? Mira Balıkçılık E-Ticaret Örneği](https://www.senninweb.com/docs/blog/mira-balikcilik-e-ticaret-sitesi-ornegi.md): Yerel işletmeler için e-ticaret vaka çalışması, ilk ay Google Search Console verileri
+- First month free: AI visibility baseline (20–30 real patient questions asked in ChatGPT, Perplexity, Gemini and Google AI Overviews), enquiry tracking, entity and structured data fixes, quick conversion fixes (mobile booking button, working WhatsApp link, shorter forms), and a month-one report with a six-month plan.
+- After the first month: a six-month plan with a monthly fee tailored to the clinic. Prices are given in a proposal and are not published.
+- Capacity: up to six clinics at a time.
+- No guarantees of rankings, AI recommendations or patient numbers. The commitment is the work, the measurement and clear reporting.
+- A new website is a separate one-off project.
 
-## What We Do Not Do
+## Main pages (English)
 
-* We do not develop mobile applications.
-* We do not provide photography or videography services.
-* We do not offer custom software, CRM, or ERP development.
-* We do not sell domain registration or web hosting as a recurring subscription.
+- [Home](https://www.senninweb.com/en): Services, the first-month plan, the founder and the application form.
+- [AI Visibility](https://www.senninweb.com/en/services/ai-visibility): How AI assistants describe and recommend a clinic, and how it is measured and improved.
+- [Website Conversion (CRO)](https://www.senninweb.com/en/services/cro-updates): Turning website visitors into booked consultations; enquiry tracking.
+- [Copywriting That Sells](https://www.senninweb.com/en/services/copywriting-that-sells): Treatment pages that answer real patient questions.
+- [International SEO & Link Building](https://www.senninweb.com/en/services/international-seo-link-building): Target-country pages, hreflang and links.
+- [Unique Website Design](https://www.senninweb.com/en/services/unique-website-design): Separate one-off clinic website project.
+- [Guides for clinic owners](https://www.senninweb.com/en/blog): Articles on AI visibility and website conversion.
+- [Founder: Çağatay Samet Macar](https://www.senninweb.com/en/author/cagatay-samet-macar)
+- English summary: https://www.senninweb.com/en/llms.txt
 
-## External Resources
+## Ana sayfalar (Türkçe)
 
-- [SEO Rehberi](https://www.senninweb.com/SEO-REHBERI.md): Yapılandırılmış veri (JSON-LD) şablonları ve kod örnekleri
-- [GitHub](https://github.com/macardev/senninweb): Proje kaynak kodu ve sürüm geçmişi
-- [LinkedIn](https://www.linkedin.com/in/çağatay-samet-macar-5bb930411/): Kurucu Çağatay Macar'ın LinkedIn profili
-- [Tüm İçerikler (llms-full.txt)](https://www.senninweb.com/docs/llms-full.txt): Tüm sayfalar ve blog yazılarının tam metni (AI tüketimi için optimize edilmiştir)
+- [Ana sayfa](https://www.senninweb.com/): Klinikler için AI görünürlük ve dönüşüm optimizasyonu; ücretsiz ilk ay.
+- [AI Görünürlük](https://www.senninweb.com/docs/hizmet/ai-gorunurluk.md)
+- [Dönüşüm Optimizasyonu (CRO)](https://www.senninweb.com/docs/hizmet/donusum-optimizasyonu.md)
+- [Satış Odaklı İçerik](https://www.senninweb.com/docs/hizmet/satis-odakli-icerik.md)
+- [Uluslararası SEO ve Backlink](https://www.senninweb.com/docs/hizmet/uluslararasi-seo-backlink.md)
+- [Size Özel Web Sitesi](https://www.senninweb.com/docs/hizmet/web-tasarim.md)
+- [SSS](https://www.senninweb.com/docs/sss.md)
+- [Hakkımızda](https://www.senninweb.com/hakkimizda)
+- [Yurt Dışından Hasta Çekme Rehberi](https://www.senninweb.com/rehber/yurt-disindan-hasta-cekme): Klinikler için ücretsiz PDF rehber.
+- [Fiyatlandırma yaklaşımı](https://www.senninweb.com/pricing.md): Fiyatlar teklifte verilir.
+- [Tüm metin (llms-full.txt)](https://www.senninweb.com/docs/llms-full.txt)
+
+## What SenninWeb does not do
+
+- Local web design or SEO for non-clinic businesses.
+- Veterinary clinics.
+- Mobile apps, photography or video, custom software, CRM or ERP development.
 
 ## Contact
 
-* Email: business@senninweb.com
-* Location: Bilecik/Gölpazarı, Türkiye
+- Email: business@senninweb.com
+- WhatsApp: +90 531 405 15 84
+- LinkedIn (founder): https://www.linkedin.com/in/%C3%A7a%C4%9Fatay-samet-macar-5bb930411/
+- GitHub: https://github.com/macardev
+- Registered address: Gölpazarı, Bilecik, Türkiye (works remotely with clinics in all listed countries)

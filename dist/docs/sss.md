@@ -6,7 +6,7 @@ URL: https://www.senninweb.com/sss
 
 ## SenninWeb ne yapıyor, hangi kliniklerle çalışıyor?
 
-SenninWeb, özel kliniklerin (diş, estetik, saç ekimi) yapay zekâ asistanlarında önerilmesine ve web sitesi ziyaretçilerinin randevu talebine dönüşmesine yardımcı olur. Türkiye'deki klinikler ile İngiltere, İrlanda, Avrupa, Körfez ve ABD'deki kliniklerle Türkçe ve İngilizce çalışıyoruz.
+SenninWeb, özel diş, estetik ve saç ekimi kliniklerinin ChatGPT ve Google'da önerilmesine ve web sitesi ziyaretçilerini randevu talebine dönüştürmesine yardımcı olur. Türkiye'deki klinikler ile İngiltere, İrlanda, Avrupa, Körfez ve ABD'deki kliniklerle Türkçe ve İngilizce çalışıyoruz.
 
 ## Hangi hizmetleri veriyorsunuz?
 

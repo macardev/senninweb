@@ -24,7 +24,7 @@
 No lint, typecheck, or test commands exist.
 
 ## Architecture
-- **Routes**: `/` (Home), `/blog`, `/blog/:slug`, `/sss`, `/hakkimizda`, `/kocaeli`, `/bilecik`, `/hizmet/:slug` (`ai-gorunurluk`, `donusum-optimizasyonu`, `satis-odakli-icerik`, `uluslararasi-seo-backlink`, `web-tasarim`), `/rehber/yurt-disindan-hasta-cekme`, `/en`, `/en/services/:slug`, `/en/blog/:slug?`
+- **Routes**: `/` (Home), `/blog`, `/blog/:slug`, `/sss`, `/hakkimizda`, `/hizmet/:slug` (`ai-gorunurluk`, `donusum-optimizasyonu`, `satis-odakli-icerik`, `uluslararasi-seo-backlink`, `web-tasarim`), `/rehber/yurt-disindan-hasta-cekme`, `/en`, `/en/services/:slug`, `/en/blog/:slug?`, `/en/author/cagatay-samet-macar` (`/kocaeli`, `/bilecik`, `/gebze` → 301 `/`)
 - **Entry**: `src/main.jsx` → `src/App.jsx`
 - **Layout**: `src/components/layout/Layout.jsx` renders Navbar + `<Outlet/>` + Footer; custom cursor (lazy, desktop-only hover-capable devices)
 - **Home page** (`src/pages/Home.jsx`): Hero (eager), BlogCTA (eager), rest lazy-loaded inside `<Suspense>`

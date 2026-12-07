@@ -13,8 +13,6 @@ const LeadDock = lazy(() => import("@/components/ui/LeadDock"))
 const breadcrumbLabels = {
   "/hakkimizda": "Hakkımızda",
   "/blog": "Dijital Rehber",
-  "/bilecik": "Bilecik",
-  "/kocaeli": "Kocaeli",
   "/sss": "Sıkça Sorulan Sorular",
   "/hizmet/ai-gorunurluk": "AI Görünürlük",
   "/hizmet/donusum-optimizasyonu": "Dönüşüm Optimizasyonu",

@@ -20,7 +20,7 @@ const CHAPTERS = [
   ["Güven sinyalleri ve sosyal kanıt", "Yorum toplama sistemi"],
   ["İlk 5 dakika", "WhatsApp karşılama akışı ve hasta takip panosu"],
   ["Ölçüm", "Hasta hunisi ve aylık bakılacak 5 soru"],
-  ["Sektöre özel notlar", "Saç ekimi, diş, estetik, veteriner"],
+  ["Sektöre özel notlar", "Saç ekimi, diş, estetik"],
   ["90 günlük yol haritası", "Temel → yayın → büyüme → ölçek"],
   ["Kontrol listesi", "25 maddelik hazırlık puanı"],
 ]

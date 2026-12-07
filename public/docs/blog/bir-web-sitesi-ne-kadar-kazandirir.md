@@ -1,16 +1,13 @@
-# Bir Web Sitesi Ne Kadar Kazandırır? KOBİ'ler İçin Rakamlarla Kapsamlı Rehber
+# Bir Web Sitesi Ne Kadar Kazandırır? Klinik Örneğiyle Hesaplama Rehberi
 
 > *Yazar: Çağatay Samet Macar | 2026-07-05 | 12 dk*
 
-Bir web sitesi ne kadar kazandırır? Sektöre göre aylık 5.000 TL'den yüz binlerce liraya kadar değişen kazanç potansiyelini, hesaplama formüllerini ve gerçek vaka çalışmalarını keşfedin.
+Bir web sitesi ne kadar kazandırır? Ziyaretçi × dönüşüm × değer formülü, bir klinik sitesi için adım adım örnek hesap ve kazancı düşüren yaygın hatalar.
 
-# Bir Web Sitesi Ne Kadar Kazandırır? KOBİ'ler İçin Rakamlarla Kapsamlı Rehber
+# Bir Web Sitesi Ne Kadar Kazandırır? Klinik Örneğiyle Hesaplama Rehberi
 
-> Doğru stratejiyle web sitenizi bir gider değil, 7/24 çalışan bir gelir kanalına dönüştürün
+> Formül, klinik örneği ve kazancı düşüren hatalar
 > **Kısa Cevap** — Bir web sitesi ne kadar kazandırır? Doğru kurulmuş, hızlı ve düzenli yönetilen bir web sitesi; sektöre, ziyaretçi trafiğine ve dönüşüm oranına bağlı olarak işletmenin yıllık cirosuna ortalama %15-30 katkı sağlar. Küçük bir hizmet işletmesi için bu katkı ayda birkaç bin liradan, aktif bir e-ticaret sitesi için ayda yüz binlerce liraya kadar uzanabilir.
-
-> **📋 Kısa Özet** — Bir web sitesinin yıllık cironuza ortalama %15-30 katkı sağladığıGelirin 5 farklı kaynaktan (satış, lead, güven, pasif, tasarruf) geldiğiAylık kazancı hesaplamak için Ziyaretçi × Dönüşüm × Sepet formülüSEO ve GEO optimizasyonunun bu kazancı katlayabildiği
-> *Kaynak: SenninWeb Araştırması, 2026*
 
 Türkiye'de KOBİ'lerin büyük çoğunluğu hâlâ "web sitesi bir gider kalemidir" düşüncesiyle hareket ediyor. Oysa güncel pazar verileri bunun tam tersini gösteriyor: dijitalleşen işletme sayısı her yıl artıyor, tüketicilerin satın alma kararlarının büyük bölümü artık önce internette araştırma yapılarak veriliyor ve arama motorlarında görünmeyen bir işletme, rakiplerine karşı görünmez hale geliyor. Bu nedenle "bir web sitesi ne kadar kazandırır" sorusu, aslında "web sitesi olmadan ne kadar kaybediyorum" sorusunun da cevabını içinde barındırıyor. Aşağıdaki bölümlerde, bu kazancı somut sayılarla, gerçek hesaplama yöntemleriyle ve hem uluslararası hem de Türkiye pazarından örneklerle ortaya koyuyoruz.
 
@@ -160,6 +157,17 @@ Türkiye'de aylık 14,3 milyon kişinin ChatGPT gibi yapay zekâ araçlarını a
 - Sayısal veri ve listeler önceliklendiriliyor: Somut rakamlar, tablolar ve listeler yapay zekâ tarafından daha kolay alıntılanıyor.
 - Marka görünürlüğü satışa dönüşüyor: Yapay zekâ sonuçlarında referans gösterilen markalar, kullanıcı siteye girmeden bile güven kazanıyor.
 
+## Bir klinik sitesi kaç hasta getirir? Örnek hesap
+
+Aşağıdaki rakamlar bir örnektir, ortalama ya da vaat değildir. Kendi kliniğinizin rakamlarını koymanız için yazıldı.
+
+- Tedavi sayfalarına ayda 1.000 ziyaretçi geliyor.
+- Bunların 20'si (yüzde 2) WhatsApp, telefon ya da formla talep gönderiyor.
+- Gelen 20 talebin 5'i ön görüşmeye, 2'si tedaviye dönüşüyor.
+- Siteden gelen aylık hasta: 2. Kazanç: 2 × ortalama tedavi değeri.
+
+Bu tabloda kazancı en hızlı değiştiren adım çoğu zaman ziyaretçi sayısı değil, ikinci satırdır. Ülke kodu olmayan bir WhatsApp butonu ya da telefonda görünmeyen bir randevu düğmesi, talebi sessizce sıfıra indirebilir. Bu yüzden önce talebi ölçmeyi ve kırık kapıları kapatmayı öneriyoruz; bunu [Dönüşüm Optimizasyonu (CRO)](https://www.senninweb.com/hizmet/donusum-optimizasyonu) sayfasında anlattık. Yurt dışından hasta istiyorsanız ücretsiz [Yurt Dışından Hasta Çekme Rehberi](https://www.senninweb.com/rehber/yurt-disindan-hasta-cekme) da işinize yarar.
+
 ## Sıkça Sorulan Sorular
 
 **S: Bir web sitesi kaç ayda kendini amorti eder?**
@@ -200,10 +208,10 @@ SEO ve GEO odaklı yönetilen bir web sitesinin kazancı zamanla artma eğilimin
 
 Sitenizi sadece dijital bir "kartvizit" olarak değil; trafiği, dönüşüm oranını ve kullanıcı deneyimini sürekli ölçüp geliştirilen canlı bir gelir kanalı olarak yönetin.
 
-Siz de işletmeniz için gerçekten kazandıran bir web sitesi kurmak ve dijital varlığınızı büyütmek istiyorsanız, doğru stratejiyle başlamak için SenninWeb ile iletişime geçin.
+Diş, estetik veya saç ekimi kliniğiniz varsa ilk ay ücretsiz: AI görünürlük baz raporu, talep ölçümü ve hızlı dönüşüm düzeltmeleri. [Başvuru formuna git](https://www.senninweb.com/#contact).
 
-**Web sitenizin size ne kadar kazandırdığını ölçmek ister misiniz?**
-Bizimle iletişime geçin, ücretsiz danışmanlık için sizi bekliyoruz!
+**Sitenizden ayda kaç randevu talebi geldiğini biliyor musunuz?**
+<a href="/rehber/yurt-disindan-hasta-cekme">Ücretsiz rehberi sayfasında incele</a>.
 
 ---
 

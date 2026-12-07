@@ -1,3 +1,4 @@
+import { IDENTITY_TR } from "@/content/identity"
 import { useEffect, useMemo, useState } from "react"
 import { Link, useNavigate, useParams } from "react-router-dom"
 import { getBlogPost } from "@/data/blogPosts"
@@ -312,7 +313,7 @@ export default function BlogPost() {
     document.title = post.title
     upsertMetaByName("description", post.metaDescription)
     upsertMetaByName("viewport", "width=device-width, initial-scale=1.0")
-    upsertMetaByName("robots", "index, follow")
+    upsertMetaByName("robots", post.noindex ? "noindex, follow" : "index, follow")
 
     const ogImage = post.coverImage
       ? `https://www.senninweb.com${post.coverImage}`
@@ -443,12 +444,12 @@ export default function BlogPost() {
     dateModified: post.dateModified || post.datePublished,
     author: {
       "@type": "Person",
+      "@id": "https://www.senninweb.com/en/author/cagatay-samet-macar#person",
       name: "Çağatay Samet Macar",
-      jobTitle: ["Senior Web Developer", "Marketing Expert"],
-      url: "https://www.linkedin.com/in/çağatay-samet-macar-5bb930411/",
+      jobTitle: "Founder",
+      url: "https://www.senninweb.com/en/author/cagatay-samet-macar",
       image: "https://www.senninweb.com/images/cagatay-macar-biometrik.webp",
-      description: "8+ yıllık deneyime sahip senior web geliştiricisi ve pazarlama uzmanı. UI/UX tasarım ve dijital pazarlama stratejileri konusunda uzman.",
-      sameAs: ["https://www.linkedin.com/in/çağatay-samet-macar-5bb930411/"]
+      sameAs: ["https://www.linkedin.com/in/%C3%A7a%C4%9Fatay-samet-macar-5bb930411/", "https://github.com/macardev"]
     },
     publisher: {
       "@type": "Organization",
@@ -575,14 +576,13 @@ export default function BlogPost() {
               <div className="space-y-2">
                 <div className="flex items-center gap-3 flex-wrap">
                   <span className="font-display font-semibold text-white text-base">Çağatay Samet Macar</span>
-                  <span className="text-[10px] tracking-[0.2em] uppercase text-gold-400/90">Senior Web Developer & Marketing Expert</span>
+                  <span className="text-[10px] tracking-[0.2em] uppercase text-gold-400/90">SenninWeb kurucusu</span>
                 </div>
                 <p className="text-sm text-white/60 leading-relaxed">
-                  8+ yıllık deneyim. Manisa Celal Bayar Üniversitesi Bilgisayar Programcılığı ve Ekol 42 Gebye Muallimköy.
-                  UI/UX tasarım ve dijital pazarlama stratejileri üzerine uzmanlaştı. Referans projeler: missbutikpasta.com, mahirakarremax.com.
+                  {IDENTITY_TR} <a href="/en/author/cagatay-samet-macar" className="underline hover:text-gold-400">Kurucu sayfası</a>
                 </p>
                 <a
-                  href="https://www.linkedin.com/in/çağatay-samet-macar-5bb930411/"
+                  href="https://www.linkedin.com/in/%C3%A7a%C4%9Fatay-samet-macar-5bb930411/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 text-xs text-white/50 hover:text-gold-400 transition-colors"

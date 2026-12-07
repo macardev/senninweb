@@ -10,9 +10,8 @@ const Hakkimizda = lazy(() => import("@/pages/Hakkimizda"))
 const Blog = lazy(() => import("@/pages/Blog"))
 const EnglishBlog = lazy(() => import("@/pages/EnglishBlog"))
 const EnglishService = lazy(() => import("@/pages/EnglishService"))
+const EnglishAuthor = lazy(() => import("@/pages/EnglishAuthor"))
 const BlogPost = lazy(() => import("@/pages/BlogPost"))
-const Bilecik = lazy(() => import("@/pages/Bilecik"))
-const Kocaeli = lazy(() => import("@/pages/Kocaeli"))
 const SSS = lazy(() => import("@/pages/SSS"))
 const HizmetPage = lazy(() => import("@/pages/HizmetPage"))
 const Rehber = lazy(() => import("@/pages/Rehber"))
@@ -27,6 +26,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/en/blog/:slug?" element={<Suspense fallback={null}><EnglishBlog /></Suspense>} />
           <Route path="/en/services/:slug" element={<Suspense fallback={null}><EnglishService /></Suspense>} />
+          <Route path="/en/author/cagatay-samet-macar" element={<Suspense fallback={null}><EnglishAuthor /></Suspense>} />
           <Route path="/en" element={
             <Suspense fallback={<div className="min-h-screen bg-black" />}>
               <EnglishLanding />
@@ -45,16 +45,6 @@ export default function App() {
           <Route path="/blog/:slug" element={
             <Suspense fallback={<div className="min-h-screen bg-black" />}>
               <BlogPost />
-            </Suspense>
-          } />
-          <Route path="/bilecik" element={
-            <Suspense fallback={<div className="min-h-screen bg-black" />}>
-              <Bilecik />
-            </Suspense>
-          } />
-          <Route path="/kocaeli" element={
-            <Suspense fallback={<div className="min-h-screen bg-black" />}>
-              <Kocaeli />
             </Suspense>
           } />
           <Route path="/sss" element={

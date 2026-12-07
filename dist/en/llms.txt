@@ -1,6 +1,6 @@
 # SenninWeb
 
-> SenninWeb helps private clinics (dental, aesthetic and hair restoration) get recommended by AI assistants and turn more website visitors into booked enquiries.
+> SenninWeb helps private dental, aesthetic and hair transplant clinics get recommended by ChatGPT and Google, and turn website visitors into booked consultations.
 
 We work with clinics in the UK, Ireland, the EU, the Gulf and the US, and with Turkish clinics that serve international patients. Founder: Çağatay Samet Macar. Languages: English and Turkish.
 
@@ -26,8 +26,12 @@ We work with clinics in the UK, Ireland, the EU, the Gulf and the US, and with T
 - [International SEO & Link Building](https://www.senninweb.com/en/services/international-seo-link-building): Target-country search plans, hreflang and links from respected sites in the countries you want patients from.
 - [Unique Website Design](https://www.senninweb.com/en/services/unique-website-design): A custom website that shows patients what makes your practice distinctive and makes it easy to book. A separate one-off project.
 
-## Articles
+## Guides for clinic owners
 
-- [Clinic blog](https://www.senninweb.com/en/blog)
+- [All guides](https://www.senninweb.com/en/blog)
+- [Founder: Çağatay Samet Macar](https://www.senninweb.com/en/author/cagatay-samet-macar)
+- [How Do I Get My Clinic Recommended by ChatGPT?](https://www.senninweb.com/en/blog/get-clinic-recommended-by-chatgpt): ChatGPT does not pick clinics at random. It recommends the clinics it understands best. Here is what it reads, and what to fix first on your clinic website.
+- [Why Is My Clinic Getting Fewer WhatsApp Enquiries?](https://www.senninweb.com/en/blog/clinic-fewer-whatsapp-enquiries): A quiet weekend is not always a slow season. On many clinic websites the WhatsApp button doesn’t work for patients abroad. Here is a 10-minute test to find out.
+- [Why Are My Clinic’s Ad Leads Not Turning Into Bookings?](https://www.senninweb.com/en/blog/clinic-ad-leads-not-turning-into-bookings): The agency report says leads are up. The diary looks the same. Usually nobody is counting the same thing. Here is how to trace one patient from first click to booked chair.
 - [Your Clinic Website Is in English. How Will International Patients Find You?](https://www.senninweb.com/en/blog/english-clinic-website-international-patients): Once your English website goes live, follow a patient from their first search to a booked appointment. Where does the journey stop?
-- [5 Things Health Practices Should Stop Doing to Get More Booked Appointments From Their Website](https://www.senninweb.com/en/blog/5-clinic-website-mistakes): Five changes to help patients understand your treatments, trust your practice and book an appointment on your clinic website.
+- [5 Things Clinics Should Stop Doing to Get More Booked Appointments From Their Website](https://www.senninweb.com/en/blog/5-clinic-website-mistakes): Five changes to help patients understand your treatments, trust your practice and book an appointment on your clinic website.

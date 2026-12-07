@@ -11,7 +11,8 @@
     "prospect-clients": "node scripts/prospect-clients.mjs",
     "send-outreach": "node scripts/send-outreach.mjs",
     "build-guide": "node scripts/build-guide-pdf.mjs",
-    "validate-blog": "node scripts/validate-blog-posts.mjs"
+    "validate-blog": "node scripts/validate-blog-posts.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",

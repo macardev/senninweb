@@ -145,7 +145,7 @@ export default function EnglishLanding() {
       url: CANONICAL,
       description: DESCRIPTION,
       parentOrganization: { "@id": "https://www.senninweb.com" },
-      founder: { "@type": "Person", name: "Çağatay Samet Macar", image: "https://www.senninweb.com/images/cagatay-macar-biometrik.webp", url: "https://www.linkedin.com/in/%C3%A7a%C4%9Fatay-samet-macar-5bb930411/" },
+      founder: { "@type": "Person", "@id": "https://www.senninweb.com/en/author/cagatay-samet-macar#person", name: "Çağatay Samet Macar", url: "https://www.senninweb.com/en/author/cagatay-samet-macar" },
       areaServed: ["United Kingdom", "Ireland", "European Union", "United Arab Emirates", "United States", "Turkey"].map(name => ({ "@type": "Place", name })),
       availableLanguage: ["English", "Turkish"],
       serviceType: services.map(s => s.name),
@@ -267,6 +267,7 @@ export default function EnglishLanding() {
           <h2 id="studio-about-heading">Çağatay<br />Samet Macar</h2>
           <p>I founded SenninWeb in 2025. When I look at a clinic website, I start with a patient’s first question. Would an AI assistant mention this clinic? Can the patient find the treatment they need, see who will care for them and book from their phone?</p>
           <p>I work with up to six clinics at a time, from the first search to the conversation with reception.</p>
+          <p><a href="/en/author/cagatay-samet-macar" className="en-text-link">Read the founder page</a></p>
           <LinkedinProfile />
         </div>
       </section>

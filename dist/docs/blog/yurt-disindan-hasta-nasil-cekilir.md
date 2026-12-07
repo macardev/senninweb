@@ -2,9 +2,9 @@
 
 > *Yazar: Çağatay Samet Macar | 2026-10-14 | 9 dk*
 
-Yurt dışından hasta nasıl çekilir? Saç ekim, diş, estetik ve veteriner klinikleri için 2025 yönetmeliği, sağlık turizmi SEO'su, çok dilli site ve WhatsApp'ta hastaya dönüşüm rehberi.
+Yurt dışından hasta nasıl çekilir? Saç ekim, diş ve estetik klinikleri için 2025 yönetmeliği, sağlık turizmi SEO'su, çok dilli site ve WhatsApp'ta hastaya dönüşüm rehberi.
 
-Yurt dışından hasta nasıl çekilir? Klinikler için 2026 rehberi niteliğindeki bu yazı, en çok bu soruyu soran saç ekim merkezleri, diş klinikleri, estetik ve güzellik klinikleri ile yabancı müşterisi artan veteriner klinikleri için hazırlandı. 2025'te değişen yasal kuralları, hedef ülke seçimini, yurt dışına yönelik web sitesini, sağlık turizmi SEO'sunu ve gelen talebi WhatsApp'ta randevuya dönüştürmeyi tek bir sistem olarak anlatıyoruz. Konuyu daha derin işlemek isteyenler için 15 sayfalık [ücretsiz yurt dışından hasta çekme rehberi (PDF)](https://www.senninweb.com/rehber/yurt-disindan-hasta-cekme) de hazır.
+Yurt dışından hasta nasıl çekilir? Klinikler için 2026 rehberi niteliğindeki bu yazı, en çok bu soruyu soran saç ekim merkezleri, diş klinikleri ve estetik klinikleri için hazırlandı. 2025'te değişen yasal kuralları, hedef ülke seçimini, yurt dışına yönelik web sitesini, sağlık turizmi SEO'sunu ve gelen talebi WhatsApp'ta randevuya dönüştürmeyi tek bir sistem olarak anlatıyoruz. Konuyu daha derin işlemek isteyenler için 15 sayfalık [ücretsiz yurt dışından hasta çekme rehberi (PDF)](https://www.senninweb.com/rehber/yurt-disindan-hasta-cekme) de hazır.
 
 ## Kısa cevap: Yurt dışından hasta nasıl çekilir?
 
@@ -108,10 +108,6 @@ Rekabetin en yoğun olduğu alan. Genel "hair transplant turkey" yerine FUE, DHI
 ### Estetik ve güzellik klinikleri
 
 Tanıtım kurallarının en hassas olduğu alan. Bilgilendirici bir dil kullanın, uygulayıcının yetkinliğini, kullanılan ürünleri ve iyileşme sürecini şeffaf anlatın.
-
-### Veteriner klinikleri
-
-Burada "yurt dışı" hedefi farklı işler: Türkiye'de yaşayan yabancılar, turistler ve evcil hayvanıyla ülke değiştirenler. Evcil hayvan pasaportu, seyahat aşıları, kuduz antikor testi ve sağlık sertifikası gibi hizmetleri İngilizce ve Rusça gibi dillerde anlatın. "English speaking vet" + şehir adı gibi aramalar yüksek niyetlidir ve rekabeti genellikle düşüktür.
 
 ## Sık sorulan sorular
 

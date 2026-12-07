@@ -1,3 +1,4 @@
+import { IDENTITY_TR, IDENTITY_EN } from '../src/content/identity.js'
 import { writeFileSync, readFileSync, mkdirSync, existsSync } from 'fs'
 import { resolve, dirname } from 'path'
 import { fileURLToPath } from 'url'
@@ -132,7 +133,7 @@ function generateBlogPostMd(post) {
 
 function generateLlmsFull(blogPosts) {
   let content = `# SenninWeb — Full Documentation\n\n`
-  content += `> SenninWeb, özel kliniklerin (diş, estetik, saç ekimi) yapay zekâ asistanlarında önerilmesine ve web sitesi ziyaretçilerinin randevu talebine dönüşmesine yardımcı olur. 2025'te Çağatay Samet Macar tarafından kuruldu. İlk ay ücretsiz; sonrasında kliniğe özel aylık ücretle 6 aylık plan.\n\n`
+  content += `> ${IDENTITY_TR} 2025'te Çağatay Samet Macar tarafından kuruldu. İlk ay ücretsiz; sonrasında kliniğe özel aylık ücretle 6 aylık plan.\n>\n> ${IDENTITY_EN}\n\n`
 
   content += `## Pages\n\n`
   content += `- [Hakkımızda](hakkimizda.md): SenninWeb kurucusu Çağatay Samet Macar ve şirket hikayesi\n`
@@ -144,9 +145,7 @@ function generateLlmsFull(blogPosts) {
   content += `- [Size Özel Web Sitesi](hizmet/web-tasarim.md): Aylık planlardan ayrı, tek seferlik proje\n`
   content += `- [English home](https://www.senninweb.com/en): AI visibility and website conversion for private clinics (English)\n`
   content += `- [Yurt Dışından Hasta Çekme Rehberi](https://www.senninweb.com/rehber/yurt-disindan-hasta-cekme): Ücretsiz 15 sayfalık PDF\n`
-  content += `- [Gebze](gebze.md): Gebze'de web tasarım, yerel SEO, e-ticaret ve dijital pazarlama\n`
-  content += `- [Bilecik](bilecik.md): Bilecik'te web tasarım, SEO, Google Maps optimizasyonu\n`
-  content += `- [Kocaeli](kocaeli.md): Kocaeli genelinde web tasarım, SEO ve dijital pazarlama\n\n`
+  content += `- [Kurucu: Çağatay Samet Macar](https://www.senninweb.com/en/author/cagatay-samet-macar): Kurucu ve yazar sayfası (EN)\n\n`
 
   content += `## Blog Posts\n\n`
   for (const post of blogPosts) {
@@ -165,7 +164,8 @@ function generateLlmsFull(blogPosts) {
 }
 
 // ── Main ──
-const blogPosts = JSON.parse(readFileSync(resolve(publicDir, 'data/blog-posts.json'), 'utf-8'))
+// noindex posts stay on the site but are left out of the AI-facing mirrors
+const blogPosts = JSON.parse(readFileSync(resolve(publicDir, 'data/blog-posts.json'), 'utf-8')).filter(p => !p.noindex)
 
 // Ensure output dirs
 if (!existsSync(blogDir)) mkdirSync(blogDir, { recursive: true })

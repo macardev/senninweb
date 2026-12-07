@@ -3,6 +3,7 @@ import { Link, useNavigate } from "react-router-dom"
 import { getAllBlogPosts } from "@/data/blogPosts"
 import useCanonicalUrl from "@/hooks/useCanonicalUrl"
 import useReleaseStaticBody from "@/hooks/useReleaseStaticBody"
+import { TR_BLOG_TITLE, TR_BLOG_DESCRIPTION, TR_BLOG_H1, TR_BLOG_LEAD } from "@/content/identity"
 
 function upsertMetaByName(name, content) {
   let el = document.head.querySelector(`meta[name="${name}"]`)
@@ -46,7 +47,7 @@ export default function Blog() {
 
   useEffect(() => {
     getAllBlogPosts().then(data => {
-      setPosts(data)
+      setPosts(data.filter(p => !p.noindex))
       setLoading(false)
     })
   }, [])
@@ -59,13 +60,10 @@ export default function Blog() {
     const prevOgUrl = document.head.querySelector('meta[property="og:url"]')?.getAttribute("content") ?? null
     const prevCanonical = document.head.querySelector('link[rel="canonical"]')?.getAttribute("href") ?? null
 
-    document.title = "Web Tasarım ve SEO Rehberleri 2026 | SenninWeb Blog"
-    upsertMetaByName(
-      "description",
-      "Web tasarım fiyatlarından SEO stratejilerine, işletmenizi Google'da büyütecek güncel rehberler ve pratik ipuçları. Her hafta yeni içerik keşfedin."
-    )
-    upsertMetaByProperty("og:title", "Web Tasarım ve SEO Rehberleri 2026 | SenninWeb Blog")
-    upsertMetaByProperty("og:description", "Web tasarım fiyatlarından SEO stratejilerine, işletmenizi Google'da büyütecek güncel rehberler ve pratik ipuçları. Her hafta yeni içerik keşfedin.")
+    document.title = TR_BLOG_TITLE
+    upsertMetaByName("description", TR_BLOG_DESCRIPTION)
+    upsertMetaByProperty("og:title", TR_BLOG_TITLE)
+    upsertMetaByProperty("og:description", TR_BLOG_DESCRIPTION)
     upsertMetaByProperty("og:type", "website")
     upsertMetaByProperty("og:url", canonicalUrl)
     upsertMetaByProperty("og:image", "https://www.senninweb.com/og-image.jpg")
@@ -73,8 +71,8 @@ export default function Blog() {
     upsertMetaByProperty("og:image:height", "630")
 
     upsertMetaByName("twitter:card", "summary_large_image")
-    upsertMetaByName("twitter:title", "Web Tasarım ve SEO Rehberleri 2026 | SenninWeb Blog")
-    upsertMetaByName("twitter:description", "Web tasarım fiyatlarından SEO stratejilerine, işletmenizi Google'da büyütecek güncel rehberler ve pratik ipuçları. Her hafta yeni içerik keşfedin.")
+    upsertMetaByName("twitter:title", TR_BLOG_TITLE)
+    upsertMetaByName("twitter:description", TR_BLOG_DESCRIPTION)
 
     upsertLinkByRel("canonical", canonicalUrl)
 
@@ -91,8 +89,8 @@ export default function Blog() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "name": "Blog | SenninWeb - Web Tasarım ve SEO Rehberleri",
-    "description": "Web siteniz neden müşteri getirmiyor? 2026 web tasarım fiyatları, SEO stratejileri ve dijital büyüme rehberleri.",
+    "name": TR_BLOG_TITLE,
+    "description": TR_BLOG_DESCRIPTION,
     "url": canonicalUrl,
   }
 
@@ -120,14 +118,14 @@ export default function Blog() {
 
           <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-[11px] tracking-wide text-white/70">
             <span className="w-1.5 h-1.5 rounded-full bg-gold-500" />
-            Dijital Rehber
+            Klinik Rehberi
           </div>
 
           <h1 className="mt-4 text-3xl md:text-5xl font-display font-bold tracking-tight">
-            Web Tasarım ve SEO Rehberi
+            {TR_BLOG_H1}
           </h1>
           <p className="mt-3 text-sm md:text-base text-white/60 max-w-2xl leading-relaxed">
-            Küçük işletmeler için modern web tasarım, dönüşüm optimizasyonu ve SEO üzerine pratik yazılar.
+            {TR_BLOG_LEAD}
           </p>
 
           <div className="mt-8 gold-line opacity-20" />

@@ -1,10 +1,10 @@
-# AI Görünürlük Yol Haritası 2027: İşletmeler İçin Başlangıç Rehberi
+# AI Görünürlük Yol Haritası 2027: Klinikler İçin Başlangıç Rehberi
 
 > *Yazar: Çağatay Samet Macar | 2026-11-10 | 5 dk*
 
-Yapay zeka aramalarında bulunmak isteyen işletmeler için sade, uygulanabilir bir başlangıç rehberi. Web sitesi, sosyal medya, Google İşletme Profili ve güvenilir kaynaklarla 2027'ye hazırlanın.
+AI görünürlük yol haritası 2027: diş, estetik ve saç ekimi klinikleri için web sitesi, tedavi sayfaları, Google İşletme Profili, yorumlar, llms.txt ve backlinklerle başlangıç.
 
-Merhaba, ChatGPT, Claude, Gemini veya Perplexity gibi yapay zeka araçlarında işletmenizin adını görmek istiyorsanız işe dijital varlığınızdan başlamanız gerekiyor. Bugünün konusu, yeni başlayanlar için AI görünürlük yol haritası: sosyal medya, web sitesi, yerel görünürlük ve güven. 2027'ye hazırlanırken önce bu temeli kuracağız.
+Merhaba. Kliniğinizin adını ChatGPT, Claude, Gemini veya Perplexity'nin cevaplarında görmek istiyorsanız işe dijital varlığınızdan başlamanız gerekiyor. Bu yazı diş, estetik ve saç ekimi klinikleri için bir başlangıç yol haritası: sosyal medya, web sitesi, yerel görünürlük ve güven. 2027'ye hazırlanırken önce bu temeli kuracağız.
 
 Açık konuşacağım, bir dosya ekleyip ertesi gün bütün yapay zekaların sizi önermesini sağlayan kesin bir yöntem yok. Buradaki amaç, işletmenizi internette daha anlaşılır ve bulunabilir hale getirmek. İşin kavramlarını ve teknik tarafını ayrıca öğrenmek isterseniz [AI görünürlük, GEO ve LLMO SEO rehberine](https://www.senninweb.com/blog/ai-gorunurluk-geo-llmo-seo-rehberi) de göz atabilirsiniz.
 
@@ -46,6 +46,13 @@ Hizmetlerinize özel ayrı birer sayfa bulundurmak, müşterinin aradığı ceva
 
 Fiyatlandırma için de aynı açıklık önemli. Standart bir fiyatınız yoksa ücretin hangi ihtiyaçlara göre belirlendiğini ve teklifin nasıl alındığını anlatabilirsiniz. SenninWeb'de de kliniğe özel aylık teklif yaklaşımı kullanıyoruz; kapsamı [SEO ve büyüme hizmeti sayfamızda](https://www.senninweb.com/hizmet/uluslararasi-seo-backlink) açıklıyoruz. Amaç, ziyaretçiyi belirsizlik içinde bırakmamak.
 
+## Klinikler için ek adımlar
+
+- Her tedavi için ayrı bir sayfa açın: süreç, iyileşme, kimin yaptığı ve fiyatın neye göre değiştiği.
+- Doktor sayfalarına uzmanlık, deneyim ve yetkinlik bilgisini ekleyin.
+- Sitenizde MedicalClinic ve Physician schema'sını kullanın; adres, telefon ve çalışma saatleri Google İşletme Profilinizle birebir aynı olsun.
+- Yurt dışından hasta istiyorsanız İngilizce sayfaları o ülkedeki hastanın arayacağı kelimelerle yazın ve WhatsApp bağlantınızın ülke koduyla çalıştığını test edin.
+
 ## 7. Özet: 2027 için nereden başlamalısınız?
 
 Dijitalde tutarlı, erişilebilir ve faydalı bir varlık kurmak, işletmenizin bulunmasını kolaylaştırır. Hepsini aynı gün yapmanız gerekmiyor. Başlangıç için şu sırayı izleyebilirsiniz:
@@ -71,7 +78,7 @@ Hayır. llms.txt, site içeriğine rehberlik etmeyi amaçlayan bir öneridir; b�
 
 Hayır. Google yorumları yerel Google sıralamasına katkıda bulunabilir; ancak bu, ChatGPT veya diğer yapay zeka araçlarında önerilme garantisi değildir. Her araç, soruya ve erişebildiği kaynaklara göre farklı sonuçlar sunabilir.
 
-Web siteniz varsa, yıllık geliriniz 500 bin TL üzerindeyse ve yapay zeka aramalarındaki görünürlüğünüz için nereden başlayacağınızı öğrenmek istiyorsanız [iletişim formundan kısa analiz talebinizi iletin](https://www.senninweb.com/#contact). Mesajınıza web sitenizi ve AI görünürlüğü için destek istediğinizi yazabilirsiniz; sizinle iletişime geçelim.
+Diş, estetik veya saç ekimi kliniğiniz varsa ilk ay ücretsiz: AI görünürlük baz raporu, talep ölçümü ve schema düzeltmeleri. [Başvuru formuna git](https://www.senninweb.com/#contact) ya da önce [ücretsiz rehberi sayfasında incele](https://www.senninweb.com/rehber/yurt-disindan-hasta-cekme).
 
 ---
 

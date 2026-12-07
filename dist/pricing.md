@@ -1,6 +1,6 @@
 # Pricing — SenninWeb
 
-SenninWeb helps private clinics (dental, aesthetic and hair restoration) get recommended by AI assistants and turn more website visitors into booked enquiries.
+SenninWeb helps private dental, aesthetic and hair transplant clinics get recommended by ChatGPT and Google, and turn website visitors into booked consultations.
 
 ## How pricing works
 - **First month: free.** No card, no contract. In 30 days the clinic receives an AI visibility baseline report, enquiry tracking, entity and structured data fixes, quick conversion fixes, and a month-one report with a six-month plan.

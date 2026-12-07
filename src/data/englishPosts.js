@@ -1,4 +1,8 @@
+import { englishGuides } from "./englishGuides.js"
+
+// Guides first (newest), then the earlier articles.
 export const englishPosts = [
+  ...englishGuides,
   {
     slug: "english-clinic-website-international-patients",
     title: "Your Clinic Website Is in English. How Will International Patients Find You?",
@@ -27,7 +31,7 @@ export const englishPosts = [
   },
   {
     "slug": "5-clinic-website-mistakes",
-    "title": "5 Things Health Practices Should Stop Doing to Get More Booked Appointments From Their Website",
+    "title": "5 Things Clinics Should Stop Doing to Get More Booked Appointments From Their Website",
     "date": "2026-11-19",
     "author": "Çağatay Samet Macar",
     "description": "Five changes to help patients understand your treatments, trust your practice and book an appointment on your clinic website.",

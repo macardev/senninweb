@@ -15,8 +15,6 @@ const PATH_MESSAGES = [
   ["/hizmet/uluslararasi-seo-backlink", "Merhaba, kliniğimin hedef ülkede görünmesi için uluslararası SEO hakkında ücretsiz ilk aya başvurmak istiyorum."],
   ["/hizmet/web-tasarim", "Merhaba, kliniğim için size özel bir web sitesi projesi hakkında teklif almak istiyorum."],
   ["/blog/yurt-disindan-hasta", "Merhaba, yurt dışından hasta çekme yazınızı okudum. Kliniğim için kısa analiz istiyorum."],
-  ["/kocaeli", "Merhaba, Kocaeli'deki işletmem için web sitesi / SEO hakkında bilgi almak istiyorum."],
-  ["/bilecik", "Merhaba, Bilecik'teki işletmem için web sitesi / SEO hakkında bilgi almak istiyorum."],
   ["/blog/", "Merhaba, blogunuzdaki yazıyı okudum. İşletmemin sitesi için destek almak istiyorum."],
   ["/rehber/", "Merhaba, yurt dışından hasta çekme rehberinizi inceledim. Kliniğim için kısa analiz istiyorum."],
 ]

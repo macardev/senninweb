@@ -1,3 +1,4 @@
+import { IDENTITY_TR } from "@/content/identity"
 import { useState } from 'react'
 import { useLocation, useNavigate } from "react-router-dom"
 import { scrollToIdWithRetry } from "@/utils/scrollToId"
@@ -229,8 +230,7 @@ export default function Footer() {
               </div>
 
               <p className="text-sm text-white/60 leading-relaxed max-w-xs mb-6">
-                İşletmeleriniz için premium web tasarım ve SEO ajansı.
-                Dijitalde güçlü bir varlık için buradayız.
+                {IDENTITY_TR}
               </p>
 
               <div className="space-y-2">

@@ -12,7 +12,7 @@ export default function GuideBook() {
               <p className="font-display font-bold text-[26px] leading-[1.05] text-white">Yurt Dışından<br />Hasta Çekme</p>
               <p className="font-display font-bold text-[26px] leading-[1.05] text-gold-gradient">Rehberi 2026</p>
               <div className="mt-4 flex flex-wrap gap-1.5">
-                {["Saç ekimi", "Diş", "Estetik", "Veteriner"].map((t) => (
+                {["Saç ekimi", "Diş", "Estetik"].map((t) => (
                   <span key={t} className="text-[9px] text-gold-300 border border-gold-300/30 rounded-full px-2 py-0.5">{t}</span>
                 ))}
               </div>

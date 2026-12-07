@@ -1,12 +1,12 @@
-# Türkiye'de AI Görünürlük, GEO ve LLMO SEO ile İşletmenizi Büyütün
+# AI Görünürlük, GEO ve LLMO: Klinikler İçin Türkçe Rehber
 
-> *Yazar: Cagatay Macar | 2026-06-24 | 15 dk*
+> *Yazar: Çağatay Samet Macar | 2026-06-24 | 15 dk*
 
-AI görünürlük, GEO ve LLMO SEO ile işletmenizi hem Google'da hem ChatGPT, Gemini, Perplexity'de görünür kılın. SenninWeb ile yapay zeka çağında dijitalde öne çıkın.
+AI görünürlük, GEO ve LLMO nedir? Diş, estetik ve saç ekimi klinikleri ChatGPT, Gemini, Perplexity ve Google AI Overviews'ta nasıl önerilir: ölçüm ve ilk adımlar.
 
-# Türkiye'de AI Görünürlük, GEO ve LLMO SEO ile İşletmenizi Büyütün
+# AI Görünürlük, GEO ve LLMO: Klinikler İçin Türkçe Rehber
 
-> Yapay zeka çağında dijital görünürlük stratejileri
+> Hastalar artık kliniği yapay zekâya soruyor
 Bir zamanlar web sitenizin Google'ın ilk sayfasında çıkması yeterliydi. Sonra sosyal medya geldi, mobil uyumluluk zorunlu hale geldi. Şimdi ise bambaşka bir dönüşüm yaşanıyor: kullanıcılar arama motorlarını bırakmıyor, ama arama alışkanlıkları köklü biçimde değişiyor.
 
 Bugün milyonlarca kişi Google'a yazmak yerine ChatGPT'ye, Gemini'ye, Perplexity'e ve Claude'a sorular soruyor. Bu araçlar onlara tek, doğrudan ve özlü bir cevap veriyor. Peki bu cevaplarda hangi markalar, hangi hizmet sağlayıcılar, hangi işletmeler geçiyor? Yapay zeka tarafından tanınanlar.
@@ -62,33 +62,7 @@ Ahrefs ise bu tabloyu rakamlarla destekliyor: AI Overview'ların varlığında o
 > **+%35** — AI Overview içinde markanız kaynak olarak alıntılandığında, organik tıklama oranı yüzde 35 artıyor. Doğru strateji hem geleneksel SEO'yu sürdürmek hem de yapay zeka görünürlüğünü inşa etmektir.
 > *Kaynak: Ahrefs, AI Overview Tıklama Analizi, 2025*
 
-## SenninWeb'in Farkı: Hizmet veya Ürün Satmıyoruz, Sorun Çözüyoruz
-
-Türkiye'deki pek çok ajans size bir paket satar: "X lirasına şu kadar backlink, bu kadar içerik." İş biter, ödeme yapılır, sonuç genellikle belirsiz kalır.
-
-Hizmet veya ürün satmıyoruz, sorun çözüyoruz. Bu fark küçük görünebilir ama pratikte her şeyi değiştirir.
-
-Bir müşteri SenninWeb'e geldiğinde ilk yapılan şey, onun paket satın alması değildir. İlk yapılan şey işletmenin gerçek dijital sorununu anlamaktır: "Web sitemize trafik geliyor ama kimse form doldurup bizi aramıyor. Neden?", "Google'da görünüyoruz ama ChatGPT rakibimizi öneriyor. Bunu nasıl değiştiririz?", "Yeni açılan işletmemiz var, sıfırdan nasıl dijital görünürlük inşa ederiz?"
-
-Her sorunun cevabı farklıdır. Her işletmenin sektörü, hedef kitlesi, coğrafyası ve rekabet ortamı farklıdır. Tek tip paket bu soruları çözmez. SenninWeb, önce sorunu teşhis eder. Sonra bu soruna özel, ölçülebilir hedeflere bağlı bir strateji geliştirir. Ve bu stratejiyi hayata geçirirken hem geleneksel SEO hem web tasarımı hem GEO hem de LLMO araçlarını devreye sokar — hangisi işe yarıyorsa, ne kadar gerekiyorsa o kadar.
-
 ## Hizmet Kategorileri
-
-### Profesyonel Web Tasarımı
-
-Web siteniz, dijital dünyadaki vitrininizdir. İyi bir web sitesi yalnızca güzel görünmez; hızlı yüklenir, mobil uyumludur, ziyaretçiyi müşteriye dönüştürür ve hem Google hem de yapay zeka motorları tarafından anlaşılabilir bir yapıda kurgulanır.
-
-**Mobil öncelikli, hızlı yüklenen tasarım**
-Google Core Web Vitals standartlarına uygun, her cihazda kusursuz deneyim
-
-**Dönüşüm odaklı yapı**
-Ziyaretçiyi müşteriye dönüştürmek için kurgulanmış kullanıcı yolculuğu
-
-**AI uyumlu teknik altyapı**
-Schema markup, yapılandırılmış veri ve anlamsal HTML ile yapay zeka motorlarının sitenizi doğru okuması sağlanır
-
-**İçerik yönetim sistemi (CMS) entegrasyonu**
-Sitenizi kendiniz güncelleyebileceğiniz, kullanımı kolay altyapı
 
 ### Teknik ve İçerik SEO
 
@@ -157,17 +131,17 @@ Türkiye'de GEO ve LLMO'yu aktif olarak uygulayan ajansların sayısı henüz ç
 > **%693** — E-ticaret sektöründe yapay zeka kaynaklı trafik 2025 yılında yıllık bazda yüzde 693 büyüdü. Yapay zeka üzerinden gelen alışveriş yapanlar, diğer organik kaynaklara kıyasla yüzde 31 daha yüksek dönüşüm oranı ve yüzde 27 daha düşük hemen çıkma oranı sergiledi.
 > *Kaynak: Semrush, AI E-ticaret Trafik Raporu, 2025*
 
-Yalnızca e-ticaret değil, her sektör bu dönüşümün içinde. Hukuk, sağlık, eğitim, inşaat, turizm, danışmanlık — kullanıcılar artık yapay zekaya soru soruyor ve yapay zekanın önerdiği işletmelere gidiyor.
+Sağlık bu dönüşümün en hızlı yaşandığı alanlardan biri. Hasta bir tedaviyi, doktoru ve kliniği artık yapay zekâya soruyor; önerilen birkaç klinik arasından seçim yapıyor.
 
-## Hangi İşletmeler Bu Hizmetlerden Faydalanabilir?
+## Klinikler için AI görünürlük neden daha önemli?
 
-Bu hizmetler, dijitalde daha güçlü bir varlık kurmak isteyen her ölçekteki işletmeye uygundur:
+Google 10 sonuç gösterir; yapay zekâ çoğu zaman üç, dört klinik adı verir. O listede olmayan klinik, hasta onu hiç görmeden elenir. Kliniklerde öne çıkan noktalar:
 
-- KOBİ'ler ve yerel işletmeler: Şehir veya ilçe bazlı müşterilere ulaşmak isteyen restoran, klinik, hukuk bürosu, güzellik salonu, inşaat firması ve benzeri işletmeler.
-- E-ticaret işletmeleri: Organik trafik kaynaklı satışlarını artırmak ve yapay zeka alışveriş araştırmalarında görünür olmak isteyen online mağazalar.
-- Hizmet sektörü: Danışmanlık, muhasebe, mühendislik, eğitim ve diğer hizmet alanlarında faaliyet gösteren firmalar.
-- Kurumsal şirketler: Sektörde düşünce liderliği kurmak, dijital itibarı güçlendirmek ve yapay zeka platformlarında tanınan bir marka olmak isteyen büyük ölçekli işletmeler.
-- Girişimler: Sınırlı bütçeyle maksimum dijital etki yaratmak ve hızla büyümek isteyen startuplar.
+- Her tedavi için ayrı sayfa: Yapay zekâ, hastanın sorusuna doğrudan cevap veren sayfaları okur. Tek bir "Tedavilerimiz" sayfası yetmez.
+- Doktor ve yetkinlik: Tedaviyi kimin yaptığı, uzmanlığı ve deneyimi açıkça yazılmalı.
+- Tutarlı bilgi: Google İşletme Profili, klinik dizinleri ve web sitesi kliniği aynı isim, adres ve tedavilerle anlatmalı.
+- Yurt dışı hastası: Sağlık turizmi yapan klinikler için İngilizce sayfalar ve hedef ülkede yazılan yorumlar ayrıca önemli.
+- Ölçüm: Aynı hasta sorularını her ay ChatGPT, Perplexity, Gemini ve Google'da sorup kliniğin geçip geçmediğini kaydetmek.
 
 ## Sık Sorulan Sorular
 
@@ -183,13 +157,13 @@ Evet. Yapay zeka tarafından oluşturulan cevaplar gösterildiğinde, bilgi odak
 
 Teknik iyileştirmeler 1–3 ay içinde etkisini gösterebilir. İçerik ve otorite inşasına dayalı çalışmalar için 4–8 aylık bir süreç öngörmek gerekir. AI görünürlük çalışmaları ise sürekli güncelleme ve izleme gerektiren uzun soluklu bir yatırımdır.
 
-**S: Sadece web tasarımı yaptırabilir miyim?**
+**S: Kliniğimiz ChatGPT'de önerilmiyor, nereden başlamalıyız?**
 
-Evet. Yalnızca web tasarımı, yalnızca SEO veya yalnızca GEO/LLMO danışmanlığı şeklinde tekil hizmetler de sunulmaktadır. Ancak en yüksek sonuç, bu hizmetlerin birlikte uygulandığında elde edilmektedir.
+Önce ölçün: hastalarınızın soracağı 20–30 soruyu ChatGPT, Perplexity, Gemini ve Google'da sorup kliniğinizin nerede geçtiğini kaydedin. Ardından her tedavi için ayrı, soruları cevaplayan sayfalar ve doktor bilgisiyle başlayın. Bunu nasıl yaptığımızı <a href="/hizmet/ai-gorunurluk">AI Görünürlük</a> sayfasında anlattık.
 
-**S: Türkiye genelinde mi hizmet veriyorsunuz?**
+**S: Hangi kliniklerle çalışıyorsunuz?**
 
-Evet. İstanbul, Ankara, İzmir, Bursa, Antalya ve Türkiye'nin tüm illerindeki işletmelere uzaktan, tam kapsamlı hizmet verilmektedir.
+Özel diş, estetik ve saç ekimi klinikleriyle; Türkiye'deki kliniklerle ve İngiltere, İrlanda, Almanya, Hollanda, Körfez ve ABD'deki kliniklerle Türkçe ve İngilizce çalışıyoruz. Aynı anda en fazla 6 klinikle çalışıyoruz.
 
 ## Sonuç: Yapay Zeka Çağında Dijitalde Öne Çıkın
 
@@ -200,10 +174,10 @@ Bu dönüşüm için hazırlık yapmak seçenek değil, zorunluluk. Ve doğru aj
 > **%50** — Gartner, 2028'e kadar geleneksel organik trafiğin yüzde 50 azalacağını öngörüyor. Semrush ise büyük dil modellerinden gelen trafiğin 2027'nin sonunda geleneksel aramayı geçeceğini tahmin ediyor.
 > *Kaynak: Gartner, Dijital Pazarlama Tahminleri, 2025*
 
-Hizmet veya ürün satmıyoruz. İşletmenizin gerçek dijital sorununu anlıyor ve çözüyoruz. Web tasarım, SEO, GEO ve LLMO hizmetleri hakkında ücretsiz bir değerlendirme görüşmesi yapmak için bugün bizimle iletişime geçin.
+Kliniğiniz için ilk ay ücretsiz: AI görünürlük baz raporu, talep ölçümü, schema düzeltmeleri ve hızlı dönüşüm düzeltmeleri. [Başvuru formuna git](https://www.senninweb.com/#contact).
 
-**Yapay zeka çağında işletmenizi dijitalde öne çıkarmaya hazır mısınız?**
-Hemen bizimle iletişime geçin — ücretsiz değerlendirme görüşmesi için sizi bekliyoruz!
+**Hastalarınız ChatGPT'ye kliniğinizi sorduğunda adınız geçiyor mu?**
+<a href="/rehber/yurt-disindan-hasta-cekme">Ücretsiz rehberi sayfasında incele</a>.
 
 ---
 

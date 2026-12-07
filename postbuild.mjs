@@ -8,6 +8,8 @@ import { englishHero } from './src/content/englishHero.js'
 import { EN_TITLE, EN_DESCRIPTION, EN_ENTITY, firstMonth as englishFirstMonth, faqItems as englishFaq } from './src/content/englishLanding.js'
 import { services as englishServices, servicePath, serviceJsonLd as englishServiceJsonLd } from './src/data/englishServices.js'
 import { englishBlogPage, blogPath, articlePath } from './src/content/englishBlog.js'
+import { IDENTITY_EN, IDENTITY_TR, TR_BLOG_TITLE, TR_BLOG_DESCRIPTION, TR_BLOG_H1, TR_BLOG_LEAD } from './src/content/identity.js'
+import { authorPage } from './src/content/author.js'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const publicDir = resolve(__dirname, 'public')
@@ -28,6 +30,7 @@ function prerender(route, title, description, opts = {}) {
       `$1${escapeAttr(description)}$2`
     )
     .replace(/\s*<link rel="alternate" hreflang="[^"]+" href="[^"]+">/g, '')
+    .replace('<meta name="robots" content="index, follow">', `<meta name="robots" content="${opts.noindex ? 'noindex, follow' : 'index, follow'}">`)
     .replace('</head>', `  <link rel="canonical" href="${escapeAttr(canonicalUrl)}">\n  </head>`)
 
   const headTags = [
@@ -94,13 +97,12 @@ const NAV_LINKS = [
   ['/hizmet/satis-odakli-icerik', 'Satış Odaklı İçerik'],
   ['/hizmet/uluslararasi-seo-backlink', 'Uluslararası SEO ve Backlink'],
   ['/hizmet/web-tasarim', 'Size Özel Web Sitesi'],
-  ['/kocaeli', 'Kocaeli'],
-  ['/bilecik', 'Bilecik'],
   ['/rehber/yurt-disindan-hasta-cekme', 'Yurt Dışından Hasta Çekme Rehberi'],
-  ['/en', 'English — Irish Clinics'],
+  ['/en', 'English'],
+  ['/en/author/cagatay-samet-macar', 'Kurucu'],
   ['/blog', 'Blog'],
   ['/sss', 'SSS'],
-  ['/#contact', 'Ücretsiz Teklif Al'],
+  ['/#contact', 'Ücretsiz ilk ay için başvur'],
 ]
 
 function navHtml() {
@@ -140,7 +142,9 @@ function sectionHtml(s) {
     case 'image':
       return `<figure><img src="${escapeAttr(s.src)}" alt="${escapeAttr(s.alt || '')}" loading="lazy" style="max-width:100%;height:auto">${s.caption ? `<figcaption>${escapeHtml(s.caption)}</figcaption>` : ''}</figure>`
     case 'finalCta':
-      return `<p style="color:#FFF"><strong>${rich(s.question)}</strong> <a href="/#contact" style="color:#FCD34D">${rich(s.ctaText)}</a></p>`
+      return s.isHtml
+        ? `<p style="color:#FFF"><strong>${rich(s.question, true)}</strong> ${rich(s.ctaText, true)}</p>`
+        : `<p style="color:#FFF"><strong>${rich(s.question)}</strong> <a href="/#contact" style="color:#FCD34D">${rich(s.ctaText)}</a></p>`
     default:
       return ''
   }
@@ -165,8 +169,8 @@ function articleJsonLd(post) {
     "dateModified": post.dateModified || post.datePublished,
     "inLanguage": "tr-TR",
     "mainEntityOfPage": { "@type": "WebPage", "@id": url },
-    "author": { "@type": "Person", "name": "Çağatay Samet Macar", "url": "https://www.senninweb.com/hakkimizda" },
-    "publisher": { "@type": "Organization", "name": "SenninWeb", "logo": { "@type": "ImageObject", "url": "https://www.senninweb.com/favicon/favicon-48x48.png" } },
+    "author": { "@type": "Person", "@id": "https://www.senninweb.com/en/author/cagatay-samet-macar#person", "name": "Çağatay Samet Macar", "url": "https://www.senninweb.com/en/author/cagatay-samet-macar" },
+    "publisher": { "@type": "Organization", "name": "SenninWeb", "logo": { "@type": "ImageObject", "url": "https://www.senninweb.com/favicon/android-chrome-512x512.png" } },
   }
 }
 
@@ -224,11 +228,11 @@ function serviceMarkdown(service) {
 }
 
 function blogIndexBody() {
-  const items = blogPosts.map(p => `<li style="margin:0 0 20px"><a href="/blog/${escapeAttr(p.slug)}" style="color:#FFF;font-weight:600">${escapeHtml(p.title)}</a><br><span>${escapeHtml(p.desc || p.description || '')}</span></li>`).join('')
+  const items = blogPosts.filter(p => !p.noindex).map(p => `<li style="margin:0 0 20px"><a href="/blog/${escapeAttr(p.slug)}" style="color:#FFF;font-weight:600">${escapeHtml(p.title)}</a><br><span>${escapeHtml(p.desc || p.description || '')}</span></li>`).join('')
   // First cover as a high-priority image: starts the LCP download before React fetches the post list
-  const first = blogPosts.find(p => p.coverImage)
+  const first = blogPosts.find(p => p.coverImage && !p.noindex)
   const cover = first ? `<img src="${escapeAttr(first.coverImage)}" alt="${escapeAttr(first.coverImageAlt || first.title)}" width="1200" height="630" fetchpriority="high" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px;margin:24px 0">` : ''
-  return `<main style="${BODY_STYLE}"><h1 style="${H1_STYLE}">Web Tasarım ve SEO Rehberi</h1>${cover}<p>Küçük işletmeler ve klinikler için web tasarım, sağlık turizmi SEO'su ve dönüşüm üzerine pratik yazılar.</p><ul style="list-style:none;margin:32px 0 0">${items}</ul>${navHtml()}</main>`
+  return `<main style="${BODY_STYLE}"><h1 style="${H1_STYLE}">${escapeHtml(TR_BLOG_H1)}</h1>${cover}<p>${escapeHtml(TR_BLOG_LEAD)}</p><ul style="list-style:none;margin:32px 0 0">${items}</ul>${navHtml()}</main>`
 }
 
 // Mirrors the hero copy and chapter list of src/pages/Rehber.jsx
@@ -237,7 +241,7 @@ function guideBody() {
   const chapters = [
     'Uluslararası hasta nasıl karar veriyor?', 'Doğru hedef ülkeyi seçmek', 'Yasal zemin ve güven temeli (yetki belgesi, 2025 tanıtım yönetmeliği, KVKK/GDPR)',
     'Çok dilli sağlık turizmi web sitesi', "Hedef ülkede Google'da görünmek", 'Hedef ülkeden otorite kazanmak (backlink)', 'Güven sinyalleri ve sosyal kanıt',
-    "İlk 5 dakika: WhatsApp'ta talebi hastaya çevirmek", 'Ölçüm', 'Sektöre özel notlar: saç ekimi, diş, estetik, veteriner', '90 günlük yol haritası', 'Kontrol listesi',
+    "İlk 5 dakika: WhatsApp'ta talebi hastaya çevirmek", 'Ölçüm', 'Sektöre özel notlar: saç ekimi, diş, estetik', '90 günlük yol haritası', 'Kontrol listesi',
   ]
   return `<main style="${BODY_STYLE}"><p style="font-size:12px;letter-spacing:0.2em;text-transform:uppercase;color:#D97706">Ücretsiz PDF Rehber · 15 sayfa</p><h1 style="${H1_STYLE}">Yurt dışından hasta çekme rehberi 2026</h1><p style="font-size:16px;line-height:1.75">${escapeHtml(lead)}</p><h2 style="color:#FFF">İçindekiler</h2><ol>${chapters.map(c => `<li>${escapeHtml(c)}</li>`).join('')}</ol>${navHtml()}</main>`
 }
@@ -301,7 +305,7 @@ function englishBody() {
     <p>${escapeHtml(EN_ENTITY)}</p>
     <section id="services"><h2>What we do</h2>${englishServices.map(s => `<h3><a href="${servicePath(s)}">${escapeHtml(s.name)}</a></h3><p>${escapeHtml(s.description)}</p>`).join('')}</section>
     <section id="first-month"><h2>Your first 30 days, free</h2><p>Before you pay anything, you see what we found, what we changed and what moved.</p>${weeks}<p>AI visibility and links usually take two to three months to show their full effect.</p><h3>After the first month</h3><p>If you want to continue, we agree a six-month plan with a monthly fee tailored to your clinic. If you don't, you pay nothing, and the report and fixes stay with you.</p></section>
-    <section id="about"><img src="/images/cagatay-macar-biometrik.webp" width="176" height="176" loading="lazy" alt="Photo of Çağatay Samet Macar, founder of SenninWeb"><h2>Çağatay Samet Macar</h2><p>Founder of SenninWeb. Works with up to six clinics at a time, from the first search to the conversation with reception.</p><p><a href="https://www.linkedin.com/in/çağatay-samet-macar-5bb930411/">Çağatay on LinkedIn</a></p></section>
+    <section id="about"><img src="/images/cagatay-macar-biometrik.webp" width="176" height="176" loading="lazy" alt="Photo of Çağatay Samet Macar, founder of SenninWeb"><h2>Çağatay Samet Macar</h2><p>Founder of SenninWeb. Works with up to six clinics at a time, from the first search to the conversation with reception.</p><p><a href="/en/author/cagatay-samet-macar">Read the founder page</a> · <a href="https://www.linkedin.com/in/%C3%A7a%C4%9Fatay-samet-macar-5bb930411/">Çağatay on LinkedIn</a></p></section>
     <section id="free-book"><h2>Attracting Patients from Abroad</h2><p>Free e-book: a 90-day roadmap and a 25-point checklist.</p><a href="/rehber/patient-enquiry-playbook.pdf" download>Download the free e-book (PDF)</a></section>
     <section id="faq"><h2>Before we begin</h2>${faq}</section>
     <section id="contact"><h2>Apply for a free first month</h2><p><a href="https://wa.me/905314051584?text=${encodeURIComponent("Hello, I'd like to apply for a free first month for my clinic.")}">Apply on WhatsApp</a> · <a href="mailto:business@senninweb.com?subject=Free%20first%20month%20application">Email your application</a></p></section>
@@ -325,7 +329,7 @@ prerender(
         '@context': 'https://schema.org', '@type': 'ProfessionalService', name: 'SenninWeb',
         url: 'https://www.senninweb.com/en', description: EN_DESCRIPTION, inLanguage: 'en',
         parentOrganization: { '@id': 'https://www.senninweb.com' },
-        founder: { '@type': 'Person', name: 'Çağatay Samet Macar', image: 'https://www.senninweb.com/images/cagatay-macar-biometrik.webp', url: 'https://www.linkedin.com/in/%C3%A7a%C4%9Fatay-samet-macar-5bb930411/' },
+        founder: { '@type': 'Person', '@id': 'https://www.senninweb.com/en/author/cagatay-samet-macar#person', name: 'Çağatay Samet Macar', url: 'https://www.senninweb.com/en/author/cagatay-samet-macar' },
         areaServed: ['United Kingdom', 'Ireland', 'European Union', 'United Arab Emirates', 'United States', 'Turkey'].map(name => ({ '@type': 'Place', name })),
         availableLanguage: ['English', 'Turkish'],
         serviceType: englishServices.map(s => s.name),
@@ -343,25 +347,13 @@ prerender(
   '/hakkimizda',
   'Hakkımızda: SenninWeb, Klinikler İçin AI Görünürlük ve Dönüşüm',
   "SenninWeb'i ve kurucusu Çağatay Samet Macar'ı tanıyın: diş, estetik ve saç ekimi kliniklerine AI görünürlük ve dönüşüm optimizasyonu. İlk ay ücretsiz.",
-  { bodyHtml: pageBody('Çağatay Samet Macar — SenninWeb Kurucusu', "SenninWeb, özel kliniklerin (diş, estetik, saç ekimi) yapay zekâ asistanlarında önerilmesine ve web sitesi ziyaretçilerinin randevu talebine dönüşmesine yardımcı olur. Kurucu Çağatay Samet Macar aynı anda en fazla 6 klinikle çalışır.") }
+  { bodyHtml: pageBody('Çağatay Samet Macar — SenninWeb Kurucusu', IDENTITY_TR + ' Kurucu Çağatay Samet Macar aynı anda en fazla 6 klinikle çalışır.') }
 )
 prerender(
   '/blog',
-  'Web Tasarım ve SEO Rehberleri 2026 | SenninWeb Blog',
-  "Web tasarım fiyatlarından SEO stratejilerine, işletmenizi Google'da büyütecek güncel rehberler ve pratik ipuçları. Her hafta yeni içerik keşfedin.",
+  TR_BLOG_TITLE,
+  TR_BLOG_DESCRIPTION,
   { bodyHtml: blogIndexBody() }
-)
-prerender(
-  '/bilecik',
-  'Bilecik Web Tasarım ve SEO Hizmetleri | SenninWeb',
-  "Bilecik'te profesyonel web tasarım, SEO ve Google Maps hizmetleri. Yerel işletmenizi Google'da üst sıralara taşıyın. Bilecik SEO danışmanlığı ve kurumsal web sitesi çözümleri.",
-  { bodyHtml: pageBody('Bilecik Web Tasarım & SEO', "Bilecik'te profesyonel web tasarım, SEO ve Google Maps hizmetleri. Yerel işletmenizi Google'da üst sıralara taşıyın.") }
-)
-prerender(
-  '/kocaeli',
-  'Kocaeli Web Tasarım ve SEO Hizmetleri | SenninWeb',
-  "Kocaeli'de profesyonel web tasarım, SEO ve dijital pazarlama hizmetleri. İzmit, Gebze, Körfez ve tüm Kocaeli'de işletmenizi Google'da üst sıralara taşıyın.",
-  { bodyHtml: pageBody('Kocaeli Web Tasarım & SEO', "İzmit, Gebze, Körfez ve tüm Kocaeli'de profesyonel web tasarım, SEO ve dijital pazarlama hizmetleri.") }
 )
 prerender(
   '/sss',
@@ -407,6 +399,7 @@ prerender(
 for (const post of blogPosts) {
   prerender(`/blog/${post.slug}`, post.title, post.metaDescription, {
     ogType: 'article',
+    noindex: Boolean(post.noindex),
     bodyHtml: articleBody(post),
     jsonLd: [articleJsonLd(post), faqJsonLd(post)].filter(Boolean),
   })
@@ -416,9 +409,10 @@ for (const post of blogPosts) {
 for (const post of [null, ...englishPosts]) {
   const page = englishBlogPage(post)
   prerender(post ? articlePath(post) : blogPath, page.title, page.description, {
-    lang: 'en-IE', ogType: post ? 'article' : 'website', bodyHtml: page.bodyHtml, jsonLd: page.jsonLd
+    lang: 'en', ogType: post ? 'article' : 'website', bodyHtml: page.bodyHtml, jsonLd: page.jsonLd
   })
 }
+prerender(authorPage.path, authorPage.title, authorPage.description, { lang: 'en', ogType: 'profile', bodyHtml: authorPage.bodyHtml, jsonLd: authorPage.jsonLd })
 const siteUrl = 'https://www.senninweb.com'
 for (const item of englishServices) {
   const path = servicePath(item)
@@ -434,7 +428,7 @@ for (const item of englishServices) {
 }
 writeFileSync(resolve(distDir, 'en/llms.txt'), [
   '# SenninWeb', '',
-  '> SenninWeb helps private clinics (dental, aesthetic and hair restoration) get recommended by AI assistants and turn more website visitors into booked enquiries.', '',
+  '> ' + IDENTITY_EN, '',
   'We work with clinics in the UK, Ireland, the EU, the Gulf and the US, and with Turkish clinics that serve international patients. Founder: Çağatay Samet Macar. Languages: English and Turkish.', '',
   '## How we work', '',
   '- First month free: AI visibility baseline report, enquiry tracking, entity and structured data fixes, quick conversion fixes, and a month-one report with a six-month plan.',
@@ -447,23 +441,25 @@ writeFileSync(resolve(distDir, 'en/llms.txt'), [
   `- [Dental website example](${siteUrl}/demo/dental/): Fictional practice with sample treatments and fees.`,
   `- [Attracting Patients from Abroad](${siteUrl}/rehber/patient-enquiry-playbook.pdf): English PDF guide.`,
   '', '## Services', '', ...englishServices.map(s => `- [${s.name}](${siteUrl}${servicePath(s)}): ${s.description}`),
-  '', '## Articles', '', `- [Clinic blog](${siteUrl}${blogPath})`,
+  '', '## Guides for clinic owners', '', `- [All guides](${siteUrl}${blogPath})`, `- [Founder: Çağatay Samet Macar](${siteUrl}/en/author/cagatay-samet-macar)`,
   ...englishPosts.map(post => `- [${post.title}](${siteUrl}${articlePath(post)}): ${post.description}`), ''
 ].join('\n'))
+// lastmod: the day each page's content last changed. Redirected (vercel.json) and
+// noindex pages are left out so search engines only see the clinic pages.
+const IDENTITY_UPDATE = '2026-12-07'
 const pages = [
+  { loc: '/', priority: '1.0', lastmod: IDENTITY_UPDATE },
+  { loc: '/en', priority: '1.0', lastmod: IDENTITY_UPDATE },
   ...englishServices.map(s => ({ loc: servicePath(s), priority: '0.8', lastmod: '2026-12-05' })),
-  { loc: blogPath, priority: '0.8', lastmod: englishPosts.map(p => p.date).sort().at(-1) },
-  ...englishPosts.map(p => ({ loc: articlePath(p), priority: '0.7', lastmod: p.date })),
-  { loc: '/', priority: '1.0' },
-  { loc: '/en', priority: '1.0' },
-  { loc: '/hakkimizda', priority: '0.8' },
-  { loc: '/blog', priority: '0.8' },
-  { loc: '/bilecik', priority: '0.9' },
-  { loc: '/kocaeli', priority: '0.9' },
-  ...blogPosts.map(p => ({ loc: `/blog/${p.slug}`, priority: '0.7', lastmod: p.dateModified || p.datePublished })),
-  { loc: '/sss', priority: '0.8' },
+  { loc: blogPath, priority: '0.8', lastmod: englishPosts.map(p => p.dateModified || p.date).sort().at(-1) },
+  ...englishPosts.map(p => ({ loc: articlePath(p), priority: '0.7', lastmod: p.dateModified || p.date })),
+  { loc: authorPage.path, priority: '0.6', lastmod: IDENTITY_UPDATE },
+  { loc: '/hakkimizda', priority: '0.8', lastmod: IDENTITY_UPDATE },
+  { loc: '/blog', priority: '0.8', lastmod: IDENTITY_UPDATE },
+  ...blogPosts.filter(p => !p.noindex).map(p => ({ loc: `/blog/${p.slug}`, priority: '0.7', lastmod: p.dateModified || p.datePublished })),
+  { loc: '/sss', priority: '0.8', lastmod: '2026-12-05' },
   ...Object.values(SERVICES).map(s => ({ loc: s.path, priority: '0.9', lastmod: '2026-12-05' })),
-  { loc: '/rehber/yurt-disindan-hasta-cekme', priority: '0.9' },
+  { loc: '/rehber/yurt-disindan-hasta-cekme', priority: '0.9', lastmod: IDENTITY_UPDATE },
 ]
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>

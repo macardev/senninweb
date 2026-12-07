@@ -22,16 +22,6 @@ const navLinks = [
   { label: 'İletişim',    href: '/#contact' },
   { label: 'Blog', href: '/blog' },
   { label: 'SSS', href: '/sss' },
-  {
-    label: 'Bölgeler',
-    href: '#',
-    submenu: [
-      { label: 'Kocaeli', href: '/kocaeli' },
-      { label: 'İstanbul (Yakında)', href: '#', disabled: true },
-      { label: 'Bursa (Yakında)', href: '#', disabled: true },
-      { label: 'Bilecik', href: '/bilecik' },
-    ]
-  }
 ]
 
 export default function Navbar() {

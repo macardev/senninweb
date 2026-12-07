@@ -760,3 +760,17 @@ body.en-page .mesh-glow {
   .en-landing header .services-menu > div,.en-service header .services-menu > div { left:1rem; right:1rem; top:100%; width:auto; min-width:0; }
 }
 @media(max-width:639px) { .en-landing > section[id], .en-landing > footer[id] { scroll-margin-top:8rem; } }
+
+/* Founder page + author box (EN guides), 2026-12-07 */
+.author-photo { width: 7rem; height: 7rem; border-radius: 999px; object-fit: cover; border: 2px solid #d977064d; margin-bottom: 1.25rem; }
+.author-page .byline { color: #fcd34d; letter-spacing: .12em; text-transform: uppercase; font-size: .8rem; }
+.author-box { display: flex; gap: 1rem; align-items: flex-start; margin-top: 3rem; padding: 1.25rem; border: 1px solid #434343; border-radius: 1rem; background: #ffffff08; }
+.author-box img { width: 4rem; height: 4rem; border-radius: 999px; object-fit: cover; flex: none; }
+.author-box p { margin: 0 0 .35rem; font-size: .95rem; }
+.guide-answer { font-size: 1.15rem; color: #fff; border-left: 3px solid #d97706; padding-left: 1rem; }
+.guide-cta { margin-top: 2.5rem; padding: 1.25rem; border-radius: 1rem; background: #d977061a; border: 1px solid #d977064d; }
+.studio-about a.en-text-link { color: #d97706; text-decoration: underline; text-underline-offset: .18em; }
+.clinic-blog h3 { font-size: 1.15rem; line-height: 1.35; font-weight: 600; margin-top: 1.75rem; color: #fff; }
+.clinic-blog-copy ul { list-style: disc; padding-left: 1.25rem; }
+.clinic-blog-copy li { margin: .45rem 0; }
+.author-box ul, .guide-cta ul { list-style: none; padding: 0; }

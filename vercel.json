@@ -13,12 +13,12 @@
     },
     {
       "source": "/blog/small-businesses-visible-on-google-2026",
-      "destination": "/blog/kucuk-isletmeler-google-da-gorunurluk-2026",
+      "destination": "/hizmet/uluslararasi-seo-backlink",
       "permanent": true
     },
     {
       "source": "/gebze",
-      "destination": "/hizmet/web-tasarim",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "source": "/gebze/",
-      "destination": "/hizmet/web-tasarim",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -52,6 +52,121 @@
       "permanent": true
     },
     {
+      "source": "/kocaeli",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/kocaeli/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/bilecik",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/bilecik/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/izmit-dijital-pazarlama-kocaeli",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/izmit-dijital-pazarlama-kocaeli/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/web-sitesi-tasarim-fiyatlari-2026",
+      "destination": "/blog/profesyonel-web-sitesi-tasarim-maliyeti",
+      "permanent": true
+    },
+    {
+      "source": "/blog/web-sitesi-tasarim-fiyatlari-2026/",
+      "destination": "/blog/profesyonel-web-sitesi-tasarim-maliyeti",
+      "permanent": true
+    },
+    {
+      "source": "/blog/web-tasarim-fiyatlari-neden-degisiyor-2026",
+      "destination": "/blog/profesyonel-web-sitesi-tasarim-maliyeti",
+      "permanent": true
+    },
+    {
+      "source": "/blog/web-tasarim-fiyatlari-neden-degisiyor-2026/",
+      "destination": "/blog/profesyonel-web-sitesi-tasarim-maliyeti",
+      "permanent": true
+    },
+    {
+      "source": "/blog/web-tasarim-fiyatlari-ne-kadar-odullu-siteler",
+      "destination": "/blog/profesyonel-web-sitesi-tasarim-maliyeti",
+      "permanent": true
+    },
+    {
+      "source": "/blog/web-tasarim-fiyatlari-ne-kadar-odullu-siteler/",
+      "destination": "/blog/profesyonel-web-sitesi-tasarim-maliyeti",
+      "permanent": true
+    },
+    {
+      "source": "/blog/kucuk-isletme-web-sitesi",
+      "destination": "/hizmet/donusum-optimizasyonu",
+      "permanent": true
+    },
+    {
+      "source": "/blog/kucuk-isletme-web-sitesi/",
+      "destination": "/hizmet/donusum-optimizasyonu",
+      "permanent": true
+    },
+    {
+      "source": "/blog/kucuk-isletmeler-icin-web-sitesi-nasil-musteri-getirir",
+      "destination": "/hizmet/donusum-optimizasyonu",
+      "permanent": true
+    },
+    {
+      "source": "/blog/kucuk-isletmeler-icin-web-sitesi-nasil-musteri-getirir/",
+      "destination": "/hizmet/donusum-optimizasyonu",
+      "permanent": true
+    },
+    {
+      "source": "/blog/kucuk-isletmeler-google-da-gorunurluk-2026",
+      "destination": "/hizmet/uluslararasi-seo-backlink",
+      "permanent": true
+    },
+    {
+      "source": "/blog/kucuk-isletmeler-google-da-gorunurluk-2026/",
+      "destination": "/hizmet/uluslararasi-seo-backlink",
+      "permanent": true
+    },
+    {
+      "source": "/blog/web-siteniz-neden-hala-ilk-sayfada-degil-2026",
+      "destination": "/hizmet/uluslararasi-seo-backlink",
+      "permanent": true
+    },
+    {
+      "source": "/blog/web-siteniz-neden-hala-ilk-sayfada-degil-2026/",
+      "destination": "/hizmet/uluslararasi-seo-backlink",
+      "permanent": true
+    },
+    {
+      "source": "/docs/kocaeli.md",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/docs/bilecik.md",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/docs/gebze.md",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/(.*)",
       "has": [
         {
@@ -64,9 +179,22 @@
     }
   ],
   "rewrites": [
-    { "source": "/en/services/:slug", "destination": "/en/services/:slug/index.html" },
-    { "source": "/en/blog", "destination": "/en/blog/index.html" },
-    { "source": "/en/blog/:slug", "destination": "/en/blog/:slug/index.html" },
+    {
+      "source": "/en/services/:slug",
+      "destination": "/en/services/:slug/index.html"
+    },
+    {
+      "source": "/en/blog",
+      "destination": "/en/blog/index.html"
+    },
+    {
+      "source": "/en/blog/:slug",
+      "destination": "/en/blog/:slug/index.html"
+    },
+    {
+      "source": "/en/author/cagatay-samet-macar",
+      "destination": "/en/author/cagatay-samet-macar/index.html"
+    },
     {
       "source": "/en",
       "destination": "/en/index.html"
@@ -93,22 +221,6 @@
     },
     {
       "source": "/blog/:path*",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/bilecik",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/bilecik/",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/kocaeli",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/kocaeli/",
       "destination": "/index.html"
     },
     {

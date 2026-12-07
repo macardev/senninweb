@@ -130,7 +130,7 @@ export function serviceJsonLd(item) {
     {
       '@context': 'https://schema.org', '@type': 'Service', name: item.name, description: item.description, url,
       provider: { '@id': SITE_URL }, areaServed: 'Worldwide',
-      audience: { '@type': 'BusinessAudience', name: 'Private dental, aesthetic and hair restoration clinics' },
+      audience: { '@type': 'BusinessAudience', name: 'Private dental, aesthetic and hair transplant clinics' },
     },
     {
       '@context': 'https://schema.org', '@type': 'FAQPage',

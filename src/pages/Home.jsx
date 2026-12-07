@@ -1,3 +1,4 @@
+import { IDENTITY_TR } from "@/content/identity"
 import { lazy, Suspense, useEffect } from "react"
 
 import Hero from "@/components/sections/Hero"
@@ -87,10 +88,10 @@ export default function Home() {
     const prevCanonical = document.head.querySelector('link[rel="canonical"]')?.getAttribute("href") ?? null
 
     document.title = "Klinikler İçin AI Görünürlük ve Dönüşüm Optimizasyonu | SenninWeb"
-    upsertMetaByName("description", "Diş, estetik ve saç ekimi klinikleri için: ChatGPT ve Google'da önerilin, sitenize gelen hastayı randevu talebine dönüştürün. İlk ay ücretsiz.")
+    upsertMetaByName("description", IDENTITY_TR)
     upsertMetaByName("robots", "index, follow")
     upsertMetaByProperty("og:title", "Klinikler İçin AI Görünürlük ve Dönüşüm Optimizasyonu | SenninWeb")
-    upsertMetaByProperty("og:description", "Diş, estetik ve saç ekimi klinikleri için: ChatGPT ve Google'da önerilin, sitenize gelen hastayı randevu talebine dönüştürün. İlk ay ücretsiz.")
+    upsertMetaByProperty("og:description", IDENTITY_TR)
     upsertMetaByProperty("og:type", "website")
     upsertMetaByProperty("og:url", canonicalUrl)
     upsertMetaByProperty("og:image", "https://www.senninweb.com/og-image.jpg")
@@ -99,7 +100,7 @@ export default function Home() {
 
     upsertMetaByName("twitter:card", "summary_large_image")
     upsertMetaByName("twitter:title", "Klinikler İçin AI Görünürlük ve Dönüşüm Optimizasyonu | SenninWeb")
-    upsertMetaByName("twitter:description", "Diş, estetik ve saç ekimi klinikleri için: ChatGPT ve Google'da önerilin, sitenize gelen hastayı randevu talebine dönüştürün. İlk ay ücretsiz.")
+    upsertMetaByName("twitter:description", IDENTITY_TR)
 
     upsertLinkByRel("canonical", canonicalUrl)
 
@@ -118,7 +119,7 @@ export default function Home() {
     "name": "SenninWeb",
     "url": "https://www.senninweb.com",
     "inLanguage": "tr-TR",
-    "description": "SenninWeb, özel kliniklerin (diş, estetik, saç ekimi) yapay zekâ asistanlarında önerilmesine ve web sitesi ziyaretçilerinin randevu talebine dönüşmesine yardımcı olur.",
+    "description": IDENTITY_TR,
     "publisher": { "@id": "https://www.senninweb.com" }
   }
 

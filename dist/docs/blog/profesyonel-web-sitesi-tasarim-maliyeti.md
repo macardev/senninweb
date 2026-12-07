@@ -1,6 +1,6 @@
 # Profesyonel Web Sitesi Tasarımı Ne Kadar Tutar? (2026 Kapsamlı Rehber)
 
-> *Yazar: Cagatay Macar | 2026-06-26 | 12 dk*
+> *Yazar: Çağatay Samet Macar | 2026-06-26 | 12 dk*
 
 Profesyonel bir web sitesi tasarımının maliyeti 15.000 TL'den başlar, 500.000 TL+ seviyelerine kadar çıkar. Fiyatı etkileyen faktörleri, piyasa karşılaştırmalarını ve SEO'nun gerçek maliyetini keşfedin.
 
@@ -8,6 +8,8 @@ Profesyonel bir web sitesi tasarımının maliyeti 15.000 TL'den başlar, 500.00
 
 > Kısa cevaptan detaylı analize: web tasarım fiyatlandırma rehberi
 Kısa cevap: Profesyonel bir web sitesi tasarımının maliyeti, doğrudan müşterinin ihtiyaçlarına ve isteklerine göre şekillenir. Türkiye'de kurumsal bir web sitesi 15.000 TL'den başlarken, uluslararası ödüllü bir site 150.000 TL ile 1.000.000 TL+ arasında olabilir. Piyasada görülen 7.000 TL'lik paket teklifleri ise genellikle hazır şablon üzerine kurulan, özgün tasarım içermeyen çözümlerdir.
+
+> **Klinik sahibiyseniz** — Bir klinik sitesinin değerini sayfa sayısı değil, siteye gelen hastanın randevu talebine ulaşıp ulaşmadığı belirler. Önce 15 sayfalık ücretsiz [Yurt Dışından Hasta Çekme Rehberi](https://www.senninweb.com/rehber/yurt-disindan-hasta-cekme)'ne göz atın. Klinikler için yaptığımız ayrı web sitesi projesi [Size Özel Web Sitesi](https://www.senninweb.com/hizmet/web-tasarim) sayfasında.
 
 Bir müşteri olarak web tasarımcılarından fiyat teklifi aldığınızda büyük olasılıkla şaşkınlık yaşarsınız: bir ajans 7.000 TL teklif ederken, bir diğeri 150.000 TL ister. Her ikisi de "profesyonel web sitesi" söylüyor. Peki fark ne? Cevap aslında çok basit: Profesyonel bir web sitesinin tasarımı tamamen müşterinin istekleri ve ihtiyaçlarına göre şekillenir — ve fiyatı da bu belirler. Bu yazıda, bu fiyat farkının nereden kaynaklandığını, piyasadaki hazır şablon firmalarının ne sunduğunu, gerçek anlamda profesyonel bir sitenin ne içermesi gerektiğini ve tüm bunların ötesinde web sitesini işe yarayan asıl şeyin — SEO ve organik trafik — neden fiyatlandırmanın ayrılmaz bir parçası olduğunu ele alacağız.
 
@@ -99,6 +101,8 @@ Awwwards.com, dünyanın en iyi web tasarımlarını ödüllendiren ve referans 
 
 Büyük uluslararası şirketler (Fortune 500 kategorisinde) için yapılan web sitesi yenileme projeleri ise 500.000 USD'yi aşabiliyor. Bu rakamları abartılı bulmak yerine şöyle düşünün: bir şirketin dijital vitrini, her gün binlerce potansiyel müşteriyle kurduğu ilk temas noktasıdır.
 
+> **Ücretsiz rehber** — Diş, estetik veya saç ekimi kliniğiniz için yurt dışından hasta mı istiyorsunuz? Hedef ülke seçiminden WhatsApp'ta talebi randevuya çevirmeye kadar 12 bölümlük rehber: [Ücretsiz rehberi sayfasında incele](https://www.senninweb.com/rehber/yurt-disindan-hasta-cekme).
+
 ## 5. Web Sitesi Yaptırdınız. Peki Ya Sonrası? SEO Olmadan Ne İşe Yarar?
 
 İşte asıl mesele burada başlıyor. Birçok işletme sahibi, web sitesini yaptırdıktan sonra işinin bittiğini sanır. Oysa gerçek macera tam da bu noktada başlar.
@@ -168,7 +172,7 @@ Türkiye'de web tasarım hizmetleri için gerçekçi bir fiyat haritası çıkar
 | Awwwards Standartı / Enterprise | 500.000 TL+ | Uluslararası kalite, animasyon, interaktif deneyim, çok dilli |
 | SEO (aylık, devam eden) | 3.000 – 30.000 TL/ay | İçerik üretimi, backlink, teknik SEO, raporlama |
 
-Bu fiyat aralıkları 2026 yılı için güncel piyasa verilerine dayanmaktadır. [Web sitesi tasarım fiyatları](https://www.senninweb.com/blog/web-sitesi-tasarim-fiyatlari-2026) yazımızda benzer bir karşılaştırmayı detaylıca bulabilirsiniz.
+Bu fiyat aralıkları 2026 piyasasına göre derlenmiştir. Bir sitenin size ne kadar kazandırabileceğini hesaplamak için [Bir web sitesi ne kadar kazandırır?](https://www.senninweb.com/blog/bir-web-sitesi-ne-kadar-kazandirir) yazısına bakabilirsiniz.
 
 ## 7. Doğru Tercihi Nasıl Yaparsınız?
 
@@ -193,6 +197,17 @@ Daha fazla sorunuz varsa [SSS sayfamızı](https://www.senninweb.com/sss) ziyare
 
 Gerçek anlamda profesyonel bir ajans veya tasarımcı, yaptığı işlerin canlı URL'lerini paylaşmaktan çekinmez. Google Analytics verilerini göstermek istemiyorsa en azından PageSpeed Insights skorlarını göstermesini isteyin. Bu basit test, çok şeyi ortaya koyar.
 
+## Klinik web sitesi ne kadar tutar ve neye göre değişir?
+
+Diş, estetik ve saç ekimi kliniklerinde fiyatı belirleyen şey tasarımdan çok, sitenin hastaya cevap verip vermediğidir. Aynı sayıda sayfası olan iki klinik sitesi arasındaki fark, genellikle şu dört kalemde ortaya çıkar:
+
+- Tedavi sayfaları: her tedavi için hastanın sorduğu sorulara (süreç, iyileşme, kimin yaptığı, fiyatın neye göre değiştiği) cevap veren ayrı bir sayfa.
+- Dil ve ülke: yurt dışından hasta isteyen klinikte İngilizce (ve gerekiyorsa Almanca, Arapça) sayfaların çeviri değil, o ülkedeki hastanın arayacağı kelimelerle yazılması.
+- Randevu yolu: telefonda görünen randevu butonu, ülke koduyla çalışan WhatsApp bağlantısı, kısa form ve gelen talebin ölçülmesi.
+- Güven: doktor bilgileri ve yetkinlikleri, gerçek hasta yorumları, yetki belgesi ve yasal metinler.
+
+Bu kalemler kliniğin hedef ülkesine ve tedavi sayısına göre değiştiği için sabit bir fiyat vermiyoruz; kapsamı birlikte çıkarıp teklif veriyoruz. Kapsamı nasıl düşündüğümüzü [Size Özel Web Sitesi](https://www.senninweb.com/hizmet/web-tasarim) sayfasında, yurt dışından hasta çekme sürecini [Yurt dışından hasta nasıl çekilir?](https://www.senninweb.com/blog/yurt-disindan-hasta-nasil-cekilir) ve [Kliniğinizin İngilizce sitesi hazır, peki hastalar sizi nasıl bulacak?](https://www.senninweb.com/blog/ingilizce-klinik-sitesi-yurt-disindan-hasta) yazılarında anlattık.
+
 ## 8. Sonuç: Ucuz Web Sitesi Pahalıya Mal Olabilir
 
 Profesyonel bir web sitesinin tasarımı tamamen müşterinin isteklerine ve ihtiyaçlarına göre şekillenir — bu gerçekten tartışmasızdır. Ama şunu da kabul etmek gerekir: bazı ihtiyaçlar, farkında olmasanız da var.
@@ -213,10 +228,10 @@ Doğru soru "Web sitem kaça mal olur?" değil; "Bu yatırım bana ne kadar mü�
 - Internet Live Stats – Total number of websites
 - Awwwards.com – Web Design Awards & Portfolio
 
-Bu içerik senninweb.com tarafından hazırlanmıştır. Her hakkı saklıdır.
+Bu içerik senninweb.com tarafından hazırlanmıştır.
 
-**Web sitenizin size gerçekten müşteri kazandıracağından emin misiniz?**
-Bizimle iletişime geçin, size özel bir strateji ve fiyat teklifi oluşturalım!
+**Kliniğiniz var ve sitenizin hasta getirip getirmediğini merak ediyor musunuz?**
+<a href="/rehber/yurt-disindan-hasta-cekme" data-lead-placement="blog-fiyat-son">Ücretsiz rehberi sayfasında incele</a> ya da <a href="/hizmet/web-tasarim">klinik web sitesi projesini incele</a>.
 
 ---
 
